@@ -123,6 +123,6 @@
   but with a successful CI run and a perfectly aligned badge.
 </p>
 
-<p><strong>Next step:</strong> <a href="./release-1.0.1---Visible-CI">Release 1.0.1 - Visible CI</a></p>
+<p><strong>Next step:</strong> <a href="./Release-1.0.1---Visible-CI">Release 1.0.1 - Visible CI</a></p>
 
 <p><em>“In the beginning there was Hello, and it was good.”</em></p>
