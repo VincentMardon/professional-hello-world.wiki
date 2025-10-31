@@ -1,3 +1,44 @@
+<!-- Release Announcement Banner -->
+<div style="
+  border: 1px solid rgba(255,255,255,0.06);
+  background: radial-gradient(circle at 10% 10%, #0f172a 0%, #020617 45%, #000 90%);
+  color: #fff;
+  padding: 1.75rem 1.5rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+">
+  <div style="display: flex; gap: 1rem; align-items: flex-start; flex-wrap: wrap;">
+    <div style="
+      width: 3.4rem;
+      height: 3.4rem;
+      border-radius: 0.9rem;
+      background: rgba(15,118,255,0.18);
+      display: grid;
+      place-items: center;
+      font-size: 1.7rem;
+    ">
+      📦
+    </div>
+    <div style="flex: 1 1 16rem;">
+      <p style="letter-spacing: .12em; text-transform: uppercase; font-size: .65rem; opacity: .7; margin: 0 0 .5rem 0;">
+        Release Note · Professional Hello World
+      </p>
+      <h1 style="font-size: 1.4rem; margin: 0 0 .35rem 0;">
+        v2.0.0 — Materialization of the Greeting Layer
+      </h1>
+      <p style="margin: 0; opacity: .8; font-size: .85rem;">
+        “For the first time in project history, the greeting actually exists.”
+      </p>
+    </div>
+    <div style="text-align: right; font-size: .7rem; opacity: .65;">
+      <p style="margin: 0;"><strong>Date:</strong> 2025-10-31</p>
+      <p style="margin: 0;"><strong>Status:</strong> ✅ Published</p>
+    </div>
+  </div>
+</div>
+
 <h1>🌐 Professional Hello World — Release 2.0.0: Materialization of the Greeting Layer</h1>
 
 <p>
