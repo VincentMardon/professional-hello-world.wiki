@@ -1,7 +1,4 @@
-🪶 Professional Hello World — Official Wiki
 
-</html>
-</body>
 <!--StartFragment--><h2 data-start="446" data-end="464">1. Introduction</h2>
 <p data-start="466" data-end="681">Welcome to the <strong data-start="481" data-end="514">official documentation portal</strong> of the <em data-start="522" data-end="559">Professional Hello World Initiative</em>,<br data-start="560" data-end="563">
 a multidisciplinary effort aiming to explore how far one can industrialize the simplest computer program ever written.</p>
