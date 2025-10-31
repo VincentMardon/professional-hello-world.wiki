@@ -76,7 +76,6 @@
   and yet — no one had ever said “Hello”.
   This absence had become the core of our identity, a void that demanded a form.
 </p>
-
 <p>
   Version 2.0.0 answers that call.
 </p>
@@ -134,7 +133,6 @@
 <hr />
 
 <h2>5. Technical Highlights</h2>
-
 <ul>
   <li>Timezone-aware UTC timestamp replaces deprecated <code>datetime.utcnow()</code>.</li>
   <li>Project verified to run in browsers and terminals with consistent enthusiasm.</li>
@@ -145,7 +143,6 @@
 <hr />
 
 <h2>6. Impact Assessment</h2>
-
 <table>
   <thead>
     <tr>
@@ -164,7 +161,7 @@
     </tr>
     <tr>
       <td><strong>Team Morale</strong></td>
-      <td>Elevated to levels unseen since the birth of version control.</td>
+      <td>Elevated to levels unseen since the invention of CI badges.</td>
     </tr>
     <tr>
       <td><strong>Documentation Load</strong></td>
@@ -182,7 +179,7 @@
 <ul>
   <li>Version <strong>2.1.0</strong> — Add styling and animation to the greeting.</li>
   <li>Version <strong>2.2.0</strong> — Launch the <strong>Global Hello Session</strong> experiment.</li>
-  <li>Version <strong>3.0.0</strong> — Migrate from existence to transcendence (multi-user real-time greetings).</li>
+  <li>Version <strong>3.0.0</strong> — Migrate from existence to transcendence (real-time, multi-user greetings).</li>
 </ul>
 
 <hr />
