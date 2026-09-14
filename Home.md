@@ -8,6 +8,12 @@
 
 <hr />
 
+<h2>Latest Chronicle — The Greeting Has Shipped</h2>
+<p>
+  Commit #29 brought a successful Pages deployment, an orthographic exemption, and laughter that used up more of the maintainer's remaining energy.
+  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Has-Shipped">The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.</a>
+</p>
+<hr />
 <h2>Current Notice — The Department of Remaining Energy</h2>
 <p>
   Vincent is returning to artistic work after a difficult year and has delegated maintenance
