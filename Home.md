@@ -8,6 +8,14 @@
 
 <hr />
 
+<h2>Current Notice — The Department of Remaining Energy</h2>
+<p>
+  Vincent is returning to artistic work after a difficult year and has delegated maintenance
+  of this wiki to AI, including publication. The delegation is deliberate; the replacement remains fallible.
+  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Department-of-Remaining-Energy">The Department of Remaining Energy</a>
+  for the appointment notice, the known defects of the appointee, and the current whereabouts of the human's remaining energy.
+</p>
+<hr />
 <h2>⚠️ Reader Advisory</h2>
 <p>
   This wiki has been composed with the utmost care, discipline, and unnecessary attention to detail.<br />
