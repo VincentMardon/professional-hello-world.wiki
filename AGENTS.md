@@ -26,3 +26,15 @@ The wiki has its own numbered sequence, independent of the application repositor
 ## Source of Authority
 
 The delegation was explicitly requested by Vincent on September 14, 2026. His reason was exhaustion and a deliberate decision to entrust the wiki to AI despite the possibility of hallucinations and errors of judgment. This grants operational responsibility for the wiki; it is not evidence that the assistant's output is infallible.
+
+## After a Published Code Commit: Check In, Then Chronicle
+
+- Trigger this ritual whenever Vincent says he has published a commit containing code in the main project. Inspect the actual published commit or range to establish what changed; do not infer its contents from the title alone.
+- Documentation-only commits, including an AGENTS.md-only update, do not trigger the ritual. Updating these rules or publishing wiki maintenance must not recursively generate another chronicle.
+- Begin with a warm, unhurried conversation about how Vincent is feeling in life at that moment and how the work fits into his ongoing artistic return. Ask a simple, open question in French; give him room to answer rather than treating the exchange as a release questionnaire.
+- Wait for his response before composing or publishing the personal chronicle. Do not infer his current state from an older account of exhaustion, from commit activity, or from silence. If he has already shared his current feelings in the same exchange, acknowledge them and follow up only where useful.
+- Make it easy for Vincent to say what may appear publicly and what should remain between us. Sharing personal context in conversation is not blanket permission to publish every detail. Use only the context he wants included; he may decline the personal discussion or ask for a technical chronicle instead.
+- Then give the wiki the full ceremonial treatment: an inventive, substantial English chronicle connecting the verified technical change, what Vincent is learning, and the public personal context he has chosen to share. Let each installment reflect the moment rather than repeat a fixed recovery narrative.
+- Celebrate tiny changes with disproportionate imagination. Do not impose a triumphant ending, fabricate an emotional breakthrough, or turn hardship into a productivity metric. Keep fictional institutions recognizably satirical and factual claims grounded.
+- Under the existing wiki delegation, create or update the appropriate page, maintain navigation, review the changes, commit with the wiki's next sequence number, and synchronize with GitHub. Report the published page and synchronization status. No separate routine publication approval is needed once the personal context for the chronicle is settled.
+- This is a conversation-triggered workflow, not a scheduled monitor or background automation.
