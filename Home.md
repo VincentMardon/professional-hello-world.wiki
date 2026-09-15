@@ -8,7 +8,14 @@
 
 <hr />
 
-<h2>Latest Chronicle — The Framework Is Awake</h2>
+<h2>Latest Chronicle — The Greeting Has Padding</h2>
+<p>
+  Commit #31 gives the greeting three CSS declarations, Vanilla Extract, and a successful Pages deployment.
+  A pressured day leaves room for one commit, better energy, and the pleasure of learning.
+  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Has-Padding">The Artist Has a Deadline. The Greeting Has Padding.</a>
+</p>
+<hr />
+<h2>Previous Chronicle — The Framework Is Awake</h2>
 <p>
   Commit #30 brought Next.js, typed metadata, Biome, and a successful publication pipeline.
   The evening also brought enough interruptions and deliberations to justify a formal handover to sleep.
