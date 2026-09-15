@@ -8,7 +8,14 @@
 
 <hr />
 
-<h2>Latest Chronicle — The Greeting Has Shipped</h2>
+<h2>Latest Chronicle — The Framework Is Awake</h2>
+<p>
+  Commit #30 brought Next.js, typed metadata, Biome, and a successful publication pipeline.
+  The evening also brought enough interruptions and deliberations to justify a formal handover to sleep.
+  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Framework-Is-Awake">The Framework Is Awake. The Artist Is Going to Bed.</a>
+</p>
+<hr />
+<h2>Previous Chronicle — The Greeting Has Shipped</h2>
 <p>
   Commit #29 brought a successful Pages deployment, an orthographic exemption, and laughter that used up more of the maintainer's remaining energy.
   Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Has-Shipped">The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.</a>
