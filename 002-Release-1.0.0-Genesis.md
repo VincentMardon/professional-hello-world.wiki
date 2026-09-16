@@ -1,3 +1,9 @@
+**Chapter 002 — Release 1.0.0 — Genesis**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <h1>🌍 Professional Hello World — Release 1.0.0: The Genesis</h1>
 
 <p>
@@ -123,6 +129,10 @@
   but with a successful CI run and a perfectly aligned badge.
 </p>
 
-<p><strong>Next step:</strong> <a href="https://github.com/VincentMardon/professional-hello-world/wiki/Release-1.0.1-%E2%80%90-Visible%E2%80%90CI">Release 1.0.1 - Visible CI</a></p>
+<p><strong>Next step:</strong> <a href="https://github.com/VincentMardon/professional-hello-world/wiki/003-Release-1.0.1-Visible-CI">Release 1.0.1 - Visible CI</a></p>
 
 <p><em>“In the beginning there was Hello, and it was good.”</em></p>
+
+---
+
+[Previous: 001](https://github.com/VincentMardon/professional-hello-world/wiki/001-Release-Rituals) · [Next: 003](https://github.com/VincentMardon/professional-hello-world/wiki/003-Release-1.0.1-Visible-CI) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

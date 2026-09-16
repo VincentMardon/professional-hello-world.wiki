@@ -1,3 +1,9 @@
+**Unnumbered prologue — read before the chapters.** [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+This founding essay contains ambitions and examples, not a list of currently implemented features.
+
+---
+
 <h1>Professional Hello World — The Philosophy of Overengineering</h1>
 
 <p>
@@ -96,3 +102,7 @@
 <p>
   <em>And if we can laugh while doing it, we’re doing it right.</em>
 </p>
+
+---
+
+[Begin chapter 001: Release Rituals](https://github.com/VincentMardon/professional-hello-world/wiki/001-Release-Rituals)

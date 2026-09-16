@@ -1,3 +1,9 @@
+**Chapter 013 — The World Has Been Notified. One Python File Has Been Removed.**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 # The World Has Been Notified. One Python File Has Been Removed.
 
 **Day Three, second extraordinary session — main-project commit #33**
@@ -124,4 +130,8 @@ The world may consult the diff at its convenience.
 
 ---
 
-[Previous chronicle: Humanity May Proceed. The Greeting Will Wait.](The-Greeting-Will-Wait) · [Wiki home](Home)
+[Previous chronicle: Humanity May Proceed. The Greeting Will Wait.](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait) · [Wiki home](Home)
+
+---
+
+[Previous: 012](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait) · [Next: 014](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

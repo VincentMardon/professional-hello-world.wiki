@@ -1,3 +1,9 @@
+**Chapter 012 — Humanity May Proceed. The Greeting Will Wait.**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 # Humanity May Proceed. The Greeting Will Wait.
 
 **Day Three — the emergency administration of main-project commit #32**
@@ -131,4 +137,8 @@ In the meantime, nothing has changed, the deployment has succeeded, and the prop
 
 ---
 
-[Previous chronicle: The Artist Has a Deadline. The Greeting Has Padding.](The-Greeting-Has-Padding) · [Wiki home](Home)
+[Previous chronicle: The Artist Has a Deadline. The Greeting Has Padding.](https://github.com/VincentMardon/professional-hello-world/wiki/011-The-Greeting-Has-Padding) · [Wiki home](Home)
+
+---
+
+[Previous: 011](https://github.com/VincentMardon/professional-hello-world/wiki/011-The-Greeting-Has-Padding) · [Next: 013](https://github.com/VincentMardon/professional-hello-world/wiki/013-The-Terminal-Has-Stood-Down) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -1,3 +1,9 @@
+**Chapter 006 — Release 2.1.1 — On the Role of Strong in Ceremonial Interfaces**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <!-- Semantic Milestone Banner -->
 <div style="
   border: 1px solid rgba(255,255,255,0.05);
@@ -74,7 +80,7 @@
 
 <h2>2. Context</h2>
 <p>
-  Since the <a href="./Release-2.1.0—The-Prelaunch-Era">Prelaunch Era</a>,
+  Since the <a href="https://github.com/VincentMardon/professional-hello-world/wiki/005-Release-2.1.0-The-Prelaunch-Era">Prelaunch Era</a>,
   <em>Professional Hello World</em> has consciously resisted styling of any kind —
   a rebellion against the modern web’s obsession with aesthetics.
 </p>
@@ -172,3 +178,7 @@
 </p>
 
 <p><em>“Sometimes, a bold word is a roadmap.”</em></p>
+
+---
+
+[Previous: 005](https://github.com/VincentMardon/professional-hello-world/wiki/005-Release-2.1.0-The-Prelaunch-Era) · [Next: 007](https://github.com/VincentMardon/professional-hello-world/wiki/007-Release-2.1.2-The-Italic-Rebellion) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

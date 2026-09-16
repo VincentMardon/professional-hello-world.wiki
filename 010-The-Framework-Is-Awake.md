@@ -1,3 +1,9 @@
+**Chapter 010 — The Framework Is Awake. The Artist Is Going to Bed.**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 # The Framework Is Awake. The Artist Is Going to Bed.
 
 **Night chronicle — main-project commit #30**
@@ -77,6 +83,10 @@ The framework is awake. The artist is going to bed.
 
 ---
 
-Previous chronicle: [The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.](https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Has-Shipped)
+Previous chronicle: [The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.](https://github.com/VincentMardon/professional-hello-world/wiki/009-The-Greeting-Has-Shipped)
 
 Public greeting: [Professional Hello World](https://vincentmardon.github.io/professional-hello-world/)
+
+---
+
+[Previous: 009](https://github.com/VincentMardon/professional-hello-world/wiki/009-The-Greeting-Has-Shipped) · [Next: 011](https://github.com/VincentMardon/professional-hello-world/wiki/011-The-Greeting-Has-Padding) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

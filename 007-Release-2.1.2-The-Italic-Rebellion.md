@@ -1,3 +1,9 @@
+**Chapter 007 — Release 2.1.2 — The Italic Rebellion**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <!-- Emotional Update Banner -->
 <div style="
   border: 1px solid rgba(255,255,255,0.05);
@@ -70,7 +76,7 @@
 
 <h2>2. Context</h2>
 <p>
-  Following the <a href="./Micro-Release-2.1.1—On-the-Role-of-Strong-in-Ceremonial-Interfaces">Minimal Emphasis</a> update,
+  Following the <a href="https://github.com/VincentMardon/professional-hello-world/wiki/006-Release-2.1.1-On-the-Role-of-Strong-in-Ceremonial-Interfaces">Minimal Emphasis</a> update,
   the project faced an existential question:
 </p>
 
@@ -179,3 +185,7 @@
 </p>
 
 <p><em>“We are no longer shouting hello. We are sighing it, beautifully.”</em></p>
+
+---
+
+[Previous: 006](https://github.com/VincentMardon/professional-hello-world/wiki/006-Release-2.1.1-On-the-Role-of-Strong-in-Ceremonial-Interfaces) · [Next: 008](https://github.com/VincentMardon/professional-hello-world/wiki/008-The-Department-of-Remaining-Energy) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

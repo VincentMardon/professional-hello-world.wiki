@@ -1,0 +1,37 @@
+**Reception**
+
+[Home — reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+**Prologue**
+
+[The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering)
+
+**Chapters — follow the numbers**
+
+- [001 — Release Rituals](https://github.com/VincentMardon/professional-hello-world/wiki/001-Release-Rituals)
+- [002 — Release 1.0.0 — Genesis](https://github.com/VincentMardon/professional-hello-world/wiki/002-Release-1.0.0-Genesis)
+- [003 — Release 1.0.1 — Visible CI](https://github.com/VincentMardon/professional-hello-world/wiki/003-Release-1.0.1-Visible-CI)
+- [004 — Release 2.0.0 — Materialization of the Greeting Layer](https://github.com/VincentMardon/professional-hello-world/wiki/004-Release-2.0.0-Materialization-of-the-Greeting-Layer)
+- [005 — Release 2.1.0 — The Prelaunch Era](https://github.com/VincentMardon/professional-hello-world/wiki/005-Release-2.1.0-The-Prelaunch-Era)
+- [006 — Release 2.1.1 — On the Role of Strong in Ceremonial Interfaces](https://github.com/VincentMardon/professional-hello-world/wiki/006-Release-2.1.1-On-the-Role-of-Strong-in-Ceremonial-Interfaces)
+- [007 — Release 2.1.2 — The Italic Rebellion](https://github.com/VincentMardon/professional-hello-world/wiki/007-Release-2.1.2-The-Italic-Rebellion)
+- [008 — The Department of Remaining Energy](https://github.com/VincentMardon/professional-hello-world/wiki/008-The-Department-of-Remaining-Energy)
+- [009 — The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.](https://github.com/VincentMardon/professional-hello-world/wiki/009-The-Greeting-Has-Shipped)
+- [010 — The Framework Is Awake. The Artist Is Going to Bed.](https://github.com/VincentMardon/professional-hello-world/wiki/010-The-Framework-Is-Awake)
+- [011 — The Artist Has a Deadline. The Greeting Has Padding.](https://github.com/VincentMardon/professional-hello-world/wiki/011-The-Greeting-Has-Padding)
+- [012 — Humanity May Proceed. The Greeting Will Wait.](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait)
+- [013 — The World Has Been Notified. One Python File Has Been Removed.](https://github.com/VincentMardon/professional-hello-world/wiki/013-The-Terminal-Has-Stood-Down)
+- [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
+
+**Orientation / Declared Intent**
+
+- [Mission and Values](https://github.com/VincentMardon/professional-hello-world/wiki/Mission-and-Values)
+
+**Objections / Recurring Doubt**
+
+- [FAQ](https://github.com/VincentMardon/professional-hello-world/wiki/FAQ)
+
+**Authorizations / Voluntary Complication**
+
+- [Contribution Process](https://github.com/VincentMardon/professional-hello-world/wiki/Contribution-Process)
+- [AGENTS — delegated authority](https://github.com/VincentMardon/professional-hello-world/wiki/AGENTS)

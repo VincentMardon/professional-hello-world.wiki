@@ -1,3 +1,9 @@
+**Chapter 001 — Release Rituals**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <h1>Professional Hello World — Release Rituals</h1>
 
 <p>
@@ -79,3 +85,7 @@
 “Every build is a ceremony. Every version is a promise.  
 Even when it only says: Hello, World!
 ”</em></p>
+
+---
+
+[Previous: Prologue](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Next: 002](https://github.com/VincentMardon/professional-hello-world/wiki/002-Release-1.0.0-Genesis) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

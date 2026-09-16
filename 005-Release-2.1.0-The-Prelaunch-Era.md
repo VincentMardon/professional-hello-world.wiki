@@ -1,3 +1,9 @@
+**Chapter 005 — Release 2.1.0 — The Prelaunch Era**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <h1>🚀 Professional Hello World — Release 2.1.0: The Prelaunch Era</h1>
 
 <p>
@@ -28,7 +34,7 @@
 
 <h2>2. Context</h2>
 <p>
-  After the <a href="./Release-2.0.0—Materialization-of-the-Greeting-Layer">Materialization of the Greeting Layer</a>,
+  After the <a href="https://github.com/VincentMardon/professional-hello-world/wiki/004-Release-2.0.0-Materialization-of-the-Greeting-Layer">Materialization of the Greeting Layer</a>,
   the project stood at a crossroads: it had finally said hello — but only to itself.  
   The next logical step was not to improve functionality, but to give the illusion of a roadmap.
 </p>
@@ -145,3 +151,7 @@
 <strong>Status:</strong> Conceptually deployed, spiritually validated.</p>
 
 <p><em>“We are not live yet, but our intent is.”</em></p>
+
+---
+
+[Previous: 004](https://github.com/VincentMardon/professional-hello-world/wiki/004-Release-2.0.0-Materialization-of-the-Greeting-Layer) · [Next: 006](https://github.com/VincentMardon/professional-hello-world/wiki/006-Release-2.1.1-On-the-Role-of-Strong-in-Ceremonial-Interfaces) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

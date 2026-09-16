@@ -1,3 +1,9 @@
+**Chapter 011 — The Artist Has a Deadline. The Greeting Has Padding.**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 # The Artist Has a Deadline. The Greeting Has Padding.
 
 **Chronicle of a single commit — main-project commit #31**
@@ -83,4 +89,8 @@ The artist can leave for the rest of his day. The greeting has room to stand.
 
 ---
 
-[Previous chronicle: The Framework Is Awake. The Artist Is Going to Bed.](The-Framework-Is-Awake) · [Wiki home](Home)
+[Previous chronicle: The Framework Is Awake. The Artist Is Going to Bed.](https://github.com/VincentMardon/professional-hello-world/wiki/010-The-Framework-Is-Awake) · [Wiki home](Home)
+
+---
+
+[Previous: 010](https://github.com/VincentMardon/professional-hello-world/wiki/010-The-Framework-Is-Awake) · [Next: 012](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

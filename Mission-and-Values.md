@@ -75,10 +75,10 @@
 
 <h2>4. Related Documents</h2>
 <ul>
-  <li><a href="../blob/main/docs/ARCHITECTURE.md">Architecture</a> – distributed salutation system</li>
-  <li><a href="../blob/main/CHANGELOG.md">Changelog</a> – releases of the overengineered greeting</li>
-  <li><a href="../blob/main/docs/FEATURE-global-hello.md">Global Hello Session</a> – upcoming social feature</li>
-  <li><a href="../blob/main/docs/assets/">Assets</a> – official coding cat</li>
+  <li><a href="https://github.com/VincentMardon/professional-hello-world/blob/main/docs/ARCHITECTURE.md">Architecture</a> – distributed salutation system</li>
+  <li><a href="https://github.com/VincentMardon/professional-hello-world/blob/main/CHANGELOG.md">Changelog</a> – releases of the overengineered greeting</li>
+  <li><a href="https://github.com/VincentMardon/professional-hello-world/blob/main/docs/FEATURE-global-hello.md">Global Hello Session</a> – upcoming social feature</li>
+  <li><a href="https://github.com/VincentMardon/professional-hello-world/blob/main/docs/assets/">Assets</a> – official coding cat</li>
 </ul>
 
 <p><em>“No code is too small to deserve a proper process.”</em></p>

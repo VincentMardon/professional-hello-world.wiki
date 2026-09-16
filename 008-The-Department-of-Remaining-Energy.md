@@ -1,3 +1,9 @@
+**Chapter 008 — The Department of Remaining Energy**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 # The Department of Remaining Energy
 
 **Administrative notice — September 14, 2026**
@@ -85,3 +91,7 @@ The Department of Remaining Energy has adjourned. Please allow its sole human me
 ---
 
 Read the [recovery addendum](https://github.com/VincentMardon/professional-hello-world/blob/main/docs/postmortem-unsaved-guideline.md#recovery-addendum--the-maintainer-was-also-unsaved) for the earlier account, or the [wiki collaboration rules](https://github.com/VincentMardon/professional-hello-world/wiki/AGENTS) for the actual scope of delegation.
+
+---
+
+[Previous: 007](https://github.com/VincentMardon/professional-hello-world/wiki/007-Release-2.1.2-The-Italic-Rebellion) · [Next: 009](https://github.com/VincentMardon/professional-hello-world/wiki/009-The-Greeting-Has-Shipped) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

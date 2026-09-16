@@ -1,3 +1,9 @@
+**Chapter 009 — The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 # The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.
 
 **Chronicle of main-project commit #29 — September 14, 2026**
@@ -82,6 +88,10 @@ The meeting is adjourned. Please do not make the closing remarks any funnier. We
 
 ---
 
-Previous notice: [The Department of Remaining Energy](https://github.com/VincentMardon/professional-hello-world/wiki/The-Department-of-Remaining-Energy).
+Previous notice: [The Department of Remaining Energy](https://github.com/VincentMardon/professional-hello-world/wiki/008-The-Department-of-Remaining-Energy).
 
 Public greeting address: [Professional Hello World](https://vincentmardon.github.io/professional-hello-world/).
+
+---
+
+[Previous: 008](https://github.com/VincentMardon/professional-hello-world/wiki/008-The-Department-of-Remaining-Energy) · [Next: 010](https://github.com/VincentMardon/professional-hello-world/wiki/010-The-Framework-Is-Awake) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

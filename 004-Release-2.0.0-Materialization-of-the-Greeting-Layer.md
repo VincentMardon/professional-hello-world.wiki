@@ -1,3 +1,9 @@
+**Chapter 004 — Release 2.0.0 — Materialization of the Greeting Layer**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <!-- Release Announcement Banner -->
 <div style="
   border: 1px solid rgba(255,255,255,0.06);
@@ -67,7 +73,7 @@
 
 <h2>2. Context</h2>
 <p>
-  Following <a href="./Release-1.0.0—Genesis">v1.0.0 — The Genesis</a>,
+  Following <a href="https://github.com/VincentMardon/professional-hello-world/wiki/002-Release-1.0.0-Genesis">v1.0.0 — The Genesis</a>,
   the project had established everything except one minor detail:
   the greeting itself.
 </p>
@@ -197,3 +203,7 @@
 </p>
 
 <p><em>“We have greeted the void, and the void has nodded back.”</em></p>
+
+---
+
+[Previous: 003](https://github.com/VincentMardon/professional-hello-world/wiki/003-Release-1.0.1-Visible-CI) · [Next: 005](https://github.com/VincentMardon/professional-hello-world/wiki/005-Release-2.1.0-The-Prelaunch-Era) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

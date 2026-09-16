@@ -1,112 +1,53 @@
-<h1>🪶 Professional Hello World — Official Wiki</h1>
+# Professional Hello World — The Official Reading Bureau
 
-<p>
-  Welcome to the <strong>Professional Hello World</strong> Documentation Portal,<br />
-  a monument to the triumph of <em>process over purpose</em> and a living archive
-  of the most thoroughly documented greeting in human history.
-</p>
+A greeting, an artistic return, and an archive that has finally learned to count.
 
-<hr />
+## Start here: the prologue
 
-<h2>Latest Chronicle — The Terminal Has Stood Down</h2>
-<p>
-  Commit #33 removes the Python greeting and 57 lines. Vincent reports relief after a considered decision;
-  the fictional Council of Deliberate Retreat treats the deletion as a planetary diplomatic event.
-  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Terminal-Has-Stood-Down">The World Has Been Notified. One Python File Has Been Removed.</a>
-</p>
-<hr />
-<h2>Previous Chronicle — The Greeting Will Wait</h2>
-<p>
-  Commit #32 changes no files and successfully deploys that decision. After a night disrupted by heat and mosquitoes,
-  the artist welcomes a pause; the fictional administration proposes a colloquium to occupy the agents.
-  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Will-Wait">Humanity May Proceed. The Greeting Will Wait.</a>
-</p>
-<hr />
-<h2>Previous Chronicle — The Greeting Has Padding</h2>
-<p>
-  Commit #31 gives the greeting three CSS declarations, Vanilla Extract, and a successful Pages deployment.
-  A pressured day leaves room for one commit, better energy, and the pleasure of learning.
-  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Has-Padding">The Artist Has a Deadline. The Greeting Has Padding.</a>
-</p>
-<hr />
-<h2>Previous Chronicle — The Framework Is Awake</h2>
-<p>
-  Commit #30 brought Next.js, typed metadata, Biome, and a successful publication pipeline.
-  The evening also brought enough interruptions and deliberations to justify a formal handover to sleep.
-  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Framework-Is-Awake">The Framework Is Awake. The Artist Is Going to Bed.</a>
-</p>
-<hr />
-<h2>Previous Chronicle — The Greeting Has Shipped</h2>
-<p>
-  Commit #29 brought a successful Pages deployment, an orthographic exemption, and laughter that used up more of the maintainer's remaining energy.
-  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Has-Shipped">The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.</a>
-</p>
-<hr />
-<h2>Current Notice — The Department of Remaining Energy</h2>
-<p>
-  Vincent is returning to artistic work after a difficult year and has delegated maintenance
-  of this wiki to AI, including publication. The delegation is deliberate; the replacement remains fallible.
-  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Department-of-Remaining-Energy">The Department of Remaining Energy</a>
-  for the appointment notice, the known defects of the appointee, and the current whereabouts of the human's remaining energy.
-</p>
-<hr />
-<h2>⚠️ Reader Advisory</h2>
-<p>
-  This wiki has been composed with the utmost care, discipline, and unnecessary attention to detail.<br />
-  By proceeding beyond this page, you acknowledge that:
-</p>
+Read [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) before the chapters. It explains the deliberate excess. The narrative then follows the order below; each chapter also links to its neighbours.
 
-<ul>
-  <li>You may lose several hours of your life reading procedural satire disguised as software documentation.</li>
-  <li>You may encounter terms such as “Global Hello Session”, “CI badge integration log”, and “Release Ritual Logbook”,
-      all referring to things that either barely exist or exist only to prove that they could.</li>
-  <li>You may experience a strange mix of admiration and despair at the level of professionalism
-      applied to a single <code>print("Hello, World!")</code>.</li>
-</ul>
+## The story, in reading order
 
-<p>
-  This project is not about saying hello.<br />
-  It is about saying hello <em>as if the survival of civilization depended on it.</em>
-</p>
+Release Rituals is the ceremonial overture. The releases follow in version order, then the chronicles of the return. Chapter numbers are reading positions, not release versions, dates, or commit numbers. Historical claims and proposals remain part of their original narrative context.
 
-<hr />
+- [001 — Release Rituals](https://github.com/VincentMardon/professional-hello-world/wiki/001-Release-Rituals)
+- [002 — Release 1.0.0 — Genesis](https://github.com/VincentMardon/professional-hello-world/wiki/002-Release-1.0.0-Genesis)
+- [003 — Release 1.0.1 — Visible CI](https://github.com/VincentMardon/professional-hello-world/wiki/003-Release-1.0.1-Visible-CI)
+- [004 — Release 2.0.0 — Materialization of the Greeting Layer](https://github.com/VincentMardon/professional-hello-world/wiki/004-Release-2.0.0-Materialization-of-the-Greeting-Layer)
+- [005 — Release 2.1.0 — The Prelaunch Era](https://github.com/VincentMardon/professional-hello-world/wiki/005-Release-2.1.0-The-Prelaunch-Era)
+- [006 — Release 2.1.1 — On the Role of Strong in Ceremonial Interfaces](https://github.com/VincentMardon/professional-hello-world/wiki/006-Release-2.1.1-On-the-Role-of-Strong-in-Ceremonial-Interfaces)
+- [007 — Release 2.1.2 — The Italic Rebellion](https://github.com/VincentMardon/professional-hello-world/wiki/007-Release-2.1.2-The-Italic-Rebellion)
+- [008 — The Department of Remaining Energy](https://github.com/VincentMardon/professional-hello-world/wiki/008-The-Department-of-Remaining-Energy)
+- [009 — The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.](https://github.com/VincentMardon/professional-hello-world/wiki/009-The-Greeting-Has-Shipped)
+- [010 — The Framework Is Awake. The Artist Is Going to Bed.](https://github.com/VincentMardon/professional-hello-world/wiki/010-The-Framework-Is-Awake)
+- [011 — The Artist Has a Deadline. The Greeting Has Padding.](https://github.com/VincentMardon/professional-hello-world/wiki/011-The-Greeting-Has-Padding)
+- [012 — Humanity May Proceed. The Greeting Will Wait.](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait)
+- [013 — The World Has Been Notified. One Python File Has Been Removed.](https://github.com/VincentMardon/professional-hello-world/wiki/013-The-Terminal-Has-Stood-Down)
+- [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
 
-<h2>🏛️ Wiki Structure</h2>
-<p>
-  The documentation is divided into several departments, each one more essential than the last:
-</p>
+## Latest dispatch
 
-<ul>
-  <li><a href="./Mission-and-Values">Mission and Values</a> — Learn why we take greeting the world so seriously.</li>
-  <li><a href="./Contribution-Process">Contribution Process</a> — Participate in the most formal one-line project ever built.</li>
-  <li><a href="./FAQ">FAQ</a> — Because people keep asking “why?”.</li>
-  <li><a href="./Release-Rituals">Release Rituals</a> — Discover how we celebrate each new version of nothingness.</li>
-  <li><a href="./The-Philosophy-of-Overengineering">The Philosophy of Overengineering</a> — The manifesto you didn’t know you needed.</li>
-  <li><a href="./CI-Badge-Integration-Log">CI Badge Integration Log</a> — Because even the badge has lore now.</li>
-</ul>
+[014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority) explains why boredom has led to numbered chapters. Its fictional sorting exercise leaves its cardboard boundary and receives a very poor evaluation from the neighbouring archivist. No such incident occurred during this maintenance.
 
-<p>
-  More departments will be added as the project evolves — or rather, as the documentation evolves faster than the code.
-</p>
+## The Ministry of Necessary Detours
 
-<hr />
+These pages remain unnumbered. The titles are theatrical; the directions are practical.
 
-<h2>🧭 Purpose Statement</h2>
-<p>
-  The purpose of this wiki is to ensure that no reader, developer, or accidental visitor
-  ever leaves this repository with the illusion that “Hello, World!” was a simple thing.
-</p>
-<p>
-  Each paragraph is a gentle invitation to reflect upon our collective ability
-  to overthink the obvious, automate the trivial, and ship the ridiculous — on time.
-</p>
+| Administrative route | Destination | Use it to |
+| --- | --- | --- |
+| Orientation / Reception and Routing | Home (this page) | Find your place |
+| Orientation / Office of Prior Justification | [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) | Read the prologue |
+| Orientation / Directorate of Declared Intent | [Mission and Values](https://github.com/VincentMardon/professional-hello-world/wiki/Mission-and-Values) | Understand the purpose |
+| Objections / Counter for Recurring Doubt | [FAQ](https://github.com/VincentMardon/professional-hello-world/wiki/FAQ) | Ask why |
+| Authorizations / Bureau of Voluntary Complication | [Contribution Process](https://github.com/VincentMardon/professional-hello-world/wiki/Contribution-Process) | Contribute |
+| Authorizations / Registry of Delegated Authority | [AGENTS](https://github.com/VincentMardon/professional-hello-world/wiki/AGENTS) | Read the assistant's mandate |
 
-<hr />
+## Archival notice
 
-<h2>🕰️ TL;DR</h2>
-<p>
-  You don’t need to read all of this.<br />
-  But if you do, you might never look at <code>console.log("Hello, World!")</code> the same way again.
-</p>
+The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar repeats the reading route without requiring visitors to decipher the native alphabetical page list.
 
-<p><em>“Abandon efficiency, all ye who enter here.”</em></p>
+The wiki mixes historical release narratives, factual technical records, and clearly identified satire. The recent chronicles are AI-authored under Vincent's delegation. An imaginary department is not evidence that a feature exists or a test passed.
+
+The [public greeting](https://vincentmardon.github.io/professional-hello-world/) remains available. This reorganization concerns the wiki only.
+
+*Abandon efficiency, all ye who enter here. Reading order is now provided.*

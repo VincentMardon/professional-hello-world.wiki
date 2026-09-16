@@ -1,3 +1,9 @@
+**Chapter 003 — Release 1.0.1 — Visible CI**
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+
+---
+
 <html>
 <body>
 <!--StartFragment--><h3 data-start="221" data-end="233">Overview</h3>
@@ -84,3 +90,7 @@ to elevate even the smallest technical gesture into a ritual of documentation, t
 <!--EndFragment-->
 </body>
 </html>
+
+---
+
+[Previous: 002](https://github.com/VincentMardon/professional-hello-world/wiki/002-Release-1.0.0-Genesis) · [Next: 004](https://github.com/VincentMardon/professional-hello-world/wiki/004-Release-2.0.0-Materialization-of-the-Greeting-Layer) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
