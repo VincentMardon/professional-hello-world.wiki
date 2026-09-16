@@ -26,10 +26,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
 - [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
 - [016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer)
+- [017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open)
 
 ## Latest dispatch
 
-[016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer) stages Vincent's imaginary confrontation with society over an overlooked footer. The assistant acknowledges its excessive fiction disclaimers; the earlier chapters retain their prose. The Office of Lower-Page Affairs now supplies a shared and deliberately useless footer.
+[017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open) records commit #34, the pleasure of returning to code, and Vincent's regret about the documentation left behind when hello.py was removed. The escaped-agent story ends with the case unresolved and their destination permanently unknown.
 
 ## The Ministry of Necessary Detours
 

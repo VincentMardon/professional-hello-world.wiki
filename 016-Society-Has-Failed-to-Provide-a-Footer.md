@@ -102,4 +102,4 @@ At last, something is there to receive it.
 
 ---
 
-[Previous: 015](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 015](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out) · [Next: 017](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -24,6 +24,7 @@
 - [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
 - [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
 - [016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer)
+- [017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open)
 
 **Orientation / Declared Intent**
 
