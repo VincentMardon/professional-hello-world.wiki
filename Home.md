@@ -8,7 +8,14 @@
 
 <hr />
 
-<h2>Latest Chronicle — The Greeting Will Wait</h2>
+<h2>Latest Chronicle — The Terminal Has Stood Down</h2>
+<p>
+  Commit #33 removes the Python greeting and 57 lines. Vincent reports relief after a considered decision;
+  the fictional Council of Deliberate Retreat treats the deletion as a planetary diplomatic event.
+  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Terminal-Has-Stood-Down">The World Has Been Notified. One Python File Has Been Removed.</a>
+</p>
+<hr />
+<h2>Previous Chronicle — The Greeting Will Wait</h2>
 <p>
   Commit #32 changes no files and successfully deploys that decision. After a night disrupted by heat and mosquitoes,
   the artist welcomes a pause; the fictional administration proposes a colloquium to occupy the agents.
