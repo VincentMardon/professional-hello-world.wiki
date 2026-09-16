@@ -87,4 +87,4 @@ Somewhere beyond the authorized shelving, an entirely fictional agent is still l
 
 ---
 
-[Previous: 014](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 014](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority) · [Next: 016](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

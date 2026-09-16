@@ -25,10 +25,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [013 — The World Has Been Notified. One Python File Has Been Removed.](https://github.com/VincentMardon/professional-hello-world/wiki/013-The-Terminal-Has-Stood-Down)
 - [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
 - [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
+- [016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer)
 
 ## Latest dispatch
 
-[015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out) records the opening of an unnumbered guestbook because the pause has become boring. Its first entry is a complete English translation of a prompt and response supplied by Vincent and attributed to Google AI. In the continuing archive fiction, some escaped agents have still not returned.
+[016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer) stages Vincent's imaginary confrontation with society over an overlooked footer. The assistant acknowledges its excessive fiction disclaimers; the earlier chapters retain their prose. The Office of Lower-Page Affairs now supplies a shared and deliberately useless footer.
 
 ## The Ministry of Necessary Detours
 
