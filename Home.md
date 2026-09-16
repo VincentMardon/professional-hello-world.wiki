@@ -27,10 +27,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
 - [016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer)
 - [017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open)
+- [018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip)
 
 ## Latest dispatch
 
-[017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open) records commit #34, the pleasure of returning to code, and Vincent's regret about the documentation left behind when hello.py was removed. The escaped-agent story ends with the case unresolved and their destination permanently unknown.
+[018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip) records a forgotten push, the fatigue of official inactivity, and a commit message exceeding its visible hover. Two displayed lines acquire an appropriately disproportionate complaint about the tools available to document them.
 
 ## The Ministry of Necessary Detours
 

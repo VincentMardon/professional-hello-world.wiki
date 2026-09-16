@@ -120,4 +120,4 @@ As for the missing agents, the last line of their file is left exactly as it sta
 
 ---
 
-[Previous: 016](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 016](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer) · [Next: 018](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -25,6 +25,7 @@
 - [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
 - [016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer)
 - [017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open)
+- [018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip)
 
 **Orientation / Declared Intent**
 
