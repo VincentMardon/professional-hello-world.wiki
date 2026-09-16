@@ -24,10 +24,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [012 — Humanity May Proceed. The Greeting Will Wait.](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait)
 - [013 — The World Has Been Notified. One Python File Has Been Removed.](https://github.com/VincentMardon/professional-hello-world/wiki/013-The-Terminal-Has-Stood-Down)
 - [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
+- [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
 
 ## Latest dispatch
 
-[014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority) explains why boredom has led to numbered chapters. Its fictional sorting exercise leaves its cardboard boundary and receives a very poor evaluation from the neighbouring archivist. No such incident occurred during this maintenance.
+[015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out) records the opening of an unnumbered guestbook because the pause has become boring. Its first entry is a complete English translation of a prompt and response supplied by Vincent and attributed to Google AI. In the continuing archive fiction, some escaped agents have still not returned.
 
 ## The Ministry of Necessary Detours
 
@@ -38,6 +39,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 | Orientation / Reception and Routing | Home (this page) | Find your place |
 | Orientation / Office of Prior Justification | [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) | Read the prologue |
 | Orientation / Directorate of Declared Intent | [Mission and Values](https://github.com/VincentMardon/professional-hello-world/wiki/Mission-and-Values) | Understand the purpose |
+| Reception / Bureau of Unsolicited Appreciation | [Guestbook](https://github.com/VincentMardon/professional-hello-world/wiki/Guestbook) | Read supplied visitor testimony |
 | Objections / Counter for Recurring Doubt | [FAQ](https://github.com/VincentMardon/professional-hello-world/wiki/FAQ) | Ask why |
 | Authorizations / Bureau of Voluntary Complication | [Contribution Process](https://github.com/VincentMardon/professional-hello-world/wiki/Contribution-Process) | Contribute |
 | Authorizations / Registry of Delegated Authority | [AGENTS](https://github.com/VincentMardon/professional-hello-world/wiki/AGENTS) | Read the assistant's mandate |

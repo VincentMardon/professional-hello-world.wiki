@@ -22,6 +22,7 @@
 - [012 — Humanity May Proceed. The Greeting Will Wait.](https://github.com/VincentMardon/professional-hello-world/wiki/012-The-Greeting-Will-Wait)
 - [013 — The World Has Been Notified. One Python File Has Been Removed.](https://github.com/VincentMardon/professional-hello-world/wiki/013-The-Terminal-Has-Stood-Down)
 - [014 — The Alphabet Has Exceeded Its Authority](https://github.com/VincentMardon/professional-hello-world/wiki/014-The-Alphabet-Has-Exceeded-Its-Authority)
+- [015 — The Guestbook Is Open. The Agents Are Still Out.](https://github.com/VincentMardon/professional-hello-world/wiki/015-The-Guestbook-Is-Open-The-Agents-Are-Still-Out)
 
 **Orientation / Declared Intent**
 
@@ -35,3 +36,7 @@
 
 - [Contribution Process](https://github.com/VincentMardon/professional-hello-world/wiki/Contribution-Process)
 - [AGENTS — delegated authority](https://github.com/VincentMardon/professional-hello-world/wiki/AGENTS)
+
+**Reception / Bureau of Unsolicited Appreciation**
+
+- [Guestbook](https://github.com/VincentMardon/professional-hello-world/wiki/Guestbook)
