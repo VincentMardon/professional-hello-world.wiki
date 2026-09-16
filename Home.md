@@ -8,7 +8,14 @@
 
 <hr />
 
-<h2>Latest Chronicle — The Greeting Has Padding</h2>
+<h2>Latest Chronicle — The Greeting Will Wait</h2>
+<p>
+  Commit #32 changes no files and successfully deploys that decision. After a night disrupted by heat and mosquitoes,
+  the artist welcomes a pause; the fictional administration proposes a colloquium to occupy the agents.
+  Read <a href="https://github.com/VincentMardon/professional-hello-world/wiki/The-Greeting-Will-Wait">Humanity May Proceed. The Greeting Will Wait.</a>
+</p>
+<hr />
+<h2>Previous Chronicle — The Greeting Has Padding</h2>
 <p>
   Commit #31 gives the greeting three CSS declarations, Vanilla Extract, and a successful Pages deployment.
   A pressured day leaves room for one commit, better energy, and the pleasure of learning.
