@@ -122,4 +122,4 @@ The void has passed inspection. It has not been asked to make everything better.
 
 ---
 
-[Previous: 019](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 019](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day) · [Next: 021](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

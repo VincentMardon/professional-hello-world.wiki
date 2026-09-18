@@ -28,6 +28,7 @@
 - [018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip)
 - [019 — The Blank Line Arrives on the Wrong Day](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day)
 - [020 — The Void Has Passed Inspection. The Artist Is Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection)
+- [021 — The Demonic Rush Has Permission to End](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End)
 
 **Orientation / Declared Intent**
 
