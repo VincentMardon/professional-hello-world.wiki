@@ -28,10 +28,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [016 — Society Has Failed to Provide a Footer](https://github.com/VincentMardon/professional-hello-world/wiki/016-Society-Has-Failed-to-Provide-a-Footer)
 - [017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open)
 - [018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip)
+- [019 — The Blank Line Arrives on the Wrong Day](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day)
 
 ## Latest dispatch
 
-[018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip) records a forgotten push, the fatigue of official inactivity, and a commit message exceeding its visible hover. Two displayed lines acquire an appropriately disproportionate complaint about the tools available to document them.
+[019 — The Blank Line Arrives on the Wrong Day](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day) records the rejection of pull request #1, an occupied commit number, and Vincent's bad mood following private events outside the project. The proposed line break receives a procedural hearing; the private events receive no public dossier.
 
 ## The Ministry of Necessary Detours
 

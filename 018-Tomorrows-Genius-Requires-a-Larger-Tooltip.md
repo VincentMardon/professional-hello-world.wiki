@@ -114,4 +114,4 @@ Tomorrow's genius may retain his title. The two lines may retain their position.
 
 ---
 
-[Previous: 017](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 017](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open) · [Next: 019](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
