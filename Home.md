@@ -29,10 +29,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [017 — The Greeting Finds Its Centre. The Case Remains Open.](https://github.com/VincentMardon/professional-hello-world/wiki/017-The-Greeting-Finds-Its-Centre-The-Case-Remains-Open)
 - [018 — Tomorrow's Genius Requires a Larger Tooltip](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip)
 - [019 — The Blank Line Arrives on the Wrong Day](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day)
+- [020 — The Void Has Passed Inspection. The Artist Is Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection)
 
 ## Latest dispatch
 
-[019 — The Blank Line Arrives on the Wrong Day](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day) records the rejection of pull request #1, an occupied commit number, and Vincent's bad mood following private events outside the project. The proposed line break receives a procedural hearing; the private events receive no public dossier.
+[020 — The Void Has Passed Inspection. The Artist Is Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection) records the published EmptyLine component, its successful deployment, and fatigue from a private dispute seriously disrupting the project. A fictional committee revisits the autonomous-agent question without acquiring an answer.
 
 ## The Ministry of Necessary Detours
 

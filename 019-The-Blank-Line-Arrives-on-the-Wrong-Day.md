@@ -110,4 +110,4 @@ Number 35 remains occupied.
 
 ---
 
-[Previous: 018](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 018](https://github.com/VincentMardon/professional-hello-world/wiki/018-Tomorrows-Genius-Requires-a-Larger-Tooltip) · [Next: 020](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

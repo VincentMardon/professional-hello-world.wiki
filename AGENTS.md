@@ -41,7 +41,7 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 ## Narrative Numbering and Reader Navigation
 
-- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `019`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
+- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `020`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
 - Keep `Home.md`, `AGENTS.md`, `Contribution-Process.md`, `FAQ.md`, `Mission-and-Values.md`, `The-Philosophy-of-Overengineering.md`, and `Guestbook.md` unnumbered with their established names.
 - The philosophy page is the unnumbered prologue. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
 - Maintain previous/next chapter links, the complete Home reading guide, and `_Sidebar.md` when adding a chapter. The sidebar is navigation infrastructure and is not a numbered episode.
@@ -76,3 +76,10 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Vincent explicitly included main-project commit #35 in the check-in and chronicle workflow despite its configuration-and-documentation scope. Do not omit the conversation merely because a published implementation-related change is in configuration rather than application source. The established documentation-only exclusion otherwise remains applicable unless he requests a chronicle.
 - Keep reserved local ideas, private filenames, and their contents out of public wiki text and assets without explicit disclosure authorization. A screenshot supplied as context may contain such information; inspect before deciding whether to publish it. Chapter 018 describes the screenshot without uploading it.
 - Frame UI complaints to the level of evidence available: a clipped still image establishes visible clipping, not universal absence of scrolling or fault attributable to a particular maintainer.
+
+## Chapter 020: Authorized Narrative Reopening
+
+- On September 18, Vincent explicitly reopened fictional speculation about autonomous agents around the account `sluchaino666`. This supersedes the restriction on revisiting the question for this narrative direction; preserve chapter 017 as historical prose.
+- Keep the speculation inside a clear fictional frame. No autonomous identity, connection to the earlier agents, destination, or real security incident has been established. Do not present fictional suspicion as an investigation result.
+- For this installment, the authorized personal account is fatigue and a private dispute seriously disrupting the project's progress. Keep the dispute vague; add no incident details or account of correspondence.
+- Deferred external announcements are outside this installment. Do not insert them as facts, rumors, or anticipated explanations.
