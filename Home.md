@@ -32,10 +32,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [020 — The Void Has Passed Inspection. The Artist Is Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection)
 - [021 — The Demonic Rush Has Permission to End](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End)
 - [022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand)
+- [023 — Release 3.0.0 — The Great Invisible Reconstruction](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction)
 
 ## Latest dispatch
 
-[022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand) records commit #38: four page tests, a successful CI run and deployment, and a day off that Vincent describes as a turning point, giving him room for the project without friction.
+[023 — Release 3.0.0 — The Great Invisible Reconstruction](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction) celebrates the published major release: a rebuilt frontend, four page tests, verified publication, and a familiar greeting whose decorative interval now belongs to version 3.0.0.
 
 ## The Ministry of Necessary Detours
 

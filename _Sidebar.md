@@ -30,6 +30,7 @@
 - [020 — The Void Has Passed Inspection. The Artist Is Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection)
 - [021 — The Demonic Rush Has Permission to End](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End)
 - [022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand)
+- [023 — Release 3.0.0 — The Great Invisible Reconstruction](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction)
 
 **Orientation / Declared Intent**
 

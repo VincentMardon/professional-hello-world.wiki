@@ -109,4 +109,4 @@ That is the turning point this chapter records.
 
 ---
 
-[Previous: 021](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 021](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End) · [Next: 023](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
