@@ -31,10 +31,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [019 — The Blank Line Arrives on the Wrong Day](https://github.com/VincentMardon/professional-hello-world/wiki/019-The-Blank-Line-Arrives-on-the-Wrong-Day)
 - [020 — The Void Has Passed Inspection. The Artist Is Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection)
 - [021 — The Demonic Rush Has Permission to End](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End)
+- [022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand)
 
 ## Latest dispatch
 
-[021 — The Demonic Rush Has Permission to End](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End) records commit #37: real CI checks, one build passed to publication, and a verified deployment. The planned test suite waits while a tiring rush ends with permission to sleep.
+[022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand) records commit #38: four page tests, a successful CI run and deployment, and a day off that Vincent describes as a turning point, giving him room for the project without friction.
 
 ## The Ministry of Necessary Detours
 

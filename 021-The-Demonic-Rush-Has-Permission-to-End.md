@@ -121,4 +121,4 @@ It is allowed to end.
 
 ---
 
-[Previous: 020](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 020](https://github.com/VincentMardon/professional-hello-world/wiki/020-The-Void-Has-Passed-Inspection) · [Next: 022](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
