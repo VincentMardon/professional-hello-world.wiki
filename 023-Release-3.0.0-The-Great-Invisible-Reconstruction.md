@@ -100,4 +100,4 @@ Version 3.0.0 is public. The promise still says “Coming soon ...”. The space
 
 ---
 
-[Previous: 022](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 022](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand) · [Next: 024](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
