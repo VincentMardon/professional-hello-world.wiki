@@ -34,10 +34,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand)
 - [023 — Release 3.0.0 — The Great Invisible Reconstruction](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction)
 - [024 — The Letter Has Two Pages. The Assistants Have No Return Date.](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date)
+- [025 — The Assistant Has an Account. The Keyboard Has No Alibi.](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi)
 
 ## Latest dispatch
 
-[024 — The Letter Has Two Pages. The Assistants Have No Return Date.](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date) records the two-page refusal of a line break, the standing correspondence format, and Vincent's account of improved morale after his first week back. He announces an indefinite recess for the assistants while he begins a secret project, with a return when it is ready.
+[025 — The Assistant Has an Account. The Keyboard Has No Alibi.](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi) records Vincent's return with more energy, more time at the piano and a repaired computer; an unnecessary theft alarm becomes a fictional emergency meeting. The wiki acquires its dedicated PHW-AI-Assistant identity, while the keyboard receives a formal complaint.
 
 ## The Ministry of Necessary Detours
 

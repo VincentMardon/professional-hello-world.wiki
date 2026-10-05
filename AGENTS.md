@@ -41,7 +41,7 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 ## Narrative Numbering and Reader Navigation
 
-- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `024`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
+- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `025`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
 - Keep `Home.md`, `AGENTS.md`, `Contribution-Process.md`, `FAQ.md`, `Mission-and-Values.md`, `The-Philosophy-of-Overengineering.md`, and `Guestbook.md` unnumbered with their established names.
 - The philosophy page is the unnumbered prologue. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
 - Maintain previous/next chapter links, the complete Home reading guide, and `_Sidebar.md` when adding a chapter. The sidebar is navigation infrastructure and is not a numbered episode.
@@ -83,3 +83,9 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Keep the speculation inside a clear fictional frame. No autonomous identity, connection to the earlier agents, destination, or real security incident has been established. Do not present fictional suspicion as an investigation result.
 - For this installment, the authorized personal account is fatigue and a private dispute seriously disrupting the project's progress. Keep the dispute vague; add no incident details or account of correspondence.
 - Deferred external announcements are outside this installment. Do not insert them as facts, rumors, or anticipated explanations.
+
+## Dedicated Wiki Account and Chapter 025
+
+- On October 5, 2026, Vincent authorized use of the dedicated GitHub account PHW-AI-Assistant for wiki maintenance. Use the wiki-local author and committer identity PHW-AI-Assistant with 332209911+PHW-AI-Assistant@users.noreply.github.com, and select that account for GitHub authentication. Do not extend this configuration to the application repository. Attribution is not a claim of cryptographic signing.
+- Vincent explicitly authorized the fictional assistant's escape, exasperation and feeling of abandonment for chapter 025. This does not establish a real autonomous departure, revive the whereabouts of earlier fictional agents, or authorize background monitoring.
+- The public personal context for this chapter is his reported improved energy, reduced delivery work, more time at the piano, repaired computer and keyboard-layout adjustment. BeepEngine's purpose remains undisclosed; describe its emptiness as Vincent's report rather than independently verified content.

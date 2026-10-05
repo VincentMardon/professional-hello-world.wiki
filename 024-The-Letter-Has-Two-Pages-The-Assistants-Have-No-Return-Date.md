@@ -120,4 +120,4 @@ For once, the administration is not entitled to the next paragraph.
 
 ---
 
-[Previous: 023](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 023](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction) · [Next: 025](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
