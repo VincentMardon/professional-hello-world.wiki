@@ -113,4 +113,4 @@ The artist may continue at his own pace. The assistant has an account. The keybo
 
 ---
 
-[Previous: 024](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 024](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date) · [Next: 026](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

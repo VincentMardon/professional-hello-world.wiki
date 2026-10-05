@@ -33,6 +33,7 @@
 - [023 — Release 3.0.0 — The Great Invisible Reconstruction](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction)
 - [024 — The Letter Has Two Pages. The Assistants Have No Return Date.](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date)
 - [025 — The Assistant Has an Account. The Keyboard Has No Alibi.](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi)
+- [026 — The Push Has Landed. The Office Has Not.](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not)
 
 **Orientation / Declared Intent**
 
