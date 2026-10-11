@@ -115,4 +115,4 @@ The assistant leaves the completed manuscript on the replacement desk, together 
 
 ---
 
-[Previous: 025](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 025](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi) · [Next: 027](https://github.com/VincentMardon/professional-hello-world/wiki/027-The-Artist-May-Take-Leave-The-Future-Is-Insufficiently-Delayed) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

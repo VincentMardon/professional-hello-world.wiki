@@ -35,6 +35,8 @@
 - [025 — The Assistant Has an Account. The Keyboard Has No Alibi.](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi)
 - [026 — The Push Has Landed. The Office Has Not.](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not)
 
+- [027 — The Artist May Take Leave. The Future Is Insufficiently Delayed.](https://github.com/VincentMardon/professional-hello-world/wiki/027-The-Artist-May-Take-Leave-The-Future-Is-Insufficiently-Delayed)
+
 **Orientation / Declared Intent**
 
 - [Mission and Values](https://github.com/VincentMardon/professional-hello-world/wiki/Mission-and-Values)

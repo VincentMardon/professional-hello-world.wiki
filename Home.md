@@ -37,9 +37,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [025 — The Assistant Has an Account. The Keyboard Has No Alibi.](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi)
 - [026 — The Push Has Landed. The Office Has Not.](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not)
 
+- [027 — The Artist May Take Leave. The Future Is Insufficiently Delayed.](https://github.com/VincentMardon/professional-hello-world/wiki/027-The-Artist-May-Take-Leave-The-Future-Is-Insufficiently-Delayed)
+
 ## Latest dispatch
 
-[026 — The Push Has Landed. The Office Has Not.](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not) turns the previous publication into an explicitly fictional office explosion and records the revised handover: local drafts and a proposed commit message from the assistant, followed by Vincent's review, commit and push.
+[027 — The Artist May Take Leave. The Future Is Insufficiently Delayed.](https://github.com/VincentMardon/professional-hello-world/wiki/027-The-Artist-May-Take-Leave-The-Future-Is-Insufficiently-Delayed) chronicles the introduction of beep-engine, the separate dependency maintenance, and Vincent's reported satisfaction and opportunity to take leave. The Bureau of Strategic Postponement finds the future insufficiently delayed; its plans remain undisclosed.
 
 ## The Ministry of Necessary Detours
 
