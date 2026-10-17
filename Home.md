@@ -48,10 +48,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized)
 - [036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired)
 - [037 — Two Headings Before Departure.](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure)
+- [038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority)
 
 ## Latest dispatch
 
-[037 — Two Headings Before Departure.](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure) records the first implemented step of the new audio-page design: a shared header with two heading levels and updated assertions. Vincent feels some time pressure before leaving and reflects on concentration; the Bureau of Remaining Minutes is denied authority to demand the rest of the screen.
+[038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority) chronicles AudioTestPanel, its client boundary and the page's two principal blocks. Vincent's sense of urgency increases somewhat before departure; the clock nevertheless receives no authority to turn the remaining layout into an emergency requirement.
 
 ## The Ministry of Necessary Detours
 
