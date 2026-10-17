@@ -41,6 +41,7 @@
 - [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
 - [031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps)
 - [032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity)
+- [033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate)
 
 **Orientation / Declared Intent**
 

@@ -142,4 +142,4 @@ Their counter now has one too.
 
 ---
 
-[Previous: 031](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 031](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps) · [Next: 033](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

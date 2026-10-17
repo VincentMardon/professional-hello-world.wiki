@@ -43,10 +43,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
 - [031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps)
 - [032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity)
+- [033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate)
 
 ## Latest dispatch
 
-[032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity) chronicles SoundSelector, typed props and controlled state. Two sound choices acquire a component contract, while a label association receives a case-sensitive identity check before publication.
+[033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate) gives prominence to Vincent's continuing enthusiasm and motivation during his return to code. SampleRateSelector supplies the technical occasion: two frequencies acquire typed props and separate premises, while the Bureau of Sampling Frequencies discovers that pleasure cannot be measured in hertz.
 
 ## The Ministry of Necessary Detours
 
