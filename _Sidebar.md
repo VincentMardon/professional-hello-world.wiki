@@ -45,6 +45,7 @@
 - [034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues)
 - [035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized)
 - [036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired)
+- [037 — Two Headings Before Departure.](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure)
 
 **Orientation / Declared Intent**
 

@@ -200,4 +200,4 @@ The archive does not set a deadline for the person who will decide when to retur
 
 ---
 
-[Previous: 035](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 035](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized) · [Next: 037](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
