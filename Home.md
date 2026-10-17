@@ -40,10 +40,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [027 — The Artist May Take Leave. The Future Is Insufficiently Delayed.](https://github.com/VincentMardon/professional-hello-world/wiki/027-The-Artist-May-Take-Leave-The-Future-Is-Insufficiently-Delayed)
 - [028 - The Volume Has a Ministry. Silence Requires an Application.](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry)
 - [029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices)
+- [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
 
 ## Latest dispatch
 
-[029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices) chronicles the first extraction from the audio-test page, following [chapter 028's account of the new audio controls](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry). Vincent reports more sleep and better form; the institution responds by finding separate accommodation for two declarations.
+[030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception) chronicles the extraction of engine initialization into useBeepEngine. Two states and an effect acquire their own office; the page retains its controls and playback reporting. The reception desk also learns the precise limits of a cancellation flag.
 
 ## The Ministry of Necessary Detours
 

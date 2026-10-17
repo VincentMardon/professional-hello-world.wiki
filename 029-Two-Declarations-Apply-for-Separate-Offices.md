@@ -128,4 +128,4 @@ Its relocation application can wait until the next chapter.
 
 ---
 
-[Previous: 028](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 028](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry) · [Next: 030](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
