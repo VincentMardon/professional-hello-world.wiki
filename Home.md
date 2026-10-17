@@ -42,10 +42,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices)
 - [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
 - [031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps)
+- [032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity)
 
 ## Latest dispatch
 
-[031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps) chronicles useAudioTest, hook composition and the transfer of settings and playback behind the page. Vincent finds returning to code after a week of rest motivating and pleasant; the Department of Audible Operations responds by making internal routing more elaborate.
+[032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity) chronicles SoundSelector, typed props and controlled state. Two sound choices acquire a component contract, while a label association receives a case-sensitive identity check before publication.
 
 ## The Ministry of Necessary Detours
 

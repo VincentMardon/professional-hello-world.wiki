@@ -146,4 +146,4 @@ The counter remains open.
 
 ---
 
-[Previous: 030](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 030](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception) · [Next: 032](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
