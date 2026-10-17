@@ -166,4 +166,4 @@ The archive preserves that statement and leaves the next step available, without
 
 ---
 
-[Previous: 037](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 037](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure) · [Next: 039](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

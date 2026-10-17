@@ -47,6 +47,7 @@
 - [036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired)
 - [037 — Two Headings Before Departure.](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure)
 - [038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority)
+- [039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains)
 
 **Orientation / Declared Intent**
 

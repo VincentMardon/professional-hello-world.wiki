@@ -49,10 +49,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired)
 - [037 — Two Headings Before Departure.](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure)
 - [038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority)
+- [039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains)
 
 ## Latest dispatch
 
-[038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority) chronicles AudioTestPanel, its client boundary and the page's two principal blocks. Vincent's sense of urgency increases somewhat before departure; the clock nevertheless receives no authority to turn the remaining layout into an emergency requirement.
+[039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains) records the outer flexbox composition of header and panel. Vincent estimates that one or two steps remain possible before departure; the Bureau of Remaining Minutes is forbidden to reinterpret that margin as a complete redesign.
 
 ## The Ministry of Necessary Detours
 
