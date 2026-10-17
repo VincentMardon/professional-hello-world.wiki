@@ -45,10 +45,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity)
 - [033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate)
 - [034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues)
+- [035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized)
 
 ## Latest dispatch
 
-[034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues) follows Vincent's continuing enthusiasm as VolumeControl acquires its own premises. The component presents percentages; the hook retains engine gain conversion. The Ministry opens 101 positions, including a fully authorized counter for silence.
+[035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized) continues the account of Vincent's enthusiastic return as PlaybackControls groups the Play button and status. Three props govern the counter, an asynchronous callback retains its route, and a React fragment refuses an additional wall.
 
 ## The Ministry of Necessary Detours
 

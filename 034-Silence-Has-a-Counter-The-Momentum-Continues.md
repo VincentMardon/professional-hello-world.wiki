@@ -170,4 +170,4 @@ The public counter remains open, even at zero.
 
 ---
 
-[Previous: 033](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 033](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate) · [Next: 035](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
