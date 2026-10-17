@@ -41,10 +41,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [028 - The Volume Has a Ministry. Silence Requires an Application.](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry)
 - [029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices)
 - [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
+- [031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps)
 
 ## Latest dispatch
 
-[030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception) chronicles the extraction of engine initialization into useBeepEngine. Two states and an effect acquire their own office; the page retains its controls and playback reporting. The reception desk also learns the precise limits of a cancellation flag.
+[031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps) chronicles useAudioTest, hook composition and the transfer of settings and playback behind the page. Vincent finds returning to code after a week of rest motivating and pleasant; the Department of Audible Operations responds by making internal routing more elaborate.
 
 ## The Ministry of Necessary Detours
 

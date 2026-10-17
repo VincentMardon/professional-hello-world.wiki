@@ -142,4 +142,4 @@ The greeting remains unchanged. The building has another office.
 
 ---
 
-[Previous: 029](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 029](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices) · [Next: 031](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

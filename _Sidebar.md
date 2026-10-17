@@ -39,6 +39,7 @@
 - [028 - The Volume Has a Ministry. Silence Requires an Application.](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry)
 - [029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices)
 - [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
+- [031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps)
 
 **Orientation / Declared Intent**
 
