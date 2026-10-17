@@ -44,10 +44,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [031 — The Public Counter Delegates Its Beeps.](https://github.com/VincentMardon/professional-hello-world/wiki/031-The-Public-Counter-Delegates-Its-Beeps)
 - [032 — Two Props and a Case of Mistaken Identity.](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity)
 - [033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate)
+- [034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues)
 
 ## Latest dispatch
 
-[033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate) gives prominence to Vincent's continuing enthusiasm and motivation during his return to code. SampleRateSelector supplies the technical occasion: two frequencies acquire typed props and separate premises, while the Bureau of Sampling Frequencies discovers that pleasure cannot be measured in hertz.
+[034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues) follows Vincent's continuing enthusiasm as VolumeControl acquires its own premises. The component presents percentages; the hook retains engine gain conversion. The Ministry opens 101 positions, including a fully authorized counter for silence.
 
 ## The Ministry of Necessary Detours
 

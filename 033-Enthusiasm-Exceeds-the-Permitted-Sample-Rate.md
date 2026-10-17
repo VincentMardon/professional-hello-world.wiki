@@ -178,4 +178,4 @@ That is allowed to be a substantial part of the story.
 
 ---
 
-[Previous: 032](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 032](https://github.com/VincentMardon/professional-hello-world/wiki/032-Two-Props-and-a-Case-of-Mistaken-Identity) · [Next: 034](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
