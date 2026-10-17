@@ -108,4 +108,4 @@ The Bureau of Strategic Postponement begins drafting a complaint about the speed
 
 ---
 
-[Previous: 026](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 026](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not) · [Next: 028](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

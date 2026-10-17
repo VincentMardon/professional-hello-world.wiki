@@ -2,7 +2,7 @@
 
 ## Scope and Authorization
 
-Vincent delegates local wiki maintenance to the assistant: read and edit documentation, create or reorganize pages, update navigation, and review the resulting changes. On October 5, 2026, he revised the publication workflow: leave proposed changes uncommitted for his local review, provide the complete proposed commit message in the conversation for him to copy and adapt, and let him execute the commit and push. Do not stage, commit or push unless he explicitly authorizes an exception for the stated scope.
+Vincent delegates complete wiki maintenance to the assistant, including editing, staging, committing and synchronizing with GitHub. His current instructions on October 17, 2026 supersede the earlier local-review workflow for future wiki maintenance. Routine wiki publication requires no additional editorial approval. Application code and application commits remain Vincent's responsibility.
 
 This authorization covers only `professional-hello-world.wiki`. It does not grant permission to modify application code or execute commits in the separate `professional-hello-world` repository, whose own AGENTS.md continues to apply there.
 
@@ -15,7 +15,7 @@ This authorization covers only `professional-hello-world.wiki`. It does not gran
 - Clearly identify AI-authored chronicles. Do not imply that Vincent personally wrote or reviewed every published sentence.
 - Distinguish existing implementation from proposals and historical satire. Check factual claims against available files and history.
 - Preserve existing user changes. Inspect status and remote history before publication; use ordinary commits and non-destructive synchronization, without force pushes or history rewriting.
-- Review the diff and relevant links before handing over local changes. Report what is ready for review, distinguish it from published work, and provide the complete commit-message draft in the conversation.
+- Review the diff and relevant links before publication. Report the actual publication and synchronization status accurately.
 
 ## Commit Ceremony
 
@@ -36,12 +36,12 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Make it easy for Vincent to say what may appear publicly and what should remain between us. Sharing personal context in conversation is not blanket permission to publish every detail. Use only the context he wants included; he may decline the personal discussion or ask for a technical chronicle instead.
 - Then give the wiki the full ceremonial treatment: an inventive, substantial English chronicle connecting the verified technical change, what Vincent is learning, and the public personal context he has chosen to share. Let each installment reflect the moment rather than repeat a fixed recovery narrative.
 - Celebrate tiny changes with disproportionate imagination. Do not impose a triumphant ending, fabricate an emotional breakthrough, or turn hardship into a productivity metric. Keep fictional institutions recognizably satirical and factual claims grounded.
-- Under the wiki delegation, create or update the appropriate page, maintain navigation and review the changes. Leave them local and uncommitted, and provide a complete commit-message draft with the wiki's next sequence number. Vincent reviews and executes the commit and push. Settling the personal context authorizes local preparation, not assistant publication.
+- Under the wiki delegation, create or update the appropriate page, maintain navigation and review the changes. Commit with the wiki's next sequence number and synchronize with GitHub once the personal context is settled. Report the published pages and synchronization status.
 - This is a conversation-triggered workflow, not a scheduled monitor or background automation.
 
 ## Narrative Numbering and Reader Navigation
 
-- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `027`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
+- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `029`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
 - Keep `Home.md`, `AGENTS.md`, `Contribution-Process.md`, `FAQ.md`, `Mission-and-Values.md`, `The-Philosophy-of-Overengineering.md`, and `Guestbook.md` unnumbered with their established names.
 - The philosophy page is the unnumbered prologue. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
 - Maintain previous/next chapter links, the complete Home reading guide, and `_Sidebar.md` when adding a chapter. The sidebar is navigation infrastructure and is not a numbered episode.
