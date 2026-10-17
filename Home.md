@@ -50,10 +50,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [037 — Two Headings Before Departure.](https://github.com/VincentMardon/professional-hello-world/wiki/037-Two-Headings-Before-Departure)
 - [038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority)
 - [039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains)
+- [040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave)
 
 ## Latest dispatch
 
-[039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains) records the outer flexbox composition of header and panel. Vincent estimates that one or two steps remain possible before departure; the Bureau of Remaining Minutes is forbidden to reinterpret that margin as a complete redesign.
+[040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave) chronicles the grouped selectors, two panel columns and vertical volume control. Vincent must leave and intends to resume tomorrow; the Ministry permits amplification upstairs while the remaining design keeps its place for another session.
 
 ## The Ministry of Necessary Detours
 
