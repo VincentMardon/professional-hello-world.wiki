@@ -46,10 +46,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate)
 - [034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues)
 - [035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized)
+- [036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired)
 
 ## Latest dispatch
 
-[035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized) continues the account of Vincent's enthusiastic return as PlaybackControls groups the Play button and status. Three props govern the counter, an asynchronous callback retains its route, and a React fragment refuses an additional wall.
+[036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired) chronicles ten audio tests, an initially stationary slider and a formatting correction. The larger test proposal tired Vincent somewhat; the account acknowledges that denser learning step and leaves the work remaining without a summons to continue immediately.
 
 ## The Ministry of Necessary Detours
 

@@ -44,6 +44,7 @@
 - [033 — Enthusiasm Exceeds the Permitted Sample Rate.](https://github.com/VincentMardon/professional-hello-world/wiki/033-Enthusiasm-Exceeds-the-Permitted-Sample-Rate)
 - [034 — Silence Has a Counter. The Momentum Continues.](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues)
 - [035 — The Button Has a Spokesperson. No Extra Wall Is Authorized.](https://github.com/VincentMardon/professional-hello-world/wiki/035-The-Button-Has-a-Spokesperson-No-Extra-Wall-Is-Authorized)
+- [036 — Ten Hearings, One Stationary Slider, and the Artist's Right to Be Tired.](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired)
 
 **Orientation / Declared Intent**
 

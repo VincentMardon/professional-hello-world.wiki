@@ -164,4 +164,4 @@ The archive leaves room for that pleasure, and the button remains available when
 
 ---
 
-[Previous: 034](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 034](https://github.com/VincentMardon/professional-hello-world/wiki/034-Silence-Has-a-Counter-The-Momentum-Continues) · [Next: 036](https://github.com/VincentMardon/professional-hello-world/wiki/036-Ten-Hearings-One-Stationary-Slider-and-the-Artists-Right-to-Be-Tired) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
