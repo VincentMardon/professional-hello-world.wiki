@@ -148,4 +148,4 @@ The personal account may remain short.
 
 ---
 
-[Previous: 041](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 041](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal) · [Next: 043](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -51,6 +51,7 @@
 - [040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave)
 - [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
 - [042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum)
+- [043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch)
 
 **Orientation / Declared Intent**
 

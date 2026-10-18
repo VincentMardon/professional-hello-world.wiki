@@ -53,10 +53,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave)
 - [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
 - [042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum)
+- [043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch)
 
 ## Latest dispatch
 
-[042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum) gives the status paragraph a dedicated frame while preserving its role and messages. Vincent remains serene and has nothing further to add; the Bureau of Supplementary Personal Context is instructed to put its questionnaire away.
+[043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch) gives sound and sample-rate selection matching row grids and control widths. Vincent is having lunch; the Bureau of Continuous Availability discovers that the meal has no assigned CSS column.
 
 ## The Ministry of Necessary Detours
 
