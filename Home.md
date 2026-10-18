@@ -96,10 +96,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window)
 - [048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward)
 - [049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent)
+- [050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader)
 
 ## Latest dispatch
 
-[049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent) follows the font choices, metallic lettering, shadow corrections, decorative rule, and final ivory glow that give the audio test header its logo-like presence.
+[050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader) records the native vertical control, eleven ivory graduations, permanently visible gold thumb, and illuminated housing shared with the percentage readout.
 
 ## The Ministry of Necessary Detours
 

@@ -61,6 +61,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 - [047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window)
 - [048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward)
 - [049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent)
+- [050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader)
 
 ---
 

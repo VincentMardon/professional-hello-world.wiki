@@ -96,4 +96,4 @@ Vincent approves the visual result. No new automated test execution, production 
 
 ---
 
-[Previous: 048](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 048](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward) · [Next: 050](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
