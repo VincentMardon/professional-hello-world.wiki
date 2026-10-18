@@ -51,10 +51,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority)
 - [039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains)
 - [040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave)
+- [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
 
 ## Latest dispatch
 
-[040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave) chronicles the grouped selectors, two panel columns and vertical volume control. Vincent must leave and intends to resume tomorrow; the Ministry permits amplification upstairs while the remaining design keeps its place for another session.
+[041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal) opens with Vincent's anticipation of resuming work and relief at being back. The playback command receives an SVG triangle and a round button while retaining its accessible name; a development hydration mismatch remains accurately recorded without an invented cause.
 
 ## The Ministry of Necessary Detours
 

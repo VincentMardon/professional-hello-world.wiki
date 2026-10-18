@@ -49,6 +49,7 @@
 - [038 — The Panel Takes the Client Papers. The Clock Requests Priority.](https://github.com/VincentMardon/professional-hello-world/wiki/038-The-Panel-Takes-the-Client-Papers-The-Clock-Requests-Priority)
 - [039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains)
 - [040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave)
+- [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
 
 **Orientation / Declared Intent**
 
