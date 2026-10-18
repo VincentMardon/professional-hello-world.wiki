@@ -94,4 +94,4 @@ No new automated test execution, production build, deployment verification, CI r
 
 ---
 
-[Previous: 049](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 049](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent) · [Next: 051](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -97,10 +97,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward)
 - [049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent)
 - [050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader)
+- [051 — The Counters Share Their Glass. The Arrows Complete a Revolution.](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution)
 
 ## Latest dispatch
 
-[050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader) records the native vertical control, eleven ivory graduations, permanently visible gold thumb, and illuminated housing shared with the percentage readout.
+[051 — The Counters Share Their Glass. The Arrows Complete a Revolution.](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution) records the shared glass housing, clockwise arrow animations, recessed open controls, and matching selector and picker widths.
 
 ## The Ministry of Necessary Detours
 
