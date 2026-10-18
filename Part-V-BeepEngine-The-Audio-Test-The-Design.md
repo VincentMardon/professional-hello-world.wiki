@@ -60,6 +60,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 - [046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill)
 - [047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window)
 - [048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward)
+- [049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent)
 
 ---
 

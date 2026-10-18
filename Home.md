@@ -95,10 +95,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill)
 - [047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window)
 - [048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward)
+- [049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent)
 
 ## Latest dispatch
 
-[048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward) records the translucent selectors, separated gold and gray option states, and the correction that returns both menus below their controls. Labels and selection logic retain their existing duties.
+[049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent) follows the font choices, metallic lettering, shadow corrections, decorative rule, and final ivory glow that give the audio test header its logo-like presence.
 
 ## The Ministry of Necessary Detours
 

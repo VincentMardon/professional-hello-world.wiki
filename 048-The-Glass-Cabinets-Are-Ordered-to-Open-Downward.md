@@ -96,4 +96,4 @@ No assistant browser inspection is claimed. The chapter records the inspected so
 
 ---
 
-[Previous: 047](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 047](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window) · [Next: 049](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
