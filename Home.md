@@ -94,10 +94,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
 - [046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill)
 - [047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window)
+- [048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward)
 
 ## Latest dispatch
 
-[047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window) follows the status frame through reduced height, a retained 18rem width, translucent glazing, reflections, and backdrop blur, with message logic preserved.
+[048 — The Glass Cabinets Are Ordered to Open Downward](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward) records the translucent selectors, separated gold and gray option states, and the correction that returns both menus below their controls. Labels and selection logic retain their existing duties.
 
 ## The Ministry of Necessary Detours
 

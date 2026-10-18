@@ -91,4 +91,4 @@ No new assistant browser inspection, automated test-suite run, production build,
 
 ---
 
-[Previous: 046](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 046](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill) · [Next: 048](https://github.com/VincentMardon/professional-hello-world/wiki/048-The-Glass-Cabinets-Are-Ordered-to-Open-Downward) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
