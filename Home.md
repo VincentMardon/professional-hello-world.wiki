@@ -98,10 +98,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [049 — The Header Receives Its Letters Patent](https://github.com/VincentMardon/professional-hello-world/wiki/049-The-Header-Receives-Its-Letters-Patent)
 - [050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader)
 - [051 — The Counters Share Their Glass. The Arrows Complete a Revolution.](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution)
+- [052 — One Pixel Establishes the Outer Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction)
 
 ## Latest dispatch
 
-[051 — The Counters Share Their Glass. The Arrows Complete a Revolution.](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution) records the shared glass housing, clockwise arrow animations, recessed open controls, and matching selector and picker widths.
+[052 — One Pixel Establishes the Outer Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction) records the darker shared glass variant, faint ivory perimeter, and responsive padding applied to the existing audio panel.
 
 ## The Ministry of Necessary Detours
 

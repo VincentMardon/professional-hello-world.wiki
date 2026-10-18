@@ -92,4 +92,4 @@ The preparation-time formatting issues are corrected in the published files. No 
 
 ---
 
-[Previous: 050](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 050](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader) · [Next: 052](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
