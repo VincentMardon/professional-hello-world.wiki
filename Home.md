@@ -6,9 +6,9 @@ A greeting, an artistic return, and an archive that has finally learned to count
 
 Read [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) before the chapters. It explains the deliberate excess. The narrative then follows the order below; each chapter also links to its neighbours.
 
-## The story, in four parts
+## The story, in five parts
 
-The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The Department of Excessive Filing has been granted four shelves.
+The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The Department of Excessive Filing has been granted a fifth shelf for the design phase.
 
 | Part | Chapters | Reading route |
 | --- | --- | --- |
@@ -16,6 +16,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | II | 008–023 | [The Return of the Artist](https://github.com/VincentMardon/professional-hello-world/wiki/Part-II-The-Return-of-the-Artist) |
 | III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
+| V | Future chapters | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 
 ## Complete chapter index
 
@@ -65,7 +66,7 @@ Letters, delegated authorship, fictional office upheaval, and leave interrupt th
 
 ### IV — [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test)
 
-The listening room develops into an audio test interface through selection, playback, state, feedback, and layout work. Chapter 044 is the current extent of this part, not a declared conclusion.
+The listening room develops into an audio test interface through selection, playback, state, feedback, and layout work. Part IV covers chapters 028–044; Part V opens the next phase with an explicit focus on design.
 
 - [028 - The Volume Has a Ministry. Silence Requires an Application.](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry)
 - [029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices)
@@ -85,6 +86,12 @@ The listening room develops into an audio test interface through selection, play
 - [043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch)
 - [044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name)
 
+
+### V — [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design)
+
+The next phase raises the visual ambition of the audio test page very high. Vincent reports that reaching the page still requires knowing its URL. The official opening records this intention; numbered design chronicles will follow.
+
+No numbered chapters have been added to Part V yet.
 
 ## Latest dispatch
 
@@ -106,7 +113,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 
 ## Archival notice
 
-The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the four parts, each with its chapter list. Chapter addresses remain unchanged by this four-part organization.
+The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the five parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
 
 The wiki mixes historical release narratives, factual technical records, and clearly identified satire. The recent chronicles are AI-authored under Vincent's delegation. An imaginary department is not evidence that a feature exists or a test passed.
 

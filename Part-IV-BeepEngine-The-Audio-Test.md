@@ -2,7 +2,7 @@
 
 **Chapters 028–044**
 
-The listening room develops into an audio test interface through selection, playback, state, feedback, and layout work. Chapter 044 is the current extent of this part, not a declared conclusion.
+The listening room develops into an audio test interface through selection, playback, state, feedback, and layout work. This part covers chapters 028–044. Part V opens the next phase with an explicit focus on design.
 
 This AI-authored reading guide organizes the archive. The original chapters retain their historical context, authorship notices, and distinctions between technical records and satire.
 
@@ -30,4 +30,4 @@ This AI-authored reading guide organizes the archive. The original chapters reta
 
 ---
 
-[Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Previous part: III](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude)
+[Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Previous part: III](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) · [Next part: V](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design)

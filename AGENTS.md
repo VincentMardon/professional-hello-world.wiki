@@ -96,9 +96,13 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Chapter 025 was published under the then-standing wiki delegation. The later local-review preference changes future workflow; do not describe the earlier push as a verified breach of a pre-existing prohibition.
 - Chapter 026 and the revised workflow are prepared locally for Vincent's review, commit and push. Preserve chapter 025 as history apart from navigation updates.
 
-## Four-Part Reading Structure
+## Reading Structure and the Design Phase
 
 - Preserve Vincent's four-part organization of October 18, 2026: I (001–007), II (008–023), III (024–027), IV (028–044 at the time of organization). The Part pages define their titles and introductions.
-- Maintain the four unnumbered Part pages, grouped complete Home index, compact part-based sidebar, and opening part link in each chapter. Preserve previous/next chapter links across boundaries.
+- Maintain the five unnumbered Part pages, grouped complete Home index, compact part-based sidebar, and opening part link in each chapter. Preserve previous/next chapter links across boundaries.
 - The philosophy page introduces the whole archive; Part I is the numbered narrative's prologue. Chapter 027 bridges the interlude and the audio test.
-- Inspect future chapters before extending a part or opening another. Chapter 044 is the current extent, not a declared conclusion. Preserve chapter addresses and historical bodies.
+- Inspect future chapters before extending a part or opening another. Part IV ends at chapter 044; Part V continues the archive with the design phase. Preserve chapter addresses and historical bodies.
+
+- On October 18, 2026, Vincent requested Part V, BeepEngine — The Audio Test — The Design, with an official satirical opening announcing very high design ambitions for the audio test page. This is an intention, not an implemented redesign.
+- Part V initially has no numbered chapter. Add future design chronicles there, using the next available chapter number after inspecting the archive. Keep chapters 028–044 in Part IV.
+- Attribute the page's continued dependence on knowing its URL to Vincent's report. Do not equate limited discoverability with authentication or publish the actual address in this opening.
