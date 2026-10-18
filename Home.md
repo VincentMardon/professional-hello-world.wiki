@@ -93,10 +93,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 
 - [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
 - [046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill)
+- [047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window)
 
 ## Latest dispatch
 
-[046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill) records the gold-rimmed 5rem Play button, its outlined and filled triangle states, simulated depth, reduced-motion treatment, and the Vanilla Extract selector correction.
+[047 — The Status Office Receives a Window](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window) follows the status frame through reduced height, a retained 18rem width, translucent glazing, reflections, and backdrop blur, with message logic preserved.
 
 ## The Ministry of Necessary Detours
 

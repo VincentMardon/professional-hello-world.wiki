@@ -90,4 +90,4 @@ No new automated test-suite run, production build, deployment verification, or a
 
 ---
 
-[Previous: 045](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 045](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments) · [Next: 047](https://github.com/VincentMardon/professional-hello-world/wiki/047-The-Status-Office-Receives-a-Window) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
