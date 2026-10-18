@@ -41,7 +41,7 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 ## Narrative Numbering and Reader Navigation
 
-- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `043`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
+- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `044`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
 - Keep `Home.md`, `AGENTS.md`, `Contribution-Process.md`, `FAQ.md`, `Mission-and-Values.md`, `The-Philosophy-of-Overengineering.md`, and `Guestbook.md` unnumbered with their established names.
 - The philosophy page is the unnumbered prologue. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
 - Maintain previous/next chapter links, the complete Home reading guide, and `_Sidebar.md` when adding a chapter. The sidebar is navigation infrastructure and is not a numbered episode.

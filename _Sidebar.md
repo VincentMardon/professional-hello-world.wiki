@@ -52,6 +52,7 @@
 - [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
 - [042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum)
 - [043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch)
+- [044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name)
 
 **Orientation / Declared Intent**
 

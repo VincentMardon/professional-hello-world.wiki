@@ -152,4 +152,4 @@ The meal requires no further paperwork.
 
 ---
 
-[Previous: 042](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 042](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum) · [Next: 044](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

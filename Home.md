@@ -54,10 +54,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
 - [042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum)
 - [043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch)
+- [044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name)
 
 ## Latest dispatch
 
-[043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch) gives sound and sample-rate selection matching row grids and control widths. Vincent is having lunch; the Bureau of Continuous Availability discovers that the meal has no assigned CSS column.
+[044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name) follows an observed truncation at 320 pixels through a small responsive correction and browser verification. Labels move above their lists, the selected sound regains its full visible name, and the inspection window must declare its actual width.
 
 ## The Ministry of Necessary Detours
 
