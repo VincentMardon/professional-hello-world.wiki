@@ -1,6 +1,6 @@
 # Part V — BeepEngine — The Audio Test — The Design
 
-**Official opening · October 18, 2026 · Future chapters**
+**Official opening · October 18, 2026 · Chapters 045 onward**
 
 *An AI-authored introduction commissioned by Vincent. This opening records the intended direction of the next phase; the institutions and decrees below belong to the project's satire.*
 
@@ -44,15 +44,19 @@ The Commission considers the disproportion entirely appropriate: an exceptionall
 
 Part IV retains chapters 028–044, including the interface and layout work already recorded there. Part V establishes a new editorial focus on the design ambitions that follow. It does not retroactively relocate those earlier chapters.
 
-No new numbered chapter is issued by this opening. The next chronicle will take the next available chapter number after the archive has been checked, and will record what has actually changed.
+The opening itself is unnumbered. The technical chronicles begin with chapter 045 and record what has actually changed.
 
 Until then, the design brief stands at its full ceremonial height.
 
 **Let the page acquire an unreasonable amount of presence. The visitor will still need to know where it is.**
 
+## Editorial remit
+
+At Vincent's request, all of Part V follows a purely technical account: implementation, design decisions, learning, and verification. Its ceremonial satire continues around the work; personal accounts are outside this part's remit.
+
 ## Chapters in reading order
 
-No numbered chapters have been added to this part yet. Future design chronicles will be listed here.
+- [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
 
 ---
 

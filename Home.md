@@ -16,7 +16,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | II | 008–023 | [The Return of the Artist](https://github.com/VincentMardon/professional-hello-world/wiki/Part-II-The-Return-of-the-Artist) |
 | III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
-| V | Future chapters | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
+| V | 045 onward | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 
 ## Complete chapter index
 
@@ -89,13 +89,13 @@ The listening room develops into an audio test interface through selection, play
 
 ### V — [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design)
 
-The next phase raises the visual ambition of the audio test page very high. Vincent reports that reaching the page still requires knowing its URL. The official opening records this intention; numbered design chronicles will follow.
+The next phase raises the visual ambition of the audio test page very high. Vincent reports that reaching the page still requires knowing its URL. The official opening records this intention; its chronicles document implementation, design choices, and verification.
 
-No numbered chapters have been added to Part V yet.
+- [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
 
 ## Latest dispatch
 
-[044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name) follows an observed truncation at 320 pixels through a small responsive correction and browser verification. Labels move above their lists, the selected sound regains its full visible name, and the inspection window must declare its actual width.
+[045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments) opens Part V with feature-local primitive and semantic color definitions, then applies ivory text and an ebony background to the audio test page. The other color roles await future design work.
 
 ## The Ministry of Necessary Detours
 

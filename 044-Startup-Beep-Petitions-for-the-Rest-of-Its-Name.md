@@ -148,4 +148,4 @@ It has learned to arrange the counters differently.
 
 ---
 
-[Previous: 043](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 043](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch) · [Next: 045](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
