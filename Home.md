@@ -52,10 +52,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [039 — The Administration Finds Its Centre. A Little Time Remains.](https://github.com/VincentMardon/professional-hello-world/wiki/039-The-Administration-Finds-Its-Centre-A-Little-Time-Remains)
 - [040 — The Volume Goes Upstairs. The Artist Must Leave.](https://github.com/VincentMardon/professional-hello-world/wiki/040-The-Volume-Goes-Upstairs-The-Artist-Must-Leave)
 - [041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal)
+- [042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum)
 
 ## Latest dispatch
 
-[041 — The Artist Returns. Playback Receives a Circular Seal.](https://github.com/VincentMardon/professional-hello-world/wiki/041-The-Artist-Returns-Playback-Receives-a-Circular-Seal) opens with Vincent's anticipation of resuming work and relief at being back. The playback command receives an SVG triangle and a round button while retaining its accessible name; a development hydration mismatch remains accurately recorded without an invented cause.
+[042 — The Notice Board Expands. Serenity Requires No Addendum.](https://github.com/VincentMardon/professional-hello-world/wiki/042-The-Notice-Board-Expands-Serenity-Requires-No-Addendum) gives the status paragraph a dedicated frame while preserving its role and messages. Vincent remains serene and has nothing further to add; the Bureau of Supplementary Personal Context is instructed to put its questionnaire away.
 
 ## The Ministry of Necessary Detours
 
