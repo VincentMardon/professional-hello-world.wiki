@@ -1,6 +1,6 @@
 **Chapter 024 — The Letter Has Two Pages. The Assistants Have No Return Date.**
 
-[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Part III — Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude)
 
 ---
 

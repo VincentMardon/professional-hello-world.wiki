@@ -2,13 +2,28 @@
 
 A greeting, an artistic return, and an archive that has finally learned to count.
 
-## Start here: the prologue
+## Start here: the introduction
 
 Read [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) before the chapters. It explains the deliberate excess. The narrative then follows the order below; each chapter also links to its neighbours.
 
-## The story, in reading order
+## The story, in four parts
 
-Release Rituals is the ceremonial overture. The releases follow in version order, then the chronicles of the return. Chapter numbers are reading positions, not release versions, dates, or commit numbers. Historical claims and proposals remain part of their original narrative context.
+The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The Department of Excessive Filing has been granted four shelves.
+
+| Part | Chapters | Reading route |
+| --- | --- | --- |
+| I | 001–007 | [Prologue — The Greeting Takes Office](https://github.com/VincentMardon/professional-hello-world/wiki/Part-I-Prologue) |
+| II | 008–023 | [The Return of the Artist](https://github.com/VincentMardon/professional-hello-world/wiki/Part-II-The-Return-of-the-Artist) |
+| III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
+| IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
+
+## Complete chapter index
+
+Chapter numbers are reading positions, not release versions, dates, or commit numbers. Historical claims and proposals retain their original context.
+
+### I — [Prologue — The Greeting Takes Office](https://github.com/VincentMardon/professional-hello-world/wiki/Part-I-Prologue)
+
+The ceremonial overture and early releases: a greeting acquires infrastructure, release procedure, and typographic authority.
 
 - [001 — Release Rituals](https://github.com/VincentMardon/professional-hello-world/wiki/001-Release-Rituals)
 - [002 — Release 1.0.0 — Genesis](https://github.com/VincentMardon/professional-hello-world/wiki/002-Release-1.0.0-Genesis)
@@ -17,6 +32,11 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [005 — Release 2.1.0 — The Prelaunch Era](https://github.com/VincentMardon/professional-hello-world/wiki/005-Release-2.1.0-The-Prelaunch-Era)
 - [006 — Release 2.1.1 — On the Role of Strong in Ceremonial Interfaces](https://github.com/VincentMardon/professional-hello-world/wiki/006-Release-2.1.1-On-the-Role-of-Strong-in-Ceremonial-Interfaces)
 - [007 — Release 2.1.2 — The Italic Rebellion](https://github.com/VincentMardon/professional-hello-world/wiki/007-Release-2.1.2-The-Italic-Rebellion)
+
+### II — [The Return of the Artist](https://github.com/VincentMardon/professional-hello-world/wiki/Part-II-The-Return-of-the-Artist)
+
+Artistic return, learning, and available energy accompany the greeting through its reconstruction, closing with release 3.0.0.
+
 - [008 — The Department of Remaining Energy](https://github.com/VincentMardon/professional-hello-world/wiki/008-The-Department-of-Remaining-Energy)
 - [009 — The Greeting Has Shipped. Please Stop Making the Maintainer Laugh.](https://github.com/VincentMardon/professional-hello-world/wiki/009-The-Greeting-Has-Shipped)
 - [010 — The Framework Is Awake. The Artist Is Going to Bed.](https://github.com/VincentMardon/professional-hello-world/wiki/010-The-Framework-Is-Awake)
@@ -33,11 +53,20 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [021 — The Demonic Rush Has Permission to End](https://github.com/VincentMardon/professional-hello-world/wiki/021-The-Demonic-Rush-Has-Permission-to-End)
 - [022 — Humanity Receives a Day Off. The Greeting Takes the Stand.](https://github.com/VincentMardon/professional-hello-world/wiki/022-Humanity-Receives-a-Day-Off-The-Greeting-Takes-the-Stand)
 - [023 — Release 3.0.0 — The Great Invisible Reconstruction](https://github.com/VincentMardon/professional-hello-world/wiki/023-Release-3.0.0-The-Great-Invisible-Reconstruction)
+
+### III — [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude)
+
+Letters, delegated authorship, fictional office upheaval, and leave interrupt the release procession. Chapter 027 also introduces the listening room, bridging the interlude and the audio test.
+
 - [024 — The Letter Has Two Pages. The Assistants Have No Return Date.](https://github.com/VincentMardon/professional-hello-world/wiki/024-The-Letter-Has-Two-Pages-The-Assistants-Have-No-Return-Date)
 - [025 — The Assistant Has an Account. The Keyboard Has No Alibi.](https://github.com/VincentMardon/professional-hello-world/wiki/025-The-Assistant-Has-an-Account-The-Keyboard-Has-No-Alibi)
 - [026 — The Push Has Landed. The Office Has Not.](https://github.com/VincentMardon/professional-hello-world/wiki/026-The-Push-Has-Landed-The-Office-Has-Not)
-
 - [027 — The Artist May Take Leave. The Future Is Insufficiently Delayed.](https://github.com/VincentMardon/professional-hello-world/wiki/027-The-Artist-May-Take-Leave-The-Future-Is-Insufficiently-Delayed)
+
+### IV — [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test)
+
+The listening room develops into an audio test interface through selection, playback, state, feedback, and layout work. Chapter 044 is the current extent of this part, not a declared conclusion.
+
 - [028 - The Volume Has a Ministry. Silence Requires an Application.](https://github.com/VincentMardon/professional-hello-world/wiki/028-The-Volume-Has-a-Ministry)
 - [029 - Two Declarations Apply for Separate Offices.](https://github.com/VincentMardon/professional-hello-world/wiki/029-Two-Declarations-Apply-for-Separate-Offices)
 - [030 — The Engine Must Report to Reception.](https://github.com/VincentMardon/professional-hello-world/wiki/030-The-Engine-Must-Report-to-Reception)
@@ -56,6 +85,7 @@ Release Rituals is the ceremonial overture. The releases follow in version order
 - [043 — The Counters Align. The Artist Is Having Lunch.](https://github.com/VincentMardon/professional-hello-world/wiki/043-The-Counters-Align-The-Artist-Is-Having-Lunch)
 - [044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name)
 
+
 ## Latest dispatch
 
 [044 — Startup Beep Petitions for the Rest of Its Name.](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name) follows an observed truncation at 320 pixels through a small responsive correction and browser verification. Labels move above their lists, the selected sound regains its full visible name, and the inspection window must declare its actual width.
@@ -67,7 +97,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 | Administrative route | Destination | Use it to |
 | --- | --- | --- |
 | Orientation / Reception and Routing | Home (this page) | Find your place |
-| Orientation / Office of Prior Justification | [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) | Read the prologue |
+| Orientation / Office of Prior Justification | [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) | Read the introduction |
 | Orientation / Directorate of Declared Intent | [Mission and Values](https://github.com/VincentMardon/professional-hello-world/wiki/Mission-and-Values) | Understand the purpose |
 | Reception / Bureau of Unsolicited Appreciation | [Guestbook](https://github.com/VincentMardon/professional-hello-world/wiki/Guestbook) | Read supplied visitor testimony |
 | Objections / Counter for Recurring Doubt | [FAQ](https://github.com/VincentMardon/professional-hello-world/wiki/FAQ) | Ask why |
@@ -76,7 +106,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 
 ## Archival notice
 
-The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar repeats the reading route without requiring visitors to decipher the native alphabetical page list.
+The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the four parts, each with its chapter list. Chapter addresses remain unchanged by this four-part organization.
 
 The wiki mixes historical release narratives, factual technical records, and clearly identified satire. The recent chronicles are AI-authored under Vincent's delegation. An imaginary department is not evidence that a feature exists or a test passed.
 

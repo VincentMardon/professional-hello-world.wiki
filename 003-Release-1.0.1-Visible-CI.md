@@ -1,6 +1,6 @@
 **Chapter 003 — Release 1.0.1 — Visible CI**
 
-[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Part I — Prologue — The Greeting Takes Office](https://github.com/VincentMardon/professional-hello-world/wiki/Part-I-Prologue)
 
 ---
 

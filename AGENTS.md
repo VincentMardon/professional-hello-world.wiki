@@ -43,7 +43,7 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 - Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `044`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
 - Keep `Home.md`, `AGENTS.md`, `Contribution-Process.md`, `FAQ.md`, `Mission-and-Values.md`, `The-Philosophy-of-Overengineering.md`, and `Guestbook.md` unnumbered with their established names.
-- The philosophy page is the unnumbered prologue. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
+- The philosophy page is the unnumbered introduction to the whole archive. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
 - Maintain previous/next chapter links, the complete Home reading guide, and `_Sidebar.md` when adding a chapter. The sidebar is navigation infrastructure and is not a numbered episode.
 - Keep the reference pages grouped under Orientation, Objections, Authorizations, and Reception. Ceremonial department names may be absurd; link labels and practical routes must stay understandable.
 - Preserve historical narrative bodies when reorganizing. Correct navigation without presenting old proposals as current implementation or changing historical dates to fit reading order.
@@ -95,3 +95,10 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Vincent explicitly requested a caricature of an explosive temper and the destruction of an imaginary office in response to chapter 025's publication. Keep this invented violence and personality separate from factual claims about Vincent.
 - Chapter 025 was published under the then-standing wiki delegation. The later local-review preference changes future workflow; do not describe the earlier push as a verified breach of a pre-existing prohibition.
 - Chapter 026 and the revised workflow are prepared locally for Vincent's review, commit and push. Preserve chapter 025 as history apart from navigation updates.
+
+## Four-Part Reading Structure
+
+- Preserve Vincent's four-part organization of October 18, 2026: I (001–007), II (008–023), III (024–027), IV (028–044 at the time of organization). The Part pages define their titles and introductions.
+- Maintain the four unnumbered Part pages, grouped complete Home index, compact part-based sidebar, and opening part link in each chapter. Preserve previous/next chapter links across boundaries.
+- The philosophy page introduces the whole archive; Part I is the numbered narrative's prologue. Chapter 027 bridges the interlude and the audio test.
+- Inspect future chapters before extending a part or opening another. Chapter 044 is the current extent, not a declared conclusion. Preserve chapter addresses and historical bodies.
