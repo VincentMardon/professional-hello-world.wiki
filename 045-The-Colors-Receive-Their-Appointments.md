@@ -87,4 +87,4 @@ The technical lesson is the separation of values from roles, with a feature boun
 
 ---
 
-[Previous: 044](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 044](https://github.com/VincentMardon/professional-hello-world/wiki/044-Startup-Beep-Petitions-for-the-Rest-of-Its-Name) · [Next: 046](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

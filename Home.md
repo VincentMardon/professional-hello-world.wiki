@@ -92,10 +92,11 @@ The listening room develops into an audio test interface through selection, play
 The next phase raises the visual ambition of the audio test page very high. Vincent reports that reaching the page still requires knowing its URL. The official opening records this intention; its chronicles document implementation, design choices, and verification.
 
 - [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
+- [046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill)
 
 ## Latest dispatch
 
-[045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments) opens Part V with feature-local primitive and semantic color definitions, then applies ivory text and an ebony background to the audio test page. The other color roles await future design work.
+[046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill) records the gold-rimmed 5rem Play button, its outlined and filled triangle states, simulated depth, reduced-motion treatment, and the Vanilla Extract selector correction.
 
 ## The Ministry of Necessary Detours
 

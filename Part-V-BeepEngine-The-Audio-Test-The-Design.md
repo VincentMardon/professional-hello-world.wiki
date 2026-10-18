@@ -57,6 +57,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 ## Chapters in reading order
 
 - [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
+- [046 — Playback Is Crowned. The Triangle Learns to Fill.](https://github.com/VincentMardon/professional-hello-world/wiki/046-Playback-Is-Crowned-The-Triangle-Learns-to-Fill)
 
 ---
 
