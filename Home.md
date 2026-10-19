@@ -99,10 +99,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [050 — The Ministry of Volume Accepts Its Gold Fader](https://github.com/VincentMardon/professional-hello-world/wiki/050-The-Ministry-of-Volume-Accepts-Its-Gold-Fader)
 - [051 — The Counters Share Their Glass. The Arrows Complete a Revolution.](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution)
 - [052 — One Pixel Establishes the Outer Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction)
+- [053 — The Status Office Sinks Into Monospaced Authority](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority)
 
 ## Latest dispatch
 
-[052 — One Pixel Establishes the Outer Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction) records the darker shared glass variant, faint ivory perimeter, and responsive padding applied to the existing audio panel.
+[053 — The Status Office Sinks Into Monospaced Authority](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority) records the full-width recessed display, fading ivory perimeter, Intel One Mono typography, and refined lighting of the inner housings.
 
 ## The Ministry of Necessary Detours
 

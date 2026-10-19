@@ -78,4 +78,4 @@ The disproportion lies in the ceremony, not in an invented implementation.
 
 ---
 
-[Previous: 051](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 051](https://github.com/VincentMardon/professional-hello-world/wiki/051-The-Counters-Share-Their-Glass-The-Arrows-Complete-a-Revolution) · [Next: 053](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
