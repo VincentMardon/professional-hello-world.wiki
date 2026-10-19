@@ -92,4 +92,4 @@ The resulting display is wider, recessed, and typographically distinct. It still
 
 ---
 
-[Previous: 052](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 052](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction) · [Next: 054](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
