@@ -66,6 +66,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 - [052 — One Pixel Establishes the Outer Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction)
 - [053 — The Status Office Sinks Into Monospaced Authority](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority)
 - [054 — Two Pixels Separate the Departments](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments)
+- [055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors)
 
 ---
 

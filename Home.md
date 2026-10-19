@@ -101,10 +101,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [052 — One Pixel Establishes the Outer Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/052-One-Pixel-Establishes-the-Outer-Jurisdiction)
 - [053 — The Status Office Sinks Into Monospaced Authority](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority)
 - [054 — Two Pixels Separate the Departments](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments)
+- [055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors)
 
 ## Latest dispatch
 
-[054 — Two Pixels Separate the Departments](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments) records the decorative gold divider, its dedicated grid column, and the spacing allocated between the volume instrument and the remaining controls.
+[055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors) records stable volume geometry, the extracted status component, responsive grid areas, and the final page-spacing adjustments.
 
 ## The Ministry of Necessary Detours
 

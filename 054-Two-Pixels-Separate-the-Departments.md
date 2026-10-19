@@ -82,4 +82,4 @@ The resulting design adds one decorative element and one grid column. The dispro
 
 ---
 
-[Previous: 053](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 053](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority) · [Next: 055](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
