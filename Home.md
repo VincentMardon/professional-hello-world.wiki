@@ -6,9 +6,9 @@ A greeting, an artistic return, and an archive that has finally learned to count
 
 Read [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) before the chapters. It explains the deliberate excess. The narrative then follows the order below; each chapter also links to its neighbours.
 
-## The story, in five parts
+## The story, in six parts
 
-The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The Department of Excessive Filing has been granted a fifth shelf for the design phase.
+The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The Department of Excessive Filing has opened a sixth shelf for an interlude on the need to explain PHW to the world.
 
 | Part | Chapters | Reading route |
 | --- | --- | --- |
@@ -17,6 +17,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
+| VI | Opening only | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
 
 ## Complete chapter index
 
@@ -107,7 +108,15 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [058 — The Glass Finally Has Something Behind It](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It)
 - [059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add)
 
-## Latest dispatch
+### VI — [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude)
+
+A new interlude opens with the need for solid online documentation of overengineering according to PHW. The Director's earlier silence receives a commissioned, provisional interpretation. This opening precedes discussion of the documentation itself; no numbered chapter has been added yet.
+
+## Latest opening
+
+[Part VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) opens the next part on October 20, 2026. The future documentation will be discussed after this introduction is published.
+
+## Latest numbered dispatch
 
 [059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) closes Part V with the published 4.0.0 milestone, the unchanged greeting and substantial audio annex, a smaller-release cadence, and a commissioned scene of an unusually quiet Director. Its publication update verifies the stable release and tag on commit #79.
 
@@ -127,7 +136,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 
 ## Archival notice
 
-The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the five parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
+The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the six parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
 
 The wiki mixes historical release narratives, factual technical records, and clearly identified satire. The recent chronicles are AI-authored under Vincent's delegation. An imaginary department is not evidence that a feature exists or a test passed.
 

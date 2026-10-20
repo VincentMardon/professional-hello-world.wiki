@@ -78,4 +78,4 @@ Vincent closes this part with chapter 059 and commissions preparation of 4.0.0, 
 
 ---
 
-[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Previous part: IV](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test)
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Previous part: IV](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) · [Next part: VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude)

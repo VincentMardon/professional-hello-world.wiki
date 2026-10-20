@@ -117,3 +117,10 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - On October 20, 2026, Vincent closes Part V at chapter 059 and commissions release preparation for 4.0.0, directly after 3.0.0 without intermediate 3.x releases. Keep Part V bounded at 045–059. Decide the next part with him before opening it.
 - Record release preparation separately from a verified published tag and GitHub release. Update the closing record after actual publication; successful Pages deployment alone is insufficient.
 - Vincent explicitly authorizes the closing scene about reduced personal commentary during Part V, unsettling for an ordinarily overtalkative Director. This specific exception to the technical-only remit does not authorize inferred private causes, feelings, diagnoses, or future personal context.
+
+## Part VI — Documentation Interlude
+
+- On October 20, 2026, Vincent commissions Part VI as a new interlude, opening with an unnumbered introduction in `Part-VI-Interlude.md`. Maintain six Part pages and the corresponding Home and sidebar routes. Part V remains closed at 045–059; the next numbered chapter remains 060.
+- The opening records his conclusion during the recent BeepEngine design work that solid online documentation is indispensable to explain overengineering according to PHW to a worldwide readership.
+- He explicitly requests the narrative hypothesis that his reduced commentary during Part V may have reflected thought about that future documentation. Keep it provisional, preserve Part V's historical ending, and infer no additional private state.
+- Publish this introduction before discussing the documentation itself. Do not invent an agreed structure, tool choice, implemented platform, or completed launch.

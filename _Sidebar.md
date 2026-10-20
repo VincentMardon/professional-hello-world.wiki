@@ -6,13 +6,14 @@
 
 [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering)
 
-**The story — five parts**
+**The story — six parts**
 
 - [I — Prologue — The Greeting Takes Office](https://github.com/VincentMardon/professional-hello-world/wiki/Part-I-Prologue) · 001–007
 - [II — The Return of the Artist](https://github.com/VincentMardon/professional-hello-world/wiki/Part-II-The-Return-of-the-Artist) · 008–023
 - [III — Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) · 024–027
 - [IV — BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) · 028–044
 - [V — BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) · 045–059
+- [VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · Opening only
 
 [Complete chapter index](https://github.com/VincentMardon/professional-hello-world/wiki/Home#complete-chapter-index)
 

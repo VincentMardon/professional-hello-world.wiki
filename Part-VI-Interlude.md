@@ -1,0 +1,67 @@
+# Part VI — Interlude — The World Will Require an Explanation
+
+**Official opening · October 20, 2026 · Introduction only; chapters to follow**
+
+*An AI-authored introduction commissioned by Vincent. The institutional proceedings below are satire. The proposed explanation for the Director's silence is the narrative hypothesis he requested, not a verified account of his private thoughts.*
+
+[Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering)
+
+## Extraordinary Convening of the Bureau for Explaining Why This Needed a Bureau
+
+The Secretary returns to the page left blank at the end of Part V.
+
+**Final Remarks from the Director.**
+
+Still nothing.
+
+The absence has become administratively inconvenient. An institution capable of documenting the jurisdiction of a single pixel cannot indefinitely leave an entire silence without a reference number.
+
+A junior clerk proposes that the Director had nothing to say. The proposal is rejected on grounds of incompatibility with the archive.
+
+A second explanation is entered into the minutes: perhaps the Director was thinking about the documentation.
+
+The room grows quiet. This time, the silence has an agenda.
+
+## Article I — The Listening Room Has Created an Obligation to Explain
+
+During the recent work on BeepEngine's design, Vincent found the need unmistakable: PHW requires solid online documentation, capable of explaining to the whole world how overengineering works according to Professional Hello World.
+
+The design phase has supplied ample grounds for the question. Two sounds have acquired an interface with glass, gold, carefully negotiated spacing, and an administrative history. The greeting continues to exercise its original profession. Somewhere between those two facts lies a method that deserves more than a visitor's bewildered glance.
+
+The future documentation is to give that method room to be understood: the reasons for the disproportion, the decisions behind it, and the relationship between learning, artistic intent, and technical construction. Excess is the subject. Clarity must still do its job.
+
+The Bureau accordingly recognizes a new public necessity:
+
+**Humanity must be able to understand why saying hello has required all this.**
+
+No evidence has been submitted that humanity requested the explanation. The Bureau considers worldwide availability a sufficient precaution.
+
+## Article II — The Silence Receives a Provisional Interpretation
+
+Part V concentrated on the design work. Its closing scene left the normally expansive Director unusually short of personal commentary.
+
+For this new interlude, the Secretariat permits itself the hypothesis Vincent has requested: those missing speeches may have been occupied by reflections on the documentation to come. While the listening room received its ornaments, perhaps another construction was taking shape in thought — a way of making PHW's elaborate reasoning available beyond the immediate workbench.
+
+The previous volume remains as written. Its blank final page is not retrospectively filled with a recovered speech. The hypothesis belongs here, at the opening of the next part.
+
+The Department of Unspoken Appendices is instructed to stop weighing the silence. It may provisionally file it under **Possible Preparations for a Very Long Explanation**.
+
+## Article III — An Interlude Before the Explanation
+
+Part VI opens as a new interlude.
+
+This introduction establishes the need and the direction. The discussion of the future documentation itself will follow its publication. Its structure, scope, tools, and eventual form remain to be discussed; no new documentation platform is announced as built or launched here.
+
+The wiki already provides the project's growing narrative archive. The next conversation will consider the solid online documentation Vincent now regards as indispensable. The Bureau has authorized a table at which that conversation may take place. It has wisely declined to publish the table of contents before anyone has discussed it.
+
+For now, the institutional achievement is complete: the need to explain overengineering has itself received an official introduction.
+
+**Part VI is open. The world may prepare to receive the reasons.**
+
+## Chapters in reading order
+
+This part currently contains its unnumbered opening only. The numbered archive remains at chapter 059; the next chapter number is 060 when an installment is commissioned.
+
+---
+
+[Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Previous part: V](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design)
