@@ -54,11 +54,19 @@ The missing 3.x releases remain missing. The intention is to stop repeating that
 
 The verified implementation baseline is application commit #78, 66bb8adabfa3a967b5bf2c4177d337f9fa241ef3. Its [CI run](https://github.com/VincentMardon/professional-hello-world/actions/runs/39458227527) completed checks, tests, production build, artifact packaging, and Pages deployment successfully.
 
-Those results belong to that commit. A later release-preparation commit must pass its own checks. At this closing chapter's publication, the frontend metadata still reads 3.0.0, no v4.0.0 tag or GitHub release is published, and 3.0.0 remains the latest published release. The main repository's release notes and process are prepared working-tree documentation; application commits, version edits, tags, and publication remain Vincent's responsibility under the standing collaboration rules.
+Those results belong to that commit. A later release-preparation commit must pass its own checks. At the original publication of this closing chapter, the frontend metadata still read 3.0.0 and the release notes were working-tree documentation. The preparation update below records the subsequent published commit. Application commits, version edits, tags, and publication remain Vincent's responsibility under the standing collaboration rules.
 
 The existing audio tests mock the engine and bypass the access component. They do not independently test audible output or password acceptance/refusal. CI success must not be enlarged into those claims.
 
 Part V closes as a design part by Vincent's explicit instruction. This closing release record can be updated when the version is actually published, without reopening the design work or announcing a release prematurely.
+
+### Release Preparation Update — Commit #79
+
+Vincent subsequently published application commit #79, 30eb0a0e7d3b33b7dc1e351c98b2f07dd8e620f7. The remote main reference matches it. The private frontend package and both root package-version entries in its lockfile now read 4.0.0. The prepared release notes, release process, changelog, README, architecture, and contribution guidance are committed.
+
+The [CI run for this exact preparation commit](https://github.com/VincentMardon/professional-hello-world/actions/runs/39461228906) completed successfully, including the sanity job and Pages deployment. The published commit passes Git's whitespace check.
+
+The public release list and remote tag references still contain no v4.0.0 release or tag at this verification. Preparation is complete and deployed; the named release remains pending. A package version and a Pages deployment do not create that release by themselves.
 
 ## 6. The Closing Statement That Does Not Arrive
 
