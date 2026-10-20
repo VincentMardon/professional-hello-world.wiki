@@ -97,4 +97,4 @@ No new automated test execution, production build, deployment verification, CI r
 
 ---
 
-[Previous: 054](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 054](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments) · [Next: 056](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

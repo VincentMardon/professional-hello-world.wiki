@@ -67,6 +67,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 - [053 — The Status Office Sinks Into Monospaced Authority](https://github.com/VincentMardon/professional-hello-world/wiki/053-The-Status-Office-Sinks-Into-Monospaced-Authority)
 - [054 — Two Pixels Separate the Departments](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments)
 - [055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors)
+- [056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth)
 
 ---
 
