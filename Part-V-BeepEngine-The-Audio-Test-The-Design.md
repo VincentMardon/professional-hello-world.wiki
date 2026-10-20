@@ -56,7 +56,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 
 ## Closure — October 20, 2026
 
-Vincent closes this part with chapter 059 and commissions preparation of 4.0.0, directly after 3.0.0 without intermediate 3.x releases. The design milestone is closed; the version tag and GitHub release remain pending. The closing scene about the unusually quiet Director is specifically commissioned satire and supplies no explanation of his private state.
+Vincent closes this part with chapter 059 and commissions preparation of 4.0.0, directly after 3.0.0 without intermediate 3.x releases. The design milestone is closed. The stable [v4.0.0 release](https://github.com/VincentMardon/professional-hello-world/releases/tag/v4.0.0) was subsequently published on October 20, 2026; its annotated tag targets verified application commit #79 (30eb0a0). The closing scene about the unusually quiet Director is specifically commissioned satire and supplies no explanation of his private state.
 
 ## Chapters in reading order
 

@@ -109,7 +109,7 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 
 ## Latest dispatch
 
-[059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) closes Part V with preparation of 4.0.0, the unchanged greeting and substantial audio annex, a smaller-release cadence, and a commissioned scene of an unusually quiet Director. The version is not yet published.
+[059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) closes Part V with the published 4.0.0 milestone, the unchanged greeting and substantial audio annex, a smaller-release cadence, and a commissioned scene of an unusually quiet Director. Its publication update verifies the stable release and tag on commit #79.
 
 ## The Ministry of Necessary Detours
 

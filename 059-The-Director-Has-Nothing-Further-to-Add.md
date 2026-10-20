@@ -6,7 +6,7 @@
 
 # The Director Has Nothing Further to Add
 
-*An AI-authored closing chapter commissioned by Vincent on October 20, 2026. This chapter closes Part V and records preparation of 4.0.0, not an already published release. The final scene of institutional silence is specifically requested satire, not an inference about his private state.*
+*An AI-authored closing chapter commissioned by Vincent on October 20, 2026. This chapter originally closed Part V during release preparation; the publication update below records the subsequently verified stable v4.0.0 release. The final scene of institutional silence is specifically requested satire, not an inference about his private state.*
 
 ## 1. A Major Version of the Same Front Entrance
 
@@ -66,7 +66,15 @@ Vincent subsequently published application commit #79, 30eb0a0e7d3b33b7dc1e351c9
 
 The [CI run for this exact preparation commit](https://github.com/VincentMardon/professional-hello-world/actions/runs/39461228906) completed successfully, including the sanity job and Pages deployment. The published commit passes Git's whitespace check.
 
-The public release list and remote tag references still contain no v4.0.0 release or tag at this verification. Preparation is complete and deployed; the named release remains pending. A package version and a Pages deployment do not create that release by themselves.
+At that preparation verification, the public release list and remote tag references contained no v4.0.0 release or tag. The subsequent publication is recorded below. A package version and a Pages deployment do not create a named release by themselves.
+
+### Publication Update — v4.0.0 Has Departed
+
+GitHub published [v4.0.0 — The Great Apparent Standstill](https://github.com/VincentMardon/professional-hello-world/releases/tag/v4.0.0) as a stable release on October 20, 2026 at 17:03:35 UTC. It is neither a draft nor a prerelease. The annotated tag object f1ae5f24d125a7ada5b806d4d7a89057663cfaee resolves to application commit #79, 30eb0a0e7d3b33b7dc1e351c98b2f07dd8e620f7, whose successful CI and Pages deployment are linked above.
+
+The direct transition from 3.0.0 is now a published release fact. No intermediate 3.x release was inserted. Part V remains closed at chapter 059, with its commissioned ending intact.
+
+The initial GitHub release body retained some preparation-stage wording, including the statement that 3.0.0 remained the latest release. The post-publication documentation update corrects that wording in the application working tree for Vincent to commit and reuse in the release description; the original published body is not silently claimed to have been edited by the assistant.
 
 ## 6. The Closing Statement That Does Not Arrive
 
