@@ -103,10 +103,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [054 — Two Pixels Separate the Departments](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments)
 - [055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors)
 - [056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth)
+- [057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint)
 
 ## Latest dispatch
 
-[056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth) records the independent Play ring, coordinated raised and recessed surfaces, responsive divider segments, footer signature, and rotation-compensated SVG arrows.
+[057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint) records the recessed access form, PBKDF2 verification ceremony, deferred panel initialization, and explicit limits of the static client-side gate and existing test mock.
 
 ## The Ministry of Necessary Detours
 

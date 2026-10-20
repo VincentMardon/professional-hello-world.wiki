@@ -79,4 +79,4 @@ Vincent approves the visual result. No new automated test execution, production 
 
 ---
 
-[Previous: 055](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 055](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors) · [Next: 057](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

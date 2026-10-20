@@ -68,6 +68,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 - [054 — Two Pixels Separate the Departments](https://github.com/VincentMardon/professional-hello-world/wiki/054-Two-Pixels-Separate-the-Departments)
 - [055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors)
 - [056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth)
+- [057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint)
 
 ---
 
