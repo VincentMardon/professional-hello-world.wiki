@@ -17,7 +17,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
-| VI | Opening only | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
+| VI | 060 onward | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
 
 ## Complete chapter index
 
@@ -110,7 +110,9 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 
 ### VI — [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude)
 
-A new interlude opens with the need for solid online documentation of overengineering according to PHW. The Director's earlier silence receives a commissioned, provisional interpretation. This opening precedes discussion of the documentation itself; no numbered chapter has been added yet.
+A new interlude opens with the need for solid online documentation of overengineering according to PHW. The Director's earlier silence receives a commissioned, provisional interpretation. Chapter 060 begins the documentation work, with a first Markdown-backed application route and the Director's account of greater concentration amid continued silence.
+
+- [060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate)
 
 ## Latest opening
 
@@ -118,7 +120,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) closes Part V with the published 4.0.0 milestone, the unchanged greeting and substantial audio annex, a smaller-release cadence, and a commissioned scene of an unusually quiet Director. Its publication update verifies the stable release and tag on commit #79.
+[060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate) records published application commit #81: the first documentation route, repository-readable source, staged release planning, successful CI, and Vincent's chosen account of continued silence with greater concentration.
 
 ## The Ministry of Necessary Detours
 

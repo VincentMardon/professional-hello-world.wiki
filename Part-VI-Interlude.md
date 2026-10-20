@@ -1,6 +1,6 @@
 # Part VI — Interlude — The World Will Require an Explanation
 
-**Official opening · October 20, 2026 · Introduction only; chapters to follow**
+**Official opening · October 20, 2026 · Chapter 060 onward**
 
 *An AI-authored introduction commissioned by Vincent. The institutional proceedings below are satire. The proposed explanation for the Director's silence is the narrative hypothesis he requested, not a verified account of his private thoughts.*
 
@@ -60,7 +60,7 @@ For now, the institutional achievement is complete: the need to explain overengi
 
 ## Chapters in reading order
 
-This part currently contains its unnumbered opening only. The numbered archive remains at chapter 059; the next chapter number is 060 when an installment is commissioned.
+- [060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate)
 
 ---
 

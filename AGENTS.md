@@ -124,3 +124,9 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - The opening records his conclusion during the recent BeepEngine design work that solid online documentation is indispensable to explain overengineering according to PHW to a worldwide readership.
 - He explicitly requests the narrative hypothesis that his reduced commentary during Part V may have reflected thought about that future documentation. Keep it provisional, preserve Part V's historical ending, and infer no additional private state.
 - Publish this introduction before discussing the documentation itself. Do not invent an agreed structure, tool choice, implemented platform, or completed launch.
+
+## Chapter 060 — The First Documentation Route
+
+- Chapter 060 opens Part VI's numbered sequence after published application commit #81. The unnumbered opening remains historical; maintain Home, sidebar, and cross-part chapter navigation.
+- Vincent's authorized personal account for this installment is continued relative silence with greater concentration than usual. Do not invent a private cause, emotional resolution, or future state from this account.
+- The application adds Markdown rendering at `/doc`; package version remains 4.0.0. Treat 4.1.0 as a proposed milestone, not a published release, and distinguish the successful exact-commit CI from unperformed browser and accessibility checks.

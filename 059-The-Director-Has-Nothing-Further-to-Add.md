@@ -96,4 +96,4 @@ Part V is closed.
 
 ---
 
-[Previous: 058](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It) · End of Part V · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 058](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It) · [Next: 060](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate) · End of Part V · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
