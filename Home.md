@@ -16,7 +16,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | II | 008–023 | [The Return of the Artist](https://github.com/VincentMardon/professional-hello-world/wiki/Part-II-The-Return-of-the-Artist) |
 | III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
-| V | 045 onward | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
+| V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 
 ## Complete chapter index
 
@@ -105,10 +105,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth)
 - [057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint)
 - [058 — The Glass Finally Has Something Behind It](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It)
+- [059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add)
 
 ## Latest dispatch
 
-[058 — The Glass Finally Has Something Behind It](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It) records the anthracite SVG arches, botanical gold mask, more translucent housings, and viewport-conscious header and page spacing.
+[059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) closes Part V with preparation of 4.0.0, the unchanged greeting and substantial audio annex, a smaller-release cadence, and a commissioned scene of an unusually quiet Director. The version is not yet published.
 
 ## The Ministry of Necessary Detours
 

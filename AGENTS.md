@@ -41,7 +41,7 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 ## Narrative Numbering and Reader Navigation
 
-- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `058`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
+- Narrative pages, including release accounts and Release Rituals as the ceremonial overture, use three-digit filename prefixes: `001-...`, `002-...`, and so on. The current sequence ends at `059`; inspect the directory before assigning the next number. Chapter numbers are independent of application commits, wiki commits, and release versions.
 - Keep `Home.md`, `AGENTS.md`, `Contribution-Process.md`, `FAQ.md`, `Mission-and-Values.md`, `The-Philosophy-of-Overengineering.md`, and `Guestbook.md` unnumbered with their established names.
 - The philosophy page is the unnumbered introduction to the whole archive. Link to it at the beginning of every chapter, and place it before the numbered sequence in Home and `_Sidebar.md`.
 - Maintain previous/next chapter links, the complete Home reading guide, and `_Sidebar.md` when adding a chapter. The sidebar is navigation infrastructure and is not a numbered episode.
@@ -111,3 +111,9 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 - On October 18, 2026, Vincent requested a purely technical account for the entirety of Part V. This standing preference supersedes the personal check-in ritual for installments in this part: proceed with verified technical chronicles without asking for personal context each time.
 - Cover implementation, design decisions, learning, and verification. Preserve the ceremonial technical satire; do not introduce personal accounts or infer feelings from activity. Vincent may explicitly revise this preference later.
+
+## Part V Closure and the 4.0.0 Milestone
+
+- On October 20, 2026, Vincent closes Part V at chapter 059 and commissions release preparation for 4.0.0, directly after 3.0.0 without intermediate 3.x releases. Keep Part V bounded at 045–059. Decide the next part with him before opening it.
+- Record release preparation separately from a verified published tag and GitHub release. Update the closing record after actual publication; successful Pages deployment alone is insufficient.
+- Vincent explicitly authorizes the closing scene about reduced personal commentary during Part V, unsettling for an ordinarily overtalkative Director. This specific exception to the technical-only remit does not authorize inferred private causes, feelings, diagnoses, or future personal context.

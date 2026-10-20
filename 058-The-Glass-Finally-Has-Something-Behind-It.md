@@ -66,4 +66,4 @@ Vincent approves the result for publication. No new automated test execution, pr
 
 ---
 
-[Previous: 057](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 057](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint) · [Next: 059](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -1,6 +1,6 @@
 # Part V — BeepEngine — The Audio Test — The Design
 
-**Official opening · October 18, 2026 · Chapters 045 onward**
+**Official opening · October 18, 2026 · Chapters 045–059**
 
 *An AI-authored introduction commissioned by Vincent. This opening records the intended direction of the next phase; the institutions and decrees below belong to the project's satire.*
 
@@ -54,6 +54,10 @@ Until then, the design brief stands at its full ceremonial height.
 
 At Vincent's request, all of Part V follows a purely technical account: implementation, design decisions, learning, and verification. Its ceremonial satire continues around the work; personal accounts are outside this part's remit.
 
+## Closure — October 20, 2026
+
+Vincent closes this part with chapter 059 and commissions preparation of 4.0.0, directly after 3.0.0 without intermediate 3.x releases. The design milestone is closed; the version tag and GitHub release remain pending. The closing scene about the unusually quiet Director is specifically commissioned satire and supplies no explanation of his private state.
+
 ## Chapters in reading order
 
 - [045 — The Colors Receive Their Appointments](https://github.com/VincentMardon/professional-hello-world/wiki/045-The-Colors-Receive-Their-Appointments)
@@ -70,6 +74,7 @@ At Vincent's request, all of Part V follows a purely technical account: implemen
 - [056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth)
 - [057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint)
 - [058 — The Glass Finally Has Something Behind It](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It)
+- [059 — The Director Has Nothing Further to Add](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add)
 
 ---
 
