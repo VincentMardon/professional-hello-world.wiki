@@ -74,7 +74,7 @@ GitHub published [v4.0.0 — The Great Apparent Standstill](https://github.com/V
 
 The direct transition from 3.0.0 is now a published release fact. No intermediate 3.x release was inserted. Part V remains closed at chapter 059, with its commissioned ending intact.
 
-The initial GitHub release body retained some preparation-stage wording, including the statement that 3.0.0 remained the latest release. The post-publication documentation update corrects that wording in the application working tree for Vincent to commit and reuse in the release description; the original published body is not silently claimed to have been edited by the assistant.
+The initial GitHub release body retained some preparation-stage wording. Vincent subsequently published documentation-only application commit #80, 9363e8e2249086f482aa8ea7ac66ddbb3a66d652, updating README, CHANGELOG, architecture, and the release notes. Verification of the public release body confirms that the stale publication instructions are removed and the CI reference now points to the exact release-preparation commit. The v4.0.0 tag still resolves to commit #79; the documentation follow-up does not move the released milestone. The main working tree is clean, and the published documentation commit passes Git's whitespace check.
 
 ## 6. The Closing Statement That Does Not Arrive
 
