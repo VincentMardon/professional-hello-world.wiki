@@ -72,4 +72,4 @@ No new automated test execution, production build, deployment verification, CI r
 
 ---
 
-[Previous: 056](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth) · Next: awaiting a future chapter · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 056](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth) · [Next: 058](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

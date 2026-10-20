@@ -104,10 +104,11 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 - [055 — The Fader Declines Expansion. The Status Changes Floors.](https://github.com/VincentMardon/professional-hello-world/wiki/055-The-Fader-Declines-Expansion-The-Status-Changes-Floors)
 - [056 — Two Bips Acquire an Unreasonable Amount of Depth](https://github.com/VincentMardon/professional-hello-world/wiki/056-Two-Bips-Acquire-an-Unreasonable-Amount-of-Depth)
 - [057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint)
+- [058 — The Glass Finally Has Something Behind It](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It)
 
 ## Latest dispatch
 
-[057 — The Password Appears in Its Own Hint](https://github.com/VincentMardon/professional-hello-world/wiki/057-The-Password-Appears-in-Its-Own-Hint) records the recessed access form, PBKDF2 verification ceremony, deferred panel initialization, and explicit limits of the static client-side gate and existing test mock.
+[058 — The Glass Finally Has Something Behind It](https://github.com/VincentMardon/professional-hello-world/wiki/058-The-Glass-Finally-Has-Something-Behind-It) records the anthracite SVG arches, botanical gold mask, more translucent housings, and viewport-conscious header and page spacing.
 
 ## The Ministry of Necessary Detours
 
