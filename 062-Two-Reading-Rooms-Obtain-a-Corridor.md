@@ -70,6 +70,12 @@ Package version remains 4.1.0. This commit adds a compatible documentation capab
 
 The delivery checkpoint calls for a release-readiness decision before another department is added. That decision must use the completed scope. It should neither require the entire documentation palace to be finished nor automatically assign a version to every adjustment of a chair.
 
+### Publication Update — The Corridor Receives Its Minor Release
+
+GitHub subsequently published [4.2.0 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/releases/tag/v4.2.0) as a stable release on October 21, 2026 at 02:17:25 UTC (04:17:25 in Paris). It is neither a draft nor a prerelease. Preparation commit #85, 0832bb7c0a25a816094f365d21a59f857cf15d23, aligns package and root lockfile versions to 4.2.0 and records the milestone. Its [exact CI and Pages deployment](https://github.com/VincentMardon/professional-hello-world/actions/runs/39531756706) succeeded. Annotated tag object e91b3875589e003fcfa7e1091dbdf5e750fc226a resolves to that same preparation commit.
+
+The earlier 4.1.0 package account describes the implementation checkpoint at this chapter's original publication. The separate release decision is now completed without adding a third room or waiting for the rest of the palace. This update supplies no new personal account.
+
 For this installment, there is no additional personal statement to record. The interlude's earlier thread remains where it was left, without new evidence or another theory commissioned to fill the space.
 
 The two rooms have names. The links reach their destinations. A visitor can return to Reception.

@@ -122,7 +122,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) records published commit #84: the architecture route, two-document registry, reciprocal local navigation, expanded explanations, and successful exact-commit CI and Pages deployment. No new personal context is added.
+[062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) records published commit #84: the architecture route, two-document registry, reciprocal local navigation, expanded explanations, and successful exact-commit CI and Pages deployment. Its publication update confirms stable 4.2.0 on preparation commit #85. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 
