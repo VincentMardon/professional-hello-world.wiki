@@ -119,6 +119,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector)
 - [065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote)
 - [066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers)
+- [067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit)
 
 ## Latest opening
 
@@ -126,7 +127,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers) records commit #92 and stable 4.4.1: independent zoom, compact controls, semantic grouping, artistic version numbering, and capability-based documentation releases. No new personal context is added.
+[067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit) records commit #94: automatic width fitting, native fullscreen, a visible close cross, verification boundaries, and the annotated 4.4.2 tag awaiting GitHub release publication. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 
