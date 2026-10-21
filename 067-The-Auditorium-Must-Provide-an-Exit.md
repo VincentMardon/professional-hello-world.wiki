@@ -66,6 +66,12 @@ Package and root lockfile versions are aligned to 4.4.2. At this chapter's verif
 
 The record distinguishes those events rather than treating a successful deployment or a remote tag as a published GitHub release. A later publication update can complete this section without rewriting the inspection history.
 
+### Publication Update — The Auditorium Is Officially Open
+
+GitHub subsequently published [4.4.2 — The Projector Opens Its Auditorium](https://github.com/VincentMardon/professional-hello-world/releases/tag/v4.4.2) as a stable release on October 21, 2026 at 17:13:13 UTC (19:13:13 in Paris). It is neither a draft nor a prerelease. The annotated tag remains on preparation commit #94, `9adaf76a7dd29c939a275070671b798ee104493c`, whose successful exact-commit CI and Pages deployment are linked above.
+
+The preceding pending-release account preserves this chapter's original verification state. This update completes the publication record without changing the implementation or adding a personal account.
+
 No new personal account is entered here. Earlier threads receive no additional inference.
 
 The diagram fits the width. The auditorium can open. The visitor can leave through a visible button.

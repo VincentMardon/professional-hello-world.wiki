@@ -127,7 +127,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit) records commit #94: automatic width fitting, native fullscreen, a visible close cross, verification boundaries, and the annotated 4.4.2 tag awaiting GitHub release publication. No new personal context is added.
+[067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit) records commit #94: automatic width fitting, native fullscreen, a visible close cross, verification boundaries, and the subsequently published stable 4.4.2 release on the verified preparation commit. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 
