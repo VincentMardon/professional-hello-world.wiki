@@ -36,4 +36,4 @@
 
 **Latest chapter**
 
-[069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)
+[071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)

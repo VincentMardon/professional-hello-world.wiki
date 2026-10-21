@@ -122,6 +122,8 @@ A new interlude opens with the need for solid online documentation of overengine
 - [067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit)
 - [068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing)
 - [069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)
+- [070 — The Certificate Waits for Its Own Inspection](https://github.com/VincentMardon/professional-hello-world/wiki/070-The-Certificate-Waits-for-Its-Own-Inspection)
+- [071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
 
 ## Latest opening
 
@@ -129,7 +131,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography) records commit #97: generated hook documentation, its shared reader, build-time extraction, and verified CI and Pages deployment. Vincent shares enthusiasm for PHW's slow progress alongside fatigue after three busy days.
+[071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door) records commit #99 and stable 4.5.0 publication. Chapter 070 separately records preparation commit #98. Both exact commits passed CI and Pages deployment; Vincent reports that he is doing rather well.
 
 ## The Ministry of Necessary Detours
 

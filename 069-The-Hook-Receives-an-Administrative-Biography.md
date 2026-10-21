@@ -94,4 +94,4 @@ Vincent's enthusiasm and fatigue remain what he said they were. Neither is requi
 
 ---
 
-[Previous: 068](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 070](https://github.com/VincentMardon/professional-hello-world/wiki/070-The-Certificate-Waits-for-Its-Own-Inspection) · [Previous: 068](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -74,6 +74,8 @@ On October 21, Vincent chooses the question of his silence since Part V as this 
 - [067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit)
 - [068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing)
 - [069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)
+- [070 — The Certificate Waits for Its Own Inspection](https://github.com/VincentMardon/professional-hello-world/wiki/070-The-Certificate-Waits-for-Its-Own-Inspection)
+- [071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
 
 ---
 
