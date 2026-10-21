@@ -58,9 +58,14 @@ For now, the institutional achievement is complete: the need to explain overengi
 
 **Part VI is open. The world may prepare to receive the reasons.**
 
+## Running thread — The Director's missing speeches
+
+On October 21, Vincent chooses the question of his silence since Part V as this interlude's continuing thread. Chapter 061 adds his report of waking after three hours of sleep, coughing repeatedly, and suspecting a cold caught over the weekend. His amused suggestion that this may explain the silence joins the earlier documentation hypothesis and report of greater concentration; it does not establish a diagnosis or retroactively settle the cause. The opening above remains the original declaration.
+
 ## Chapters in reading order
 
 - [060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate)
+- [061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor)
 
 ---
 

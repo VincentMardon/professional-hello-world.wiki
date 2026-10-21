@@ -130,3 +130,9 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Chapter 060 opens Part VI's numbered sequence after published application commit #81. The unnumbered opening remains historical; maintain Home, sidebar, and cross-part chapter navigation.
 - Vincent's authorized personal account for this installment is continued relative silence with greater concentration than usual. Do not invent a private cause, emotional resolution, or future state from this account.
 - The application adds Markdown rendering at `/doc`; package version remains 4.0.0. Treat 4.1.0 as a proposed milestone, not a published release, and distinguish the successful exact-commit CI from unperformed browser and accessibility checks.
+
+## Chapter 061 and Part VI's Continuing Thread
+
+- On October 21, Vincent authorizes publication of waking after three hours of sleep, repeated coughing, and his suspicion of a cold caught over the weekend. He jokingly connects this with his reduced speech and explicitly makes the question of his silence since Part V this interlude's running thread.
+- Preserve his suspected cold as his hypothesis, not a diagnosis or a verified cause of earlier silence. Keep the original opening and chapter 060 historical, and do not invent recovery, worsening symptoms, or private causes in later installments.
+- Chapter 061 records application commit #82, successful exact-commit CI and Pages deployment, and the remote annotated v4.1.0 tag on that commit. At verification, the public GitHub release remains unpublished; update that distinction only when verified.

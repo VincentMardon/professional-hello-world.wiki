@@ -82,4 +82,4 @@ The Secretary records both facts. The Director's concentration is not converted 
 
 ---
 
-[Previous: 059](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 059](https://github.com/VincentMardon/professional-hello-world/wiki/059-The-Director-Has-Nothing-Further-to-Add) · [Next: 061](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

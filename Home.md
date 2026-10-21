@@ -113,6 +113,7 @@ The next phase raises the visual ambition of the audio test page very high. Vinc
 A new interlude opens with the need for solid online documentation of overengineering according to PHW. The Director's earlier silence receives a commissioned, provisional interpretation. Chapter 060 begins the documentation work, with a first Markdown-backed application route and the Director's account of greater concentration amid continued silence.
 
 - [060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate)
+- [061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor)
 
 ## Latest opening
 
@@ -120,7 +121,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate) records published application commit #81: the first documentation route, repository-readable source, staged release planning, successful CI, and Vincent's chosen account of continued silence with greater concentration.
+[061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) records commit #82, the bottom-right documentation link, successful CI and deployment, the verified 4.1.0 tag awaiting a GitHub release, and Vincent's authorized account of a short night, repeated coughing, and a suspected cold.
 
 ## The Ministry of Necessary Detours
 
