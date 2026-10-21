@@ -80,4 +80,4 @@ The Secretary approves the floor plan on the unusual grounds that it includes a 
 
 ---
 
-[Previous: 066](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 066](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers) · [Next: 068](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

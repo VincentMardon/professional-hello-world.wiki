@@ -120,6 +120,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote)
 - [066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers)
 - [067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit)
+- [068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing)
 
 ## Latest opening
 
@@ -127,7 +128,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit) records commit #94: automatic width fitting, native fullscreen, a visible close cross, verification boundaries, and the subsequently published stable 4.4.2 release on the verified preparation commit. No new personal context is added.
+[068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing) records documentation commit #96: failure-handling diagrams, the signal graph, deferred design review, and the clarified rule that every published main-repository commit receives a chronicle. No new release or personal account is added.
 
 ## The Ministry of Necessary Detours
 
