@@ -80,4 +80,4 @@ There is finally something accurate to project.
 
 ---
 
-[Previous: 063](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 063](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment) · [Next: 065](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

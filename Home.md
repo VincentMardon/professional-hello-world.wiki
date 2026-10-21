@@ -117,6 +117,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor)
 - [063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment)
 - [064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector)
+- [065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote)
 
 ## Latest opening
 
@@ -124,7 +125,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector) records commit #89: the sound-lifecycle explanation, its third documentation route, start-versus-end semantics, test boundaries, and successful exact-commit CI and Pages deployment. Mermaid remains a separate next step.
+[065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote) records commit #90 and stable 4.4.0: two Mermaid sequences, browser SVG rendering, theme-aware queueing, keyboard scrolling, the attribute-level lint exception, and verification limits. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 
