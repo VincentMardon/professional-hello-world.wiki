@@ -121,6 +121,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers)
 - [067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit)
 - [068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing)
+- [069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)
 
 ## Latest opening
 
@@ -128,7 +129,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing) records documentation commit #96: failure-handling diagrams, the signal graph, deferred design review, and the clarified rule that every published main-repository commit receives a chronicle. No new release or personal account is added.
+[069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography) records commit #97: generated hook documentation, its shared reader, build-time extraction, and verified CI and Pages deployment. Vincent shares enthusiasm for PHW's slow progress alongside fatigue after three busy days.
 
 ## The Ministry of Necessary Detours
 

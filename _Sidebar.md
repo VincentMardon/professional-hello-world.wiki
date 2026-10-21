@@ -33,3 +33,7 @@
 **Reception / Bureau of Unsolicited Appreciation**
 
 - [Guestbook](https://github.com/VincentMardon/professional-hello-world/wiki/Guestbook)
+
+**Latest chapter**
+
+[069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)

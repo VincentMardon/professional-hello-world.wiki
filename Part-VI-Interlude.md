@@ -73,6 +73,7 @@ On October 21, Vincent chooses the question of his silence since Part V as this 
 - [066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers)
 - [067 — The Auditorium Must Provide an Exit](https://github.com/VincentMardon/professional-hello-world/wiki/067-The-Auditorium-Must-Provide-an-Exit)
 - [068 — The Refusal Forms Receive Their Own Hearing](https://github.com/VincentMardon/professional-hello-world/wiki/068-The-Refusal-Forms-Receive-Their-Own-Hearing)
+- [069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)
 
 ---
 
