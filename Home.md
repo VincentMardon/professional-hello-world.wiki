@@ -124,6 +124,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [069 — The Hook Receives an Administrative Biography](https://github.com/VincentMardon/professional-hello-world/wiki/069-The-Hook-Receives-an-Administrative-Biography)
 - [070 — The Certificate Waits for Its Own Inspection](https://github.com/VincentMardon/professional-hello-world/wiki/070-The-Certificate-Waits-for-Its-Own-Inspection)
 - [071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
+- [072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review)
 
 ## Latest opening
 
@@ -131,7 +132,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door) records commit #99 and stable 4.5.0 publication. Chapter 070 separately records preparation commit #98. Both exact commits passed CI and Pages deployment; Vincent reports that he is doing rather well.
+[072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review) marks commit #100, Vincent's approaching administrative anniversary, and his champagne offer to the team. The reference freshness check passes locally, including a deliberate rejection probe, and in exact-commit CI before successful Pages deployment.
 
 ## The Ministry of Necessary Detours
 

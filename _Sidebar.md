@@ -36,4 +36,4 @@
 
 **Latest chapter**
 
-[071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
+[072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review)
