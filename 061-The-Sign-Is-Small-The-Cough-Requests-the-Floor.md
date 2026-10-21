@@ -92,4 +92,4 @@ The cough requests the floor.
 
 ---
 
-[Previous: 060](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 060](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate) · [Next: 062](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

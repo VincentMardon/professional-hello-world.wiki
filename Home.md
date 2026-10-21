@@ -114,6 +114,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 - [060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate)
 - [061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor)
+- [062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor)
 
 ## Latest opening
 
@@ -121,7 +122,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) records commit #82, the bottom-right documentation link, successful CI and deployment, the subsequently published stable 4.1.0 release, and Vincent's authorized account of a short night, repeated coughing, and a suspected cold.
+[062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) records published commit #84: the architecture route, two-document registry, reciprocal local navigation, expanded explanations, and successful exact-commit CI and Pages deployment. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 
