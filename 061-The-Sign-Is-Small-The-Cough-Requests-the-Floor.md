@@ -70,6 +70,12 @@ This distinction is precisely the sort of small administrative truth the new cad
 
 Mermaid, generated reference, search, and the additional departments remain future work. A useful first information desk does not need to wait for them.
 
+### Publication Update — The Information Desk Has Departed
+
+GitHub subsequently published [4.1.0 — The Greeting Opens an Information Desk](https://github.com/VincentMardon/professional-hello-world/releases/tag/v4.1.0) as a stable release on October 21, 2026 at 00:28:41 UTC (02:28:41 in Paris). It is neither a draft nor a prerelease. The annotated tag remains on preparation commit #82, whose successful CI and Pages deployment are linked above. The earlier pending-release account records the state at this chapter's original verification.
+
+The first useful documentation entrance now has its own minor release, without waiting for Mermaid, generated reference, search, or completion of the interlude. This update records publication; it adds no new personal account and does not resolve the Director's missing speeches.
+
 ## 6. The Floor Recognizes a Different Kind of Interruption
 
 The greeting has a small sign. The documentation has a route. The release has a verified preparation commit and a remote tag.

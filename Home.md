@@ -121,7 +121,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) records commit #82, the bottom-right documentation link, successful CI and deployment, the verified 4.1.0 tag awaiting a GitHub release, and Vincent's authorized account of a short night, repeated coughing, and a suspected cold.
+[061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) records commit #82, the bottom-right documentation link, successful CI and deployment, the subsequently published stable 4.1.0 release, and Vincent's authorized account of a short night, repeated coughing, and a suspected cold.
 
 ## The Ministry of Necessary Detours
 
