@@ -70,6 +70,7 @@ On October 21, Vincent chooses the question of his silence since Part V as this 
 - [063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment)
 - [064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector)
 - [065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote)
+- [066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers)
 
 ---
 

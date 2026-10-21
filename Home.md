@@ -118,6 +118,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment)
 - [064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector)
 - [065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote)
+- [066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers)
 
 ## Latest opening
 
@@ -125,7 +126,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[065 — The Projector Requires a Queue and a Footnote](https://github.com/VincentMardon/professional-hello-world/wiki/065-The-Projector-Requires-a-Queue-and-a-Footnote) records commit #90 and stable 4.4.0: two Mermaid sequences, browser SVG rendering, theme-aware queueing, keyboard scrolling, the attribute-level lint exception, and verification limits. No new personal context is added.
+[066 — The Remote Control Renegotiates the Version Numbers](https://github.com/VincentMardon/professional-hello-world/wiki/066-The-Remote-Control-Renegotiates-the-Version-Numbers) records commit #92 and stable 4.4.1: independent zoom, compact controls, semantic grouping, artistic version numbering, and capability-based documentation releases. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 
