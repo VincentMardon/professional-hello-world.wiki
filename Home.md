@@ -115,6 +115,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [060 — The Director Says Less. The Documentation Acquires a Directorate.](https://github.com/VincentMardon/professional-hello-world/wiki/060-The-Director-Says-Less-The-Documentation-Acquires-a-Directorate)
 - [061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor)
 - [062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor)
+- [063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment)
 
 ## Latest opening
 
@@ -122,7 +123,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) records published commit #84: the architecture route, two-document registry, reciprocal local navigation, expanded explanations, and successful exact-commit CI and Pages deployment. Its publication update confirms stable 4.2.0 on preparation commit #85. No new personal context is added.
+[063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment) records commit #87 and stable 4.3.0: shared themes, the reusable sun-and-moon switch, the root margin reset, and successful exact-commit CI and Pages deployment. No new personal context is added.
 
 ## The Ministry of Necessary Detours
 

@@ -88,4 +88,4 @@ For once, that is sufficient infrastructure.
 
 ---
 
-[Previous: 061](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 061](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor) · [Next: 063](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
