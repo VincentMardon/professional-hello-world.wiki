@@ -80,4 +80,4 @@ The Secretary returns to the sound's unfinished itinerary.
 
 ---
 
-[Previous: 062](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Previous: 062](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor) · [Next: 064](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -116,6 +116,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [061 — The Sign Is Small. The Cough Requests the Floor.](https://github.com/VincentMardon/professional-hello-world/wiki/061-The-Sign-Is-Small-The-Cough-Requests-the-Floor)
 - [062 — Two Reading Rooms Obtain a Corridor](https://github.com/VincentMardon/professional-hello-world/wiki/062-Two-Reading-Rooms-Obtain-a-Corridor)
 - [063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment)
+- [064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector)
 
 ## Latest opening
 
@@ -123,7 +124,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[063 — The Moon Receives a Shared Appointment](https://github.com/VincentMardon/professional-hello-world/wiki/063-The-Moon-Receives-a-Shared-Appointment) records commit #87 and stable 4.3.0: shared themes, the reusable sun-and-moon switch, the root margin reset, and successful exact-commit CI and Pages deployment. No new personal context is added.
+[064 — The Sound Obtains an Itinerary Before a Projector](https://github.com/VincentMardon/professional-hello-world/wiki/064-The-Sound-Obtains-an-Itinerary-Before-a-Projector) records commit #89: the sound-lifecycle explanation, its third documentation route, start-versus-end semantics, test boundaries, and successful exact-commit CI and Pages deployment. Mermaid remains a separate next step.
 
 ## The Ministry of Necessary Detours
 
