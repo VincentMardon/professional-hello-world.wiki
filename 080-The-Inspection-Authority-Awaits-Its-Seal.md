@@ -56,4 +56,4 @@ The Registrar's appointment now rests on a tested implementation and a separatel
 
 ---
 
-[Previous: 079](https://github.com/VincentMardon/professional-hello-world/wiki/079-The-Registrar-Refuses-an-Impossible-Room) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 081](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record) · [Previous: 079](https://github.com/VincentMardon/professional-hello-world/wiki/079-The-Registrar-Refuses-an-Impossible-Room) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

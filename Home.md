@@ -139,6 +139,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
 - [079 — The Registrar Refuses an Impossible Room](https://github.com/VincentMardon/professional-hello-world/wiki/079-The-Registrar-Refuses-an-Impossible-Room)
 - [080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal)
+- [081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record)
 
 ## Latest opening
 
@@ -150,7 +151,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal) records preparation commit #108 and its successful CI and Pages deployment. Chapter 079 separately covers validator implementation #107, its regression test, and the completed run after the queue. Both are technical accounts; stable 4.6.1 publication is not yet claimed.
+[081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record) records publication-follow-up commit #109, stable 4.6.1 on preparation #108, and the follow-up's successful CI and Pages deployment. The 4.6.2 link inspector remains proposed and unapplied.
 
 ## The Ministry of Necessary Detours
 

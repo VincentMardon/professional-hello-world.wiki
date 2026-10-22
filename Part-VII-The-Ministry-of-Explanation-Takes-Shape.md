@@ -100,6 +100,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 - [078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
 - [079 — The Registrar Refuses an Impossible Room](https://github.com/VincentMardon/professional-hello-world/wiki/079-The-Registrar-Refuses-an-Impossible-Room)
 - [080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal)
+- [081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record)
 
 ---
 

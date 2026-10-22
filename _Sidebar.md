@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal)
+[081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record)
 
 **Latest opening**
 
