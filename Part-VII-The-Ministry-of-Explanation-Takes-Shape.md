@@ -1,6 +1,6 @@
 # Part VII — Documentation — The Ministry of Explanation Takes Shape
 
-**Official opening · October 22, 2026 · First numbered chapter to follow: 077**
+**Official opening · October 22, 2026 · Chapters 077 onward**
 
 *An AI-authored introduction commissioned by Vincent after the closure of Part VI. The Ministry and its proceedings are satire. Existing capabilities, authorized aims, and work still to be done remain distinguished. This opening does not announce a new application release.*
 
@@ -96,7 +96,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 
 ## Chapters in reading order
 
-No numbered chapter has yet been published in this part. The next chapter number is 077. This unnumbered introduction opens the volume without inventing a new application commit.
+- [077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
 
 ---
 

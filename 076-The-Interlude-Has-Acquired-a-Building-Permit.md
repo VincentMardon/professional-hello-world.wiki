@@ -92,4 +92,4 @@ The Secretary puts the existing manuals on the shelf, leaves the construction pl
 
 ---
 
-[Previous: 075](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 077 — Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority) · [Previous: 075](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

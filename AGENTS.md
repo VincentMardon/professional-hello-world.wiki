@@ -149,3 +149,8 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Maintain seven part routes in Home and the sidebar; Part VI remains closed at 060–076. The next numbered chapter is 077; the introduction does not represent another application commit.
 - Continue the documentation architecture chantier and source-comment completion. Finishing at least the department's architecture is an aim without a fixed duration or guaranteed completion. Keep the remaining 4.6 work and deferred design status accurate.
 - Keep reserved future-extension planning outside the public wiki. The opening is not authorization to publish private memo contents or to invent completed capabilities.
+
+## Part VII numbered sequence
+
+- Chapter 077 opens Part VII's numbered sequence with published application preparation commit #105. Vincent explicitly chooses a technical-only account for this installment; do not add inferred personal context.
+- Exact preparation-commit CI and Pages deployment are verified. Tag and stable release publication remain separate facts to check before claiming them. The unnumbered Part VII opening stays historical.

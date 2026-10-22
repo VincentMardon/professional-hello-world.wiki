@@ -18,7 +18,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 | VI | 060–076 | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
-| VII | Introduction published; 077 next | [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) |
+| VII | 077 onward | [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) |
 
 ## Complete chapter index
 
@@ -133,7 +133,9 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ### VII — [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape)
 
-The unnumbered introduction opens on October 22, 2026. The part continues the documentation chantier, aiming to complete at least the department's architecture while developing source comments and maintainable reference. No numbered chapter is published yet; 077 is next.
+The unnumbered introduction opens on October 22, 2026. The part continues the documentation chantier, aiming to complete at least the department's architecture while developing source comments and maintainable reference. The numbered sequence begins with chapter 077 and preparation commit #105.
+
+- [077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
 
 ## Latest opening
 
@@ -145,7 +147,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[076 — The Interlude Has Acquired a Building Permit](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) closes Part VI with commit #104: a single catalogue, generic static routing, nine documents, and successful CI and Pages deployment. Vincent shares relief at the automation and closes an interlude that has become a major documentation chantier of unpredictable duration. Part VII is intended to carry that work forward, hopefully completing at least the department's architecture.
+[077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority) opens Part VII's numbered sequence with preparation commit #105, version 4.6.0 alignment, the public-page and manual check record, and successful exact-commit CI and Pages deployment. This technical account does not claim unverified tag or release publication.
 
 ## The Ministry of Necessary Detours
 

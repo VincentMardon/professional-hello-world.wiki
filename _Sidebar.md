@@ -14,7 +14,7 @@
 - [IV — BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) · 028–044
 - [V — BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) · 045–059
 - [VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · 060–076
-- [VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · Introduction; 077 next
+- [VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · 077 onward
 
 [Complete chapter index](https://github.com/VincentMardon/professional-hello-world/wiki/Home#complete-chapter-index)
 
@@ -35,9 +35,9 @@
 
 - [Guestbook](https://github.com/VincentMardon/professional-hello-world/wiki/Guestbook)
 
-**Latest chapter — Part VI closure**
+**Latest chapter**
 
-[076 — The Interlude Has Acquired a Building Permit](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit)
+[077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
 
 **Latest opening**
 
