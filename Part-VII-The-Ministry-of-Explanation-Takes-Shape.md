@@ -97,6 +97,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 ## Chapters in reading order
 
 - [077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
+- [078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
 
 ---
 

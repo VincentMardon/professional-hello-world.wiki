@@ -72,4 +72,4 @@ The Office of Allocation Authority stamps the application **PREPARATION VERIFIED
 
 ---
 
-[Previous: 076 — Part VI closure](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 078](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date) · [Previous: 076 — Part VI closure](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

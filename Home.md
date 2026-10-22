@@ -136,6 +136,7 @@ A new interlude opens with the need for solid online documentation of overengine
 The unnumbered introduction opens on October 22, 2026. The part continues the documentation chantier, aiming to complete at least the department's architecture while developing source comments and maintainable reference. The numbered sequence begins with chapter 077 and preparation commit #105.
 
 - [077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
+- [078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
 
 ## Latest opening
 
@@ -147,7 +148,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority) opens Part VII's numbered sequence with preparation commit #105, version 4.6.0 alignment, the public-page and manual check record, and successful exact-commit CI and Pages deployment. This technical account does not claim unverified tag or release publication.
+[078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date) records publication-documentation commit #106, verified stable 4.6.0 publication on preparation commit #105, and the follow-up's successful exact-commit CI and Pages deployment. Catalogue validation remains the next planned capability.
 
 ## The Ministry of Necessary Detours
 

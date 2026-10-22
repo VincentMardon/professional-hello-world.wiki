@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
+[078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
 
 **Latest opening**
 
