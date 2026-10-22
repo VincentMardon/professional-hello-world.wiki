@@ -91,3 +91,7 @@ On October 21, Vincent chooses the question of his silence since Part V as this 
 Vincent closes this interlude with chapter 076 and published application commit #104. He reports relief that catalogue automation was not so lengthy to establish. He then clarifies the reason for the abrupt narrative boundary: building solid project documentation is a major construction undertaking, not the writing of one administrative document. Its duration is unpredictable, and an interlude cannot reasonably contain the whole chantier. The importance of the wiki is already understood; no discovery of that importance is announced here.
 
 The original opening and the running thread about his relative silence remain historical. Part VII will carry the documentation work forward, with the hope of completing at least the architecture of the Documentation department, alongside source-comment completion. That is an aim, not a deadline or a guarantee of completion. Its introduction is not yet published. The remaining 4.6 roadmap and release steps keep their real status. The next numbered chapter is 077; design remains deferred.
+
+## Continuation now open
+
+The historical closure above announced the next part before its introduction existed. On October 22, 2026, [Part VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) opens the continuing chantier. Part VI remains closed at 060–076.

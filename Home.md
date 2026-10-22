@@ -6,9 +6,9 @@ A greeting, an artistic return, and an archive that has finally learned to count
 
 Read [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) before the chapters. It explains the deliberate excess. The narrative then follows the order below; each chapter also links to its neighbours.
 
-## The story, in six parts
+## The story, in seven parts
 
-The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The Department of Excessive Filing has opened a sixth shelf for an interlude on the need to explain PHW to the world.
+The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The sixth part closes its interlude; a seventh shelf now holds the continuing construction of the Documentation department.
 
 | Part | Chapters | Reading route |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 | VI | 060–076 | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
+| VII | Introduction published; 077 next | [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) |
 
 ## Complete chapter index
 
@@ -130,9 +131,17 @@ A new interlude opens with the need for solid online documentation of overengine
 - [075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting)
 - [076 — The Interlude Has Acquired a Building Permit](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit)
 
-## Latest part closure
+### VII — [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape)
 
-[Part VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) opened on October 20 and closes on October 22, 2026 at chapter 076. Part VII will continue the documentation chantier, hoping to finish at least the department's architecture, alongside source comments. Its introduction is not yet published and no completion date is promised.
+The unnumbered introduction opens on October 22, 2026. The part continues the documentation chantier, aiming to complete at least the department's architecture while developing source comments and maintainable reference. No numbered chapter is published yet; 077 is next.
+
+## Latest opening
+
+[Part VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) opens the continuing construction. Its duration is not promised, design remains deferred, and the existing 4.6 roadmap keeps its implementation boundaries.
+
+## Previous part closure
+
+[Part VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) opened on October 20 and closes on October 22, 2026 at chapter 076. Part VII will continue the documentation chantier, hoping to finish at least the department's architecture, alongside source comments. Its introduction is now [published](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape); no completion date is promised.
 
 ## Latest numbered dispatch
 
@@ -154,7 +163,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 
 ## Archival notice
 
-The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the six parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
+The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the seven parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
 
 The wiki mixes historical release narratives, factual technical records, and clearly identified satire. The recent chronicles are AI-authored under Vincent's delegation. An imaginary department is not evidence that a feature exists or a test passed.
 

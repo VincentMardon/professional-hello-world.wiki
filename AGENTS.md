@@ -142,3 +142,10 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - On October 22, 2026, Vincent explicitly closes Part VI at chapter 076, after published main-project commit #104. Keep Part VI bounded at 060–076 and preserve its historical opening.
 - His clarified closing account is relief at the catalogue automation, followed by the recognition that building solid documentation is a major chantier of unpredictable duration, unlike writing one administrative document. This justifies ending the interlude abruptly. The wiki's importance is already understood; do not frame it as a new discovery. Preserve the earlier silence thread as history without making it the explanation for this closure.
 - Part VII will continue the documentation chantier with the hope of finishing at least the Documentation department's architecture, alongside source-code comments. Preserve that as an aim, not a deadline or guarantee. Do not claim its introduction exists, its comments are complete, or the 4.6 roadmap is finished. The next numbered chapter is 077. Design remains deferred.
+
+## Part VII opening — October 22, 2026
+
+- Vincent explicitly commissions the title and introduction of Part VII. Its unnumbered opening is Part-VII-The-Ministry-of-Explanation-Takes-Shape.md, titled Documentation — The Ministry of Explanation Takes Shape.
+- Maintain seven part routes in Home and the sidebar; Part VI remains closed at 060–076. The next numbered chapter is 077; the introduction does not represent another application commit.
+- Continue the documentation architecture chantier and source-comment completion. Finishing at least the department's architecture is an aim without a fixed duration or guaranteed completion. Keep the remaining 4.6 work and deferred design status accurate.
+- Keep reserved future-extension planning outside the public wiki. The opening is not authorization to publish private memo contents or to invent completed capabilities.
