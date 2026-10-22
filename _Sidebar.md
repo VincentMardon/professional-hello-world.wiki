@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
+[080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal)
 
 **Latest opening**
 

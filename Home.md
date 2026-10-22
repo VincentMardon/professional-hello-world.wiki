@@ -137,6 +137,8 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 - [077 — The Catalogue Applies for Allocation Authority](https://github.com/VincentMardon/professional-hello-world/wiki/077-The-Catalogue-Applies-for-Allocation-Authority)
 - [078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date)
+- [079 — The Registrar Refuses an Impossible Room](https://github.com/VincentMardon/professional-hello-world/wiki/079-The-Registrar-Refuses-an-Impossible-Room)
+- [080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal)
 
 ## Latest opening
 
@@ -148,7 +150,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[078 — The Allocation Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/078-The-Allocation-Certificate-Receives-Its-Issue-Date) records publication-documentation commit #106, verified stable 4.6.0 publication on preparation commit #105, and the follow-up's successful exact-commit CI and Pages deployment. Catalogue validation remains the next planned capability.
+[080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal) records preparation commit #108 and its successful CI and Pages deployment. Chapter 079 separately covers validator implementation #107, its regression test, and the completed run after the queue. Both are technical accounts; stable 4.6.1 publication is not yet claimed.
 
 ## The Ministry of Necessary Detours
 
