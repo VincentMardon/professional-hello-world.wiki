@@ -1,6 +1,6 @@
 # Part VI — Interlude — The World Will Require an Explanation
 
-**Official opening · October 20, 2026 · Chapter 060 onward**
+**Opened October 20, 2026 · Closed October 22, 2026 · Chapters 060–076**
 
 *An AI-authored introduction commissioned by Vincent. The institutional proceedings below are satire. The proposed explanation for the Director's silence is the narrative hypothesis he requested, not a verified account of his private thoughts.*
 
@@ -80,7 +80,14 @@ On October 21, Vincent chooses the question of his silence since Part V as this 
 - [073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
 - [074 — The Memory Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/074-The-Memory-Certificate-Receives-Its-Issue-Date)
 - [075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting)
+- [076 — The Interlude Has Acquired a Building Permit](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit)
 
 ---
 
 [Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home) · [Previous part: V](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design)
+
+## Official closure — October 22, 2026
+
+Vincent closes this interlude with chapter 076 and published application commit #104. He reports relief that catalogue automation was not so lengthy to establish. He then clarifies the reason for the abrupt narrative boundary: building solid project documentation is a major construction undertaking, not the writing of one administrative document. Its duration is unpredictable, and an interlude cannot reasonably contain the whole chantier. The importance of the wiki is already understood; no discovery of that importance is announced here.
+
+The original opening and the running thread about his relative silence remain historical. Part VII will carry the documentation work forward, with the hope of completing at least the architecture of the Documentation department, alongside source-comment completion. That is an aim, not a deadline or a guarantee of completion. Its introduction is not yet published. The remaining 4.6 roadmap and release steps keep their real status. The next numbered chapter is 077; design remains deferred.

@@ -136,3 +136,9 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - On October 21, Vincent authorizes publication of waking after three hours of sleep, repeated coughing, and his suspicion of a cold caught over the weekend. He jokingly connects this with his reduced speech and explicitly makes the question of his silence since Part V this interlude's running thread.
 - Preserve his suspected cold as his hypothesis, not a diagnosis or a verified cause of earlier silence. Keep the original opening and chapter 060 historical, and do not invent recovery, worsening symptoms, or private causes in later installments.
 - Chapter 061 records application commit #82, successful exact-commit CI and Pages deployment, and the remote annotated v4.1.0 tag on that commit. At verification, the public GitHub release remains unpublished; update that distinction only when verified.
+
+## Part VI closure and announced Part VII
+
+- On October 22, 2026, Vincent explicitly closes Part VI at chapter 076, after published main-project commit #104. Keep Part VI bounded at 060–076 and preserve its historical opening.
+- His clarified closing account is relief at the catalogue automation, followed by the recognition that building solid documentation is a major chantier of unpredictable duration, unlike writing one administrative document. This justifies ending the interlude abruptly. The wiki's importance is already understood; do not frame it as a new discovery. Preserve the earlier silence thread as history without making it the explanation for this closure.
+- Part VII will continue the documentation chantier with the hope of finishing at least the Documentation department's architecture, alongside source-code comments. Preserve that as an aim, not a deadline or guarantee. Do not claim its introduction exists, its comments are complete, or the 4.6 roadmap is finished. The next numbered chapter is 077. Design remains deferred.

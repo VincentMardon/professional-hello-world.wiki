@@ -17,7 +17,7 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | III | 024–027 | [Interlude — Correspondence, Departures, and Other Interruptions](https://github.com/VincentMardon/professional-hello-world/wiki/Part-III-Interlude) |
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
-| VI | 060 onward | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
+| VI | 060–076 | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
 
 ## Complete chapter index
 
@@ -128,14 +128,15 @@ A new interlude opens with the need for solid online documentation of overengine
 - [073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
 - [074 — The Memory Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/074-The-Memory-Certificate-Receives-Its-Issue-Date)
 - [075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting)
+- [076 — The Interlude Has Acquired a Building Permit](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit)
 
-## Latest opening
+## Latest part closure
 
-[Part VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) opens the next part on October 20, 2026. The future documentation will be discussed after this introduction is published.
+[Part VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) opened on October 20 and closes on October 22, 2026 at chapter 076. Part VII will continue the documentation chantier, hoping to finish at least the department's architecture, alongside source comments. Its introduction is not yet published and no completion date is promised.
 
 ## Latest numbered dispatch
 
-[075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting) records commit #103, three substantial guides, seven reader destinations, and successful CI and Pages deployment. Vincent requests a crisis cell around the laborious but indispensable documentary expansion before defining 4.6. Chapter 074 supplies the separate account of publication-record commit #102.
+[076 — The Interlude Has Acquired a Building Permit](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) closes Part VI with commit #104: a single catalogue, generic static routing, nine documents, and successful CI and Pages deployment. Vincent shares relief at the automation and closes an interlude that has become a major documentation chantier of unpredictable duration. Part VII is intended to carry that work forward, hopefully completing at least the department's architecture.
 
 ## The Ministry of Necessary Detours
 

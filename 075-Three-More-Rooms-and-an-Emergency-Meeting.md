@@ -94,4 +94,4 @@ The meeting is called. Its decisions remain unwritten.
 
 ---
 
-[Previous: 074](https://github.com/VincentMardon/professional-hello-world/wiki/074-The-Memory-Certificate-Receives-Its-Issue-Date) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 076](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) · [Previous: 074](https://github.com/VincentMardon/professional-hello-world/wiki/074-The-Memory-Certificate-Receives-Its-Issue-Date) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
