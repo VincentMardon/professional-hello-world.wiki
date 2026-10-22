@@ -86,4 +86,4 @@ The Director's offer is entered in the minutes with thanks. The imaginary champa
 
 ---
 
-[Previous: 071](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 073](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps) · [Previous: 071](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -125,6 +125,7 @@ A new interlude opens with the need for solid online documentation of overengine
 - [070 — The Certificate Waits for Its Own Inspection](https://github.com/VincentMardon/professional-hello-world/wiki/070-The-Certificate-Waits-for-Its-Own-Inspection)
 - [071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
 - [072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review)
+- [073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
 
 ## Latest opening
 
@@ -132,7 +133,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review) marks commit #100, Vincent's approaching administrative anniversary, and his champagne offer to the team. The reference freshness check passes locally, including a deliberate rejection probe, and in exact-commit CI before successful Pages deployment.
+[073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps) records preparation commit #101, its successful CI and Pages deployment, and stable 4.5.1 publication. Vincent shares a finally decent night and his hypothesis that reaching #100 mattered to his readiness to sleep after the festivities.
 
 ## The Ministry of Necessary Detours
 

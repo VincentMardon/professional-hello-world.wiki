@@ -77,6 +77,7 @@ On October 21, Vincent chooses the question of his silence since Part V as this 
 - [070 — The Certificate Waits for Its Own Inspection](https://github.com/VincentMardon/professional-hello-world/wiki/070-The-Certificate-Waits-for-Its-Own-Inspection)
 - [071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
 - [072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review)
+- [073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
 
 ---
 

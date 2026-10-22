@@ -36,4 +36,4 @@
 
 **Latest chapter**
 
-[072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review)
+[073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
