@@ -36,4 +36,4 @@
 
 **Latest chapter**
 
-[073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
+[075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting)

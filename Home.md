@@ -126,6 +126,8 @@ A new interlude opens with the need for solid online documentation of overengine
 - [071 — The Opening Notice Catches Up With the Door](https://github.com/VincentMardon/professional-hello-world/wiki/071-The-Opening-Notice-Catches-Up-With-the-Door)
 - [072 — One Hundred Commits and a Champagne Compatibility Review](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review)
 - [073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps)
+- [074 — The Memory Certificate Receives Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/074-The-Memory-Certificate-Receives-Its-Issue-Date)
+- [075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting)
 
 ## Latest opening
 
@@ -133,7 +135,7 @@ A new interlude opens with the need for solid online documentation of overengine
 
 ## Latest numbered dispatch
 
-[073 — The Festivities Adjourn. The Director Finally Sleeps.](https://github.com/VincentMardon/professional-hello-world/wiki/073-The-Festivities-Adjourn-The-Director-Finally-Sleeps) records preparation commit #101, its successful CI and Pages deployment, and stable 4.5.1 publication. Vincent shares a finally decent night and his hypothesis that reaching #100 mattered to his readiness to sleep after the festivities.
+[075 — Three More Rooms and an Emergency Meeting](https://github.com/VincentMardon/professional-hello-world/wiki/075-Three-More-Rooms-and-an-Emergency-Meeting) records commit #103, three substantial guides, seven reader destinations, and successful CI and Pages deployment. Vincent requests a crisis cell around the laborious but indispensable documentary expansion before defining 4.6. Chapter 074 supplies the separate account of publication-record commit #102.
 
 ## The Ministry of Necessary Detours
 

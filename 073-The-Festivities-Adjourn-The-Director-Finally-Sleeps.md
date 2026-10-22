@@ -78,4 +78,4 @@ For this installment, the human news fits into a short sentence, even if PHW has
 
 ---
 
-[Previous: 072](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 074](https://github.com/VincentMardon/professional-hello-world/wiki/074-The-Memory-Certificate-Receives-Its-Issue-Date) · [Previous: 072](https://github.com/VincentMardon/professional-hello-world/wiki/072-One-Hundred-Commits-and-a-Champagne-Compatibility-Review) · [Part VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
