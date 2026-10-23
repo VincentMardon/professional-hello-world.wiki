@@ -60,4 +60,4 @@ The Registrar's appointment is now in the public record. The next corridor is no
 
 ---
 
-[Previous: 080](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 082](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake) · [Previous: 080](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

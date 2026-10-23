@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record)
+[082 — The Corridors Are Inspected Before the Director Is Fully Awake](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake)
 
 **Latest opening**
 

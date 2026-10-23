@@ -140,6 +140,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [079 — The Registrar Refuses an Impossible Room](https://github.com/VincentMardon/professional-hello-world/wiki/079-The-Registrar-Refuses-an-Impossible-Room)
 - [080 — The Inspection Authority Awaits Its Seal](https://github.com/VincentMardon/professional-hello-world/wiki/080-The-Inspection-Authority-Awaits-Its-Seal)
 - [081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record)
+- [082 — The Corridors Are Inspected Before the Director Is Fully Awake](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake)
 
 ## Latest opening
 
@@ -151,7 +152,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record) records publication-follow-up commit #109, stable 4.6.1 on preparation #108, and the follow-up's successful CI and Pages deployment. The 4.6.2 link inspector remains proposed and unapplied.
+[082 — The Corridors Are Inspected Before the Director Is Fully Awake](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake) records implementation commit #110, Markdown-aware local-link inspection, the corrected accidental sampleRate link, and successful exact-commit CI and Pages deployment. Vincent authorizes the simple scene of having just woken and not yet being fully awake.
 
 ## The Ministry of Necessary Detours
 
