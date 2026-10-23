@@ -76,4 +76,4 @@ Reception continues its gradual opening. The Ministry, for once, has no reason t
 
 ---
 
-[Previous: 082](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 084](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register) · [Previous: 082](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

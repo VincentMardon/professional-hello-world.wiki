@@ -142,6 +142,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [081 — The Registrar's Appointment Enters the Public Record](https://github.com/VincentMardon/professional-hello-world/wiki/081-The-Registrars-Appointment-Enters-the-Public-Record)
 - [082 — The Corridors Are Inspected Before the Director Is Fully Awake](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake)
 - [083 — The Inspection Seal Awaits a Gradually Waking Director](https://github.com/VincentMardon/professional-hello-world/wiki/083-The-Inspection-Seal-Awaits-a-Gradually-Waking-Director)
+- [084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register)
 
 ## Latest opening
 
@@ -153,7 +154,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[083 — The Inspection Seal Awaits a Gradually Waking Director](https://github.com/VincentMardon/professional-hello-world/wiki/083-The-Inspection-Seal-Awaits-a-Gradually-Waking-Director) records release-preparation commit #111, aligned 4.6.2 metadata, confirmed local checks, and successful exact-commit CI and Pages deployment. Vincent authorizes the scene of waking up little by little; the tag and stable release remain pending.
+[084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register) records publication-record commit #112, stable v4.6.2, its annotated tag on #111, and successful exact-commit CI and Pages deployment for the documentary follow-up. This installment remains technical at Vincent's request.
 
 ## The Ministry of Necessary Detours
 
