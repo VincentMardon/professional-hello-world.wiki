@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
+[087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive)
 
 **Latest opening**
 

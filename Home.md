@@ -145,6 +145,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register)
 - [085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room)
 - [086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
+- [087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive)
 
 ## Latest opening
 
@@ -156,7 +157,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier) records preparation #114, freshness refusal exercises, aligned 4.7.0 metadata, and successful exact-commit CI and Pages deployment. The account is technical; tagging and stable publication remain the next acts.
+[087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive) records documentary follow-up #115, stable 4.7.0 publication, its fixed tag on #114, and successful exact-commit CI and Pages deployment. This account is technical; the next selected-contract gate remains proposed.
 
 ## The Ministry of Necessary Detours
 
