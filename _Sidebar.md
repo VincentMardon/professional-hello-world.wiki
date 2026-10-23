@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[082 — The Corridors Are Inspected Before the Director Is Fully Awake](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake)
+[083 — The Inspection Seal Awaits a Gradually Waking Director](https://github.com/VincentMardon/professional-hello-world/wiki/083-The-Inspection-Seal-Awaits-a-Gradually-Waking-Director)
 
 **Latest opening**
 
