@@ -143,6 +143,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [082 — The Corridors Are Inspected Before the Director Is Fully Awake](https://github.com/VincentMardon/professional-hello-world/wiki/082-The-Corridors-Are-Inspected-Before-the-Director-Is-Fully-Awake)
 - [083 — The Inspection Seal Awaits a Gradually Waking Director](https://github.com/VincentMardon/professional-hello-world/wiki/083-The-Inspection-Seal-Awaits-a-Gradually-Waking-Director)
 - [084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register)
+- [085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room)
 
 ## Latest opening
 
@@ -154,7 +155,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register) records publication-record commit #112, stable v4.6.2, its annotated tag on #111, and successful exact-commit CI and Pages deployment for the documentary follow-up. This installment remains technical at Vincent's request.
+[085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room) records implementation #113: eleven selected modules, twelve generated reference pages, catalogue routing, whole-directory freshness, and successful exact-commit CI and Pages deployment. The account remains technical; stable 4.7.0 publication is not yet claimed.
 
 ## The Ministry of Necessary Detours
 
