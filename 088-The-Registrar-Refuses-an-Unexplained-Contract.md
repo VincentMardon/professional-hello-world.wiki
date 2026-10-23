@@ -94,4 +94,4 @@ Its authority has grown by one precise rulebook. Its stationery, predictably, su
 
 ---
 
-[Previous: 087](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 089](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date) · [Previous: 087](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

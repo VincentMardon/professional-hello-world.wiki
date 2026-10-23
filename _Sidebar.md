@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract)
+[089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date)
 
 **Latest opening**
 

@@ -147,6 +147,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
 - [087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive)
 - [088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract)
+- [089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date)
 
 ## Latest opening
 
@@ -158,7 +159,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract) records implementation #116, strict TypeDoc validation, five callable-property explanations, manual refusal exercises, and successful exact-commit CI and Pages deployment. The account is technical; stable 4.7.1 publication remains pending.
+[089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date) records preparation #117, aligned 4.7.1 metadata, confirmed local checks, and successful exact-commit CI and Pages deployment. The account is technical; tagging and stable release publication remain pending.
 
 ## The Ministry of Necessary Detours
 
