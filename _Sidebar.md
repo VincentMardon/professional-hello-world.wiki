@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date)
+[090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued)
 
 **Latest opening**
 

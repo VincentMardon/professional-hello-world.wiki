@@ -109,6 +109,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 - [087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive)
 - [088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract)
 - [089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date)
+- [090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued)
 
 ---
 
