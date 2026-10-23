@@ -88,4 +88,4 @@ The release seal has not yet been issued. The machinery it will name is now pres
 
 ---
 
-[Previous: 084](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 086](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier) · [Previous: 084](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

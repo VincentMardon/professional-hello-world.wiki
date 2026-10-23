@@ -105,6 +105,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 - [083 — The Inspection Seal Awaits a Gradually Waking Director](https://github.com/VincentMardon/professional-hello-world/wiki/083-The-Inspection-Seal-Awaits-a-Gradually-Waking-Director)
 - [084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register)
 - [085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room)
+- [086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
 
 ---
 

@@ -144,6 +144,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [083 — The Inspection Seal Awaits a Gradually Waking Director](https://github.com/VincentMardon/professional-hello-world/wiki/083-The-Inspection-Seal-Awaits-a-Gradually-Waking-Director)
 - [084 — The Corridor Certificate Enters the Public Register](https://github.com/VincentMardon/professional-hello-world/wiki/084-The-Corridor-Certificate-Enters-the-Public-Register)
 - [085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room)
+- [086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
 
 ## Latest opening
 
@@ -155,7 +156,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room) records implementation #113: eleven selected modules, twelve generated reference pages, catalogue routing, whole-directory freshness, and successful exact-commit CI and Pages deployment. The account remains technical; stable 4.7.0 publication is not yet claimed.
+[086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier) records preparation #114, freshness refusal exercises, aligned 4.7.0 metadata, and successful exact-commit CI and Pages deployment. The account is technical; tagging and stable publication remain the next acts.
 
 ## The Ministry of Necessary Detours
 

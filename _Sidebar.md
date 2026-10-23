@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room)
+[086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
 
 **Latest opening**
 
