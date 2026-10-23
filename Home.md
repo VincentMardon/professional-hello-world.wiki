@@ -146,6 +146,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [085 — The Contracts Apply for a Public Reading Room](https://github.com/VincentMardon/professional-hello-world/wiki/085-The-Contracts-Apply-for-a-Public-Reading-Room)
 - [086 — The Public Register Receives Its Release Dossier](https://github.com/VincentMardon/professional-hello-world/wiki/086-The-Public-Register-Receives-Its-Release-Dossier)
 - [087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive)
+- [088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract)
 
 ## Latest opening
 
@@ -157,7 +158,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive) records documentary follow-up #115, stable 4.7.0 publication, its fixed tag on #114, and successful exact-commit CI and Pages deployment. This account is technical; the next selected-contract gate remains proposed.
+[088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract) records implementation #116, strict TypeDoc validation, five callable-property explanations, manual refusal exercises, and successful exact-commit CI and Pages deployment. The account is technical; stable 4.7.1 publication remains pending.
 
 ## The Ministry of Necessary Detours
 

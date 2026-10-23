@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[087 — The Public Register's Seal Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/087-The-Public-Registers-Seal-Enters-the-Archive)
+[088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract)
 
 **Latest opening**
 
