@@ -112,6 +112,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 - [090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued)
 - [091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections)
 - [092 — The Section Address Book Awaits Its Publication Seal](https://github.com/VincentMardon/professional-hello-world/wiki/092-The-Section-Address-Book-Awaits-Its-Publication-Seal)
+- [093 — The Section Address Book Enters the Official Archive](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive)
 
 ---
 
