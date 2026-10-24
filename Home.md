@@ -154,6 +154,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [093 — The Section Address Book Enters the Official Archive](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive)
 - [094 — The Reading Rooms Acquire a Directory](https://github.com/VincentMardon/professional-hello-world/wiki/094-The-Reading-Rooms-Acquire-a-Directory)
 - [095 — The Directory Awaits Its Official Edition](https://github.com/VincentMardon/professional-hello-world/wiki/095-The-Directory-Awaits-Its-Official-Edition)
+- [096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive)
 
 ## Latest opening
 
@@ -165,7 +166,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[095 — The Directory Awaits Its Official Edition](https://github.com/VincentMardon/professional-hello-world/wiki/095-The-Directory-Awaits-Its-Official-Edition) records preparation #123, aligned 4.8.1 metadata, confirmed local checks, and successful exact-commit CI and Pages deployment. The account is technical; tagging and stable release publication remain pending.
+[096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive) records documentary follow-up #124, stable 4.8.1 publication, its fixed tag on #123, and successful exact-commit CI and Pages deployment. The account is technical; static search remains the next planned capability.
 
 ## The Ministry of Necessary Detours
 

@@ -115,6 +115,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 - [093 — The Section Address Book Enters the Official Archive](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive)
 - [094 — The Reading Rooms Acquire a Directory](https://github.com/VincentMardon/professional-hello-world/wiki/094-The-Reading-Rooms-Acquire-a-Directory)
 - [095 — The Directory Awaits Its Official Edition](https://github.com/VincentMardon/professional-hello-world/wiki/095-The-Directory-Awaits-Its-Official-Edition)
+- [096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive)
 
 ---
 
