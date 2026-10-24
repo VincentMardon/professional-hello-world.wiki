@@ -96,4 +96,4 @@ The Ministry now explains how its rooms belong together. Its next certificate wi
 
 ---
 
-[Previous: 093](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 095](https://github.com/VincentMardon/professional-hello-world/wiki/095-The-Directory-Awaits-Its-Official-Edition) · [Previous: 093](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
