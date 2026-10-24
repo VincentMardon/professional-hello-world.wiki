@@ -150,6 +150,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date)
 - [090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued)
 - [091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections)
+- [092 — The Section Address Book Awaits Its Publication Seal](https://github.com/VincentMardon/professional-hello-world/wiki/092-The-Section-Address-Book-Awaits-Its-Publication-Seal)
 
 ## Latest opening
 
@@ -161,7 +162,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections) records implementation #119: shared heading IDs, contents and permalinks, selected-fragment inspection, dependency updates, and successful exact-commit CI and Pages deployment. The account is technical; stable 4.8.0 publication remains pending.
+[092 — The Section Address Book Awaits Its Publication Seal](https://github.com/VincentMardon/professional-hello-world/wiki/092-The-Section-Address-Book-Awaits-Its-Publication-Seal) records preparation #120, aligned 4.8.0 metadata, confirmed local checks, and successful exact-commit CI and Pages deployment. The account is technical; tagging and stable release publication remain pending.
 
 ## The Ministry of Necessary Detours
 
