@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued)
+[091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections)
 
 **Latest opening**
 

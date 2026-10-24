@@ -149,6 +149,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [088 — The Registrar Refuses an Unexplained Contract](https://github.com/VincentMardon/professional-hello-world/wiki/088-The-Registrar-Refuses-an-Unexplained-Contract)
 - [089 — The Registrar's Rulebook Awaits Its Issue Date](https://github.com/VincentMardon/professional-hello-world/wiki/089-The-Registrars-Rulebook-Awaits-Its-Issue-Date)
 - [090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued)
+- [091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections)
 
 ## Latest opening
 
@@ -160,7 +161,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[090 — The Registrar's Rulebook Is Officially Issued](https://github.com/VincentMardon/professional-hello-world/wiki/090-The-Registrars-Rulebook-Is-Officially-Issued) records documentary follow-up #118, stable 4.7.1 publication, its fixed tag on #117, and successful exact-commit CI and Pages deployment. The account is technical; heading addressing and fragment inspection remain the next planned capability.
+[091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections) records implementation #119: shared heading IDs, contents and permalinks, selected-fragment inspection, dependency updates, and successful exact-commit CI and Pages deployment. The account is technical; stable 4.8.0 publication remains pending.
 
 ## The Ministry of Necessary Detours
 
