@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[093 — The Section Address Book Enters the Official Archive](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive)
+[094 — The Reading Rooms Acquire a Directory](https://github.com/VincentMardon/professional-hello-world/wiki/094-The-Reading-Rooms-Acquire-a-Directory)
 
 **Latest opening**
 

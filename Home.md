@@ -152,6 +152,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [091 — The Ministry Assigns Addresses to Its Sections](https://github.com/VincentMardon/professional-hello-world/wiki/091-The-Ministry-Assigns-Addresses-to-Its-Sections)
 - [092 — The Section Address Book Awaits Its Publication Seal](https://github.com/VincentMardon/professional-hello-world/wiki/092-The-Section-Address-Book-Awaits-Its-Publication-Seal)
 - [093 — The Section Address Book Enters the Official Archive](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive)
+- [094 — The Reading Rooms Acquire a Directory](https://github.com/VincentMardon/professional-hello-world/wiki/094-The-Reading-Rooms-Acquire-a-Directory)
 
 ## Latest opening
 
@@ -163,7 +164,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[093 — The Section Address Book Enters the Official Archive](https://github.com/VincentMardon/professional-hello-world/wiki/093-The-Section-Address-Book-Enters-the-Official-Archive) records documentary follow-up #121, stable 4.8.0 publication, its fixed tag on #120, and successful exact-commit CI and Pages deployment. The account is technical; catalogue orientation remains the next planned capability.
+[094 — The Reading Rooms Acquire a Directory](https://github.com/VincentMardon/professional-hello-world/wiki/094-The-Reading-Rooms-Acquire-a-Directory) records implementation #122: explicit groups and reading order, breadcrumbs, bounded previous/next links, navigation validation, filesystem transform caching, and successful exact-commit CI and Pages deployment. The account is technical; stable 4.8.1 publication remains pending.
 
 ## The Ministry of Necessary Detours
 
