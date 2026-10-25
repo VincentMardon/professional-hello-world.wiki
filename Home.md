@@ -156,6 +156,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [095 — The Directory Awaits Its Official Edition](https://github.com/VincentMardon/professional-hello-world/wiki/095-The-Directory-Awaits-Its-Official-Edition)
 - [096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive)
 - [097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter)
+- [098 — The Bureau Prepares Its Official Answer Sheet](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet)
 
 ## Latest opening
 
@@ -167,7 +168,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter) records implementation #125: static search across twenty selected documents, section extraction, weighted matching, result batches, payload measurements, and successful exact-commit CI and Pages deployment. Stable 4.9.0 remains unissued; the account is technical.
+[098 — The Bureau Prepares Its Official Answer Sheet](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet) records preparation #126, aligned 4.9.0 metadata, the search release dossier, and successful exact-commit CI and Pages deployment. Stable tagging and publication remain separate next steps; the account is technical.
 
 ## The Ministry of Necessary Detours
 

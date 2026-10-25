@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter)
+[098 — The Bureau Prepares Its Official Answer Sheet](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet)
 
 **Latest opening**
 
