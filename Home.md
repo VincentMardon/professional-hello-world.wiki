@@ -6,9 +6,9 @@ A greeting, an artistic return, and an archive that has finally learned to count
 
 Read [The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) before the chapters. It explains the deliberate excess. The narrative then follows the order below; each chapter also links to its neighbours.
 
-## The story, in seven parts
+## The story, in eight parts
 
-The chapter numbers and reading order are unchanged. Each part has a contents page; the complete chapter list remains below. The sixth part closes its interlude; a seventh shelf now holds the continuing construction of the Documentation department.
+Eight parts organize the archive. Part VII records the documentation architecture through stable 4.9.0; Part VIII continues with source comments, living guides, and contribution explanations. Visual redesign is reserved for Part IX.
 
 | Part | Chapters | Reading route |
 | --- | --- | --- |
@@ -18,7 +18,8 @@ The chapter numbers and reading order are unchanged. Each part has a contents pa
 | IV | 028–044 | [BeepEngine — The Audio Test](https://github.com/VincentMardon/professional-hello-world/wiki/Part-IV-BeepEngine-The-Audio-Test) |
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 | VI | 060–076 | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
-| VII | 077 onward | [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) |
+| VII | 077–099 | [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) |
+| VIII | Next chapter: 100 | [Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) |
 
 ## Complete chapter index
 
@@ -159,13 +160,17 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [098 — The Bureau Prepares Its Official Answer Sheet](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet)
 - [099 — The Bureau Files Its Official Opening Certificate](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate)
 
+### VIII — [Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself)
+
+Opened October 25, 2026. Existing code contracts, visual-mechanism explanations, current guides, contribution tutorial, glossary, and selected architectural decisions form the proposed programme. No numbered chapter is present yet; the next is 100. Design is reserved for Part IX.
+
 ## Latest opening
 
-[Part VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) opens the continuing construction. Its duration is not promised, design remains deferred, and the existing 4.6 roadmap keeps its implementation boundaries.
+[Part VIII — Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) opens on October 25, 2026. It continues useful source comments, explanations of existing visual mechanisms, and living-guide updates. Design is reserved for Part IX; no application change is claimed by the opening.
 
 ## Previous part closure
 
-[Part VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) opened on October 20 and closes on October 22, 2026 at chapter 076. Part VII will continue the documentation chantier, hoping to finish at least the department's architecture, alongside source comments. Its introduction is now [published](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape); no completion date is promised.
+[Part VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) closes on October 25, 2026 at chapters 077–099 after stable 4.9.0. Its twenty-three chapters record the documentation architecture; remaining explanatory work continues in Part VIII.
 
 ## Latest numbered dispatch
 
@@ -187,7 +192,7 @@ These pages remain unnumbered. The titles are theatrical; the directions are pra
 
 ## Archival notice
 
-The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the seven parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
+The numbered chapters have new addresses. Internal wiki links have been updated; old bookmarks and links outside the wiki may need updating. Earlier filenames remain in Git history. The sidebar links to the eight parts, each with its chapter list. Chapter addresses remain unchanged by this organization.
 
 The wiki mixes historical release narratives, factual technical records, and clearly identified satire. The recent chronicles are AI-authored under Vincent's delegation. An imaginary department is not evidence that a feature exists or a test passed.
 

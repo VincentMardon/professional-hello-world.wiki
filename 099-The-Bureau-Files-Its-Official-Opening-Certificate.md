@@ -72,4 +72,4 @@ The next administrative task is unusually sensible: inspect the department that 
 
 ---
 
-[Previous: 098](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next part: VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Previous: 098](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

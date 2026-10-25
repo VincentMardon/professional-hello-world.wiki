@@ -1,12 +1,16 @@
 # Part VII — Documentation — The Ministry of Explanation Takes Shape
 
-**Official opening · October 22, 2026 · Chapters 077 onward**
+**Official opening · October 22, 2026 · Chapters 077–099 · Closed October 25, 2026**
 
 *An AI-authored introduction commissioned by Vincent after the closure of Part VI. The Ministry and its proceedings are satire. Existing capabilities, authorized aims, and work still to be done remain distinguished. This opening does not announce a new application release.*
 
 [Introduction: The Philosophy of Overengineering](https://github.com/VincentMardon/professional-hello-world/wiki/The-Philosophy-of-Overengineering) · [Reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
 
 ---
+
+## Closure and transfer of remaining work — October 25, 2026
+
+Vincent closes Part VII after its twenty-three numbered chapters, 077–099, and stable 4.9.0 publication. The documentation architecture milestone is recorded; comment completion, living-guide updates, and useful contribution material continue in [Part VIII — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself). Visual redesign is reserved for Part IX. This editorial boundary does not declare the remaining documentation work complete. The original opening below retains its historical aims.
 
 ## Extraordinary Transfer of Works Previously Classified as an Interruption
 
@@ -122,4 +126,4 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 
 ---
 
-[Previous part: VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Part VI closing chapter: 076](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) · [Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next part: VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Previous part: VI](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · [Part VI closing chapter: 076](https://github.com/VincentMardon/professional-hello-world/wiki/076-The-Interlude-Has-Acquired-a-Building-Permit) · [Complete reading guide](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

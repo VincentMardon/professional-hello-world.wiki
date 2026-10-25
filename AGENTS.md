@@ -154,3 +154,12 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 
 - Chapter 077 opens Part VII's numbered sequence with published application preparation commit #105. Vincent explicitly chooses a technical-only account for this installment; do not add inferred personal context.
 - Exact preparation-commit CI and Pages deployment are verified. Tag and stable release publication remain separate facts to check before claiming them. The unnumbered Part VII opening stays historical.
+
+## Part VIII — Existing Code Explanations and Living Guides
+
+- On October 25, 2026, Vincent closes Part VII at chapters 077–099 after stable 4.9.0 and opens Part VIII for the remaining source-comment and guide work. Preserve Part VII's history; do not portray the editorial boundary as completion of every documentation task.
+- The unnumbered opening is Part-VIII-The-Code-Is-Called-to-Explain-Itself.md. The next numbered chapter is 100; wiki commit numbering remains independent.
+- Cover useful comments for older audio and shared components, explanations of existing visual mechanisms, deliberate reference selection, updated living guides, a contribution tutorial, glossary, and selected architectural decisions as work is actually implemented.
+- Application code and comments remain Vincent-applied. Ordinary comments and pages do not automatically trigger capability releases.
+- Vincent explicitly reserves the documentation visual redesign for Part IX. Do not open it or claim an agreed implementation, title, schedule, or release number prematurely.
+- This opening is technical; add no personal narrative from earlier conversation without publication authorization.
