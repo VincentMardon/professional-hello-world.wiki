@@ -155,6 +155,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 - [094 — The Reading Rooms Acquire a Directory](https://github.com/VincentMardon/professional-hello-world/wiki/094-The-Reading-Rooms-Acquire-a-Directory)
 - [095 — The Directory Awaits Its Official Edition](https://github.com/VincentMardon/professional-hello-world/wiki/095-The-Directory-Awaits-Its-Official-Edition)
 - [096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive)
+- [097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter)
 
 ## Latest opening
 
@@ -166,7 +167,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ## Latest numbered dispatch
 
-[096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive) records documentary follow-up #124, stable 4.8.1 publication, its fixed tag on #123, and successful exact-commit CI and Pages deployment. The account is technical; static search remains the next planned capability.
+[097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter) records implementation #125: static search across twenty selected documents, section extraction, weighted matching, result batches, payload measurements, and successful exact-commit CI and Pages deployment. Stable 4.9.0 remains unissued; the account is technical.
 
 ## The Ministry of Necessary Detours
 

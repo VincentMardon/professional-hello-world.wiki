@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive)
+[097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter)
 
 **Latest opening**
 
