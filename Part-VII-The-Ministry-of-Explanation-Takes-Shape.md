@@ -118,6 +118,7 @@ The Secretary signs the transfer of works. The Ministry declines to predict how 
 - [096 — The Directory's Official Edition Enters the Archive](https://github.com/VincentMardon/professional-hello-world/wiki/096-The-Directorys-Official-Edition-Enters-the-Archive)
 - [097 — The Bureau Opens Its Searchable Counter](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter)
 - [098 — The Bureau Prepares Its Official Answer Sheet](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet)
+- [099 — The Bureau Files Its Official Opening Certificate](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate)
 
 ---
 

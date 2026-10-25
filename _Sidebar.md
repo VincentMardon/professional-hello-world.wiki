@@ -37,7 +37,7 @@
 
 **Latest chapter**
 
-[098 — The Bureau Prepares Its Official Answer Sheet](https://github.com/VincentMardon/professional-hello-world/wiki/098-The-Bureau-Prepares-Its-Official-Answer-Sheet)
+[099 — The Bureau Files Its Official Opening Certificate](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate)
 
 **Latest opening**
 

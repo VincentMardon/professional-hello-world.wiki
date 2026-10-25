@@ -72,4 +72,4 @@ The Bureau can answer a question. The Office of Official Answers is ready to iss
 
 ---
 
-[Previous: 097](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 099](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate) · [Previous: 097](https://github.com/VincentMardon/professional-hello-world/wiki/097-The-Bureau-Opens-Its-Searchable-Counter) · [Part VII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
