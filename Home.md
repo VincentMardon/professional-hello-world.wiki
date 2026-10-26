@@ -19,7 +19,7 @@ Eight parts organize the archive. Part VII records the documentation architectur
 | V | 045–059 | [BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) |
 | VI | 060–076 | [Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) |
 | VII | 077–099 | [Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) |
-| VIII | Next chapter: 100 | [Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) |
+| VIII | 100 onward | [Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) |
 
 ## Complete chapter index
 
@@ -162,7 +162,9 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 
 ### VIII — [Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself)
 
-Opened October 25, 2026. Existing code contracts, visual-mechanism explanations, current guides, contribution tutorial, glossary, and selected architectural decisions form the proposed programme. No numbered chapter is present yet; the next is 100. Design is reserved for Part IX.
+Opened October 25, 2026. Existing code contracts, visual-mechanism explanations, current guides, contribution tutorial, glossary, and selected architectural decisions form the proposed programme. The numbered sequence begins with chapter 100. Design is reserved for Part IX.
+
+- [100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
 
 ## Latest opening
 
@@ -174,7 +176,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[099 — The Bureau Files Its Official Opening Certificate](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate) records documentary follow-up #127, stable 4.9.0 publication, its fixed annotated tag on #126, and successful exact-commit CI and Pages deployment. Part VII still awaits its exit review; the account is technical.
+[100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee) records application #128: comments for eight audio components, explicit ownership and boundaries, the Part VIII roadmap, and successful exact-commit CI and Pages deployment. The hundredth numbered chapter receives its explicitly commissioned champagne celebration.
 
 ## The Ministry of Necessary Detours
 

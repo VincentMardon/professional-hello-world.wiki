@@ -15,7 +15,7 @@
 - [V — BeepEngine — The Audio Test — The Design](https://github.com/VincentMardon/professional-hello-world/wiki/Part-V-BeepEngine-The-Audio-Test-The-Design) · 045–059
 - [VI — Interlude — The World Will Require an Explanation](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VI-Interlude) · 060–076
 - [VII — Documentation — The Ministry of Explanation Takes Shape](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VII-The-Ministry-of-Explanation-Takes-Shape) · 077–099
-- [VIII — Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · next chapter: 100
+- [VIII — Documentation — The Code Is Called to Explain Itself](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · 100 onward
 
 [Complete chapter index](https://github.com/VincentMardon/professional-hello-world/wiki/Home#complete-chapter-index)
 
@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[099 — The Bureau Files Its Official Opening Certificate](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate)
+[100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
 
 **Latest opening**
 

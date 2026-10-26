@@ -163,3 +163,10 @@ The delegation was explicitly requested by Vincent on September 14, 2026. His re
 - Application code and comments remain Vincent-applied. Ordinary comments and pages do not automatically trigger capability releases.
 - Vincent explicitly reserves the documentation visual redesign for Part IX. Do not open it or claim an agreed implementation, title, schedule, or release number prematurely.
 - This opening is technical; add no personal narrative from earlier conversation without publication authorization.
+
+## Standing technical chronicles — October 26, 2026
+
+- Vincent requests technical chronicles as the durable direction in all circumstances. This supersedes the personal check-in requirement for future published-commit chronicles; proceed from verified technical changes without repeating a personal questionnaire. Personal narrative requires explicit new direction.
+- Technical satire and explicitly requested celebrations remain welcome. Vincent commissions champagne for numbered chapter 100, distinct from the earlier application commit #100 celebration.
+- Further discussion of fictional escaped-agent storylines is deferred. Do not develop or revive them merely from a mention that they may be revisited later.
+- Chapter 100 opens Part VIII with application commit #128. Preserve the separate wiki commit sequence.

@@ -1,6 +1,6 @@
 # Part VIII — Documentation — The Code Is Called to Explain Itself
 
-**Official opening · October 25, 2026 · Next numbered chapter: 100**
+**Official opening · October 25, 2026 · Chapters 100 onward**
 
 *An AI-authored introduction commissioned by Vincent. The proceedings are satire. This part opens a new documentary work programme; it does not announce implemented comments, another application release, or completed verification.*
 
@@ -66,7 +66,7 @@ The Ministry keeps its existing furniture. The source files are asked to explain
 
 ## Chapters in reading order
 
-No numbered chapter has yet been commissioned for this part. The next available chapter is 100; chapter numbering remains independent of application commits, wiki commits, and release versions.
+- [100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
 
 ---
 
