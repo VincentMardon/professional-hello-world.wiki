@@ -67,6 +67,7 @@ The Ministry keeps its existing furniture. The source files are asked to explain
 ## Chapters in reading order
 
 - [100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
+- [101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements)
 
 ---
 

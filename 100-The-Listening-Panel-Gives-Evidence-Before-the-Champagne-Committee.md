@@ -88,4 +88,4 @@ For now, the Commission closes the first hearing. Eight witnesses have clarified
 
 ---
 
-[Previous: 099](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 101](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements) · [Previous: 099](https://github.com/VincentMardon/professional-hello-world/wiki/099-The-Bureau-Files-Its-Official-Opening-Certificate) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

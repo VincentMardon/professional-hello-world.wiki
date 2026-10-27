@@ -165,6 +165,7 @@ The unnumbered introduction opens on October 22, 2026. The part continues the do
 Opened October 25, 2026. Existing code contracts, visual-mechanism explanations, current guides, contribution tutorial, glossary, and selected architectural decisions form the proposed programme. The numbered sequence begins with chapter 100. Design is reserved for Part IX.
 
 - [100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
+- [101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements)
 
 ## Latest opening
 
@@ -176,7 +177,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee) records application #128: comments for eight audio components, explicit ownership and boundaries, the Part VIII roadmap, and successful exact-commit CI and Pages deployment. The hundredth numbered chapter receives its explicitly commissioned champagne celebration.
+[101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements) records application #129: explanatory comments for nine visual-mechanism sources, the standing technical chronicle direction, and successful exact-commit CI and Pages deployment. Appearance and package version remain unchanged.
 
 ## The Ministry of Necessary Detours
 
