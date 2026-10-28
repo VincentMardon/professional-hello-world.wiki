@@ -80,4 +80,4 @@ Only the reasons are easier to find. For a programme devoted to explanation, tha
 
 ---
 
-[Previous: 100](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 102](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary) · [Previous: 100](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements)
+[102 — The Greeting Receives Its Constitutional Commentary](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary)
 
 **Latest opening**
 
