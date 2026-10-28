@@ -69,6 +69,7 @@ The Ministry keeps its existing furniture. The source files are asked to explain
 - [100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
 - [101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements)
 - [102 — The Greeting Receives Its Constitutional Commentary](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary)
+- [103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction)
 
 ---
 

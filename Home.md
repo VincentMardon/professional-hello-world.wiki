@@ -167,6 +167,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [100 — The Listening Panel Gives Evidence Before the Champagne Committee](https://github.com/VincentMardon/professional-hello-world/wiki/100-The-Listening-Panel-Gives-Evidence-Before-the-Champagne-Committee)
 - [101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements)
 - [102 — The Greeting Receives Its Constitutional Commentary](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary)
+- [103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction)
 
 ## Latest opening
 
@@ -178,7 +179,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[102 — The Greeting Receives Its Constitutional Commentary](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary) records application #130: comments for shared controls, homepage composition, root metadata and layout, plus successful exact-commit CI and Pages deployment. Behavior, styles, and version remain unchanged.
+[103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction) records application #131: navigation, heading, reader and static-route contracts, plus successful exact-commit CI and Pages deployment. Source changes remain explanatory; version 4.9.0 is unchanged.
 
 ## The Ministry of Necessary Detours
 

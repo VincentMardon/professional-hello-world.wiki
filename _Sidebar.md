@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[102 — The Greeting Receives Its Constitutional Commentary](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary)
+[103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction)
 
 **Latest opening**
 
