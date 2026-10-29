@@ -90,4 +90,4 @@ For a Ministry of Explanation, showing the working is a legitimate deliverable.
 
 ---
 
-[Previous: 103](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 105](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp) · [Previous: 103](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
