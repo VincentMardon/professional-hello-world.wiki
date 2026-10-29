@@ -80,4 +80,4 @@ A reader can follow a sign. A maintainer can now discover which office is respon
 
 ---
 
-[Previous: 102](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 104](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic) · [Previous: 102](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

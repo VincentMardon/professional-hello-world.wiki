@@ -168,6 +168,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [101 — The Decorative Furniture Explains Its Movements](https://github.com/VincentMardon/professional-hello-world/wiki/101-The-Decorative-Furniture-Explains-Its-Movements)
 - [102 — The Greeting Receives Its Constitutional Commentary](https://github.com/VincentMardon/professional-hello-world/wiki/102-The-Greeting-Receives-Its-Constitutional-Commentary)
 - [103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction)
+- [104 — The Bureau Explains Its Answer Arithmetic](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic)
 
 ## Latest opening
 
@@ -179,7 +180,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction) records application #131: navigation, heading, reader and static-route contracts, plus successful exact-commit CI and Pages deployment. Source changes remain explanatory; version 4.9.0 is unchanged.
+[104 — The Bureau Explains Its Answer Arithmetic](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic) records application #132: extraction, index identity, concurrent loading, ranking, display and excerpt contracts, plus successful exact-commit CI and Pages deployment. Search behavior and version remain unchanged.
 
 ## The Ministry of Necessary Detours
 

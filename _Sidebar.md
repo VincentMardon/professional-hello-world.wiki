@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction)
+[104 — The Bureau Explains Its Answer Arithmetic](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic)
 
 **Latest opening**
 
