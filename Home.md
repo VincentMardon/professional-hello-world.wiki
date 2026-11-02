@@ -174,6 +174,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
 - [108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
 - [109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
+- [110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector)
 
 ## Latest opening
 
@@ -185,7 +186,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor) records application #137: a contribution tutorial, glossary, five retrospective decisions, twenty-three selected documents, regenerated catalogue reference, and successful exact-commit CI and Pages deployment. Version remains 4.9.1.
+[110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector) records application #138: the unified documentation command, shared CI chain, demonstrated refusal and recovery, and successful exact-commit CI and Pages deployment. Version 4.9.2 is prepared; tag and stable publication remain pending.
 
 ## The Ministry of Necessary Detours
 

@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
+[110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector)
 
 **Latest opening**
 
