@@ -56,4 +56,4 @@ The Register has successfully certified that its certificate has been issued. It
 
 ---
 
-[Previous: 106](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 108](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building) · [Previous: 106](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

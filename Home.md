@@ -172,6 +172,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [105 — The Inspectorate Explains the Limits of Its Stamp](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp)
 - [106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
 - [107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
+- [108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
 
 ## Latest opening
 
@@ -183,7 +184,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued) records application #135: stable 4.9.1 publication, the unchanged annotated release target, updated repository records, and successful exact-commit CI and Pages deployment.
+[108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building) records application #136: seven refreshed living guides, the explained search pipeline, separate inspection boundaries, and targeted local verification. This is content maintenance at version 4.9.1.
 
 ## The Ministry of Necessary Detours
 

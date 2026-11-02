@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
+[108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
 
 **Latest opening**
 
