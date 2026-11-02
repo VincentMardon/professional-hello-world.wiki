@@ -171,6 +171,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [104 — The Bureau Explains Its Answer Arithmetic](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic)
 - [105 — The Inspectorate Explains the Limits of Its Stamp](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp)
 - [106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
+- [107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
 
 ## Latest opening
 
@@ -182,7 +183,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract) records application #134: generated-reference coverage, a demonstrated refusal of an unregistered page, six focused tests, and successful exact-commit CI and Pages deployment. Version 4.9.1 is prepared; tag and stable release publication remain pending.
+[107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued) records application #135: stable 4.9.1 publication, the unchanged annotated release target, updated repository records, and successful exact-commit CI and Pages deployment.
 
 ## The Ministry of Necessary Detours
 

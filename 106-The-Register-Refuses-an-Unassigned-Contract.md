@@ -70,4 +70,4 @@ The Register closes its ledger with twelve assigned papers, one demonstrated ref
 
 ---
 
-[Previous: 105](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 107](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued) · [Previous: 105](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

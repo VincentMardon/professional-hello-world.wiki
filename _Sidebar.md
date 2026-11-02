@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
+[107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
 
 **Latest opening**
 

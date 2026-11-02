@@ -73,6 +73,7 @@ The Ministry keeps its existing furniture. The source files are asked to explain
 - [104 — The Bureau Explains Its Answer Arithmetic](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic)
 - [105 — The Inspectorate Explains the Limits of Its Stamp](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp)
 - [106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
+- [107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
 
 ---
 
