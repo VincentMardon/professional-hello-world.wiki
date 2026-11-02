@@ -68,4 +68,4 @@ The Commission files its final report: the building has not moved, the signposts
 
 ---
 
-[Previous: 107](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 109](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor) · [Previous: 107](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

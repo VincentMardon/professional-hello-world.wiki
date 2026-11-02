@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
+[109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
 
 **Latest opening**
 

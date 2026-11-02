@@ -75,6 +75,7 @@ The Ministry keeps its existing furniture. The source files are asked to explain
 - [106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
 - [107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
 - [108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
+- [109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
 
 ---
 

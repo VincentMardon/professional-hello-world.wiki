@@ -173,6 +173,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
 - [107 — The Register Certifies That Its Certificate Has Been Issued](https://github.com/VincentMardon/professional-hello-world/wiki/107-The-Register-Certifies-That-Its-Certificate-Has-Been-Issued)
 - [108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
+- [109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
 
 ## Latest opening
 
@@ -184,7 +185,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building) records application #136: seven refreshed living guides, the explained search pipeline, separate inspection boundaries, and targeted local verification. This is content maintenance at version 4.9.1.
+[109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor) records application #137: a contribution tutorial, glossary, five retrospective decisions, twenty-three selected documents, regenerated catalogue reference, and successful exact-commit CI and Pages deployment. Version remains 4.9.1.
 
 ## The Ministry of Necessary Detours
 
