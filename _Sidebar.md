@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[105 — The Inspectorate Explains the Limits of Its Stamp](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp)
+[106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
 
 **Latest opening**
 

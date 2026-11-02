@@ -170,6 +170,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [103 — The Reader Declares Its Routing Jurisdiction](https://github.com/VincentMardon/professional-hello-world/wiki/103-The-Reader-Declares-Its-Routing-Jurisdiction)
 - [104 — The Bureau Explains Its Answer Arithmetic](https://github.com/VincentMardon/professional-hello-world/wiki/104-The-Bureau-Explains-Its-Answer-Arithmetic)
 - [105 — The Inspectorate Explains the Limits of Its Stamp](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp)
+- [106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract)
 
 ## Latest opening
 
@@ -181,7 +182,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[105 — The Inspectorate Explains the Limits of Its Stamp](https://github.com/VincentMardon/professional-hello-world/wiki/105-The-Inspectorate-Explains-the-Limits-of-Its-Stamp) records application #133: catalogue, freshness and link-runner contracts, reported local inspections, and successful exact-commit CI and Pages deployment. Reference coverage remains the next proposed capability.
+[106 — The Register Refuses an Unassigned Contract](https://github.com/VincentMardon/professional-hello-world/wiki/106-The-Register-Refuses-an-Unassigned-Contract) records application #134: generated-reference coverage, a demonstrated refusal of an unregistered page, six focused tests, and successful exact-commit CI and Pages deployment. Version 4.9.1 is prepared; tag and stable release publication remain pending.
 
 ## The Ministry of Necessary Detours
 
