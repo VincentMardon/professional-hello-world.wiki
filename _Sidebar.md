@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector)
+[111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight)
 
 **Latest opening**
 

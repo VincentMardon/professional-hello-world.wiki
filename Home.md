@@ -175,6 +175,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [108 — The Manuals Catch Up with the Building](https://github.com/VincentMardon/professional-hello-world/wiki/108-The-Manuals-Catch-Up-with-the-Building)
 - [109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
 - [110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector)
+- [111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight)
 
 ## Latest opening
 
@@ -186,7 +187,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector) records application #138: the unified documentation command, shared CI chain, demonstrated refusal and recovery, and successful exact-commit CI and Pages deployment. Version 4.9.2 is prepared; tag and stable publication remain pending.
+[111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight) records application #139: stable 4.9.2 publication, explicit UTC and Paris dates, the unchanged release target, updated manuals, and successful exact-commit CI and Pages deployment. Part VIII exit review remains pending.
 
 ## The Ministry of Necessary Detours
 
