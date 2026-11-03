@@ -176,6 +176,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 - [109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
 - [110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector)
 - [111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight)
+- [112 — The Directorate Declares What It Still Owes](https://github.com/VincentMardon/professional-hello-world/wiki/112-The-Directorate-Declares-What-It-Still-Owes)
 
 ## Latest opening
 
@@ -187,7 +188,7 @@ Opened October 25, 2026. Existing code contracts, visual-mechanism explanations,
 
 ## Latest numbered dispatch
 
-[111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight) records application #139: stable 4.9.2 publication, explicit UTC and Paris dates, the unchanged release target, updated manuals, and successful exact-commit CI and Pages deployment. Part VIII exit review remains pending.
+[112 — The Directorate Declares What It Still Owes](https://github.com/VincentMardon/professional-hello-world/wiki/112-The-Directorate-Declares-What-It-Still-Owes) records application #140: the twelve-item technical-debt register, accepted Part VIII exit review, post-design homepage direction, and successful exact-commit CI and Pages deployment. The 5.0.0 year-end target remains to be scoped.
 
 ## The Ministry of Necessary Detours
 

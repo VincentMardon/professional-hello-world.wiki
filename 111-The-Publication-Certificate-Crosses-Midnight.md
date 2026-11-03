@@ -58,4 +58,4 @@ The publication certificate has crossed midnight without losing its target commi
 
 ---
 
-[Previous: 110](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)
+[Next: 112](https://github.com/VincentMardon/professional-hello-world/wiki/112-The-Directorate-Declares-What-It-Still-Owes) · [Previous: 110](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector) · [Part VIII](https://github.com/VincentMardon/professional-hello-world/wiki/Part-VIII-The-Code-Is-Called-to-Explain-Itself) · [Home](https://github.com/VincentMardon/professional-hello-world/wiki/Home)

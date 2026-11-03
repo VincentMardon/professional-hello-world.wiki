@@ -78,6 +78,7 @@ The Ministry keeps its existing furniture. The source files are asked to explain
 - [109 — The Department Issues an Itinerary to Its Successor](https://github.com/VincentMardon/professional-hello-world/wiki/109-The-Department-Issues-an-Itinerary-to-Its-Successor)
 - [110 — One Application Visits Every Inspector](https://github.com/VincentMardon/professional-hello-world/wiki/110-One-Application-Visits-Every-Inspector)
 - [111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight)
+- [112 — The Directorate Declares What It Still Owes](https://github.com/VincentMardon/professional-hello-world/wiki/112-The-Directorate-Declares-What-It-Still-Owes)
 
 ---
 

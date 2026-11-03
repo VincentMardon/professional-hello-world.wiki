@@ -38,7 +38,7 @@
 
 **Latest chapter**
 
-[111 — The Publication Certificate Crosses Midnight](https://github.com/VincentMardon/professional-hello-world/wiki/111-The-Publication-Certificate-Crosses-Midnight)
+[112 — The Directorate Declares What It Still Owes](https://github.com/VincentMardon/professional-hello-world/wiki/112-The-Directorate-Declares-What-It-Still-Owes)
 
 **Latest opening**
 
